@@ -1,0 +1,5 @@
+HTTP 200
+{'data': 'ns55.domaincontrol.com', 'name': '@', 'ttl': 3600, 'type': 'NS'}
+{'data': 'ns56.domaincontrol.com', 'name': '@', 'ttl': 3600, 'type': 'NS'}
+{'data': '_domainconnect.gd.domaincontrol.com', 'name': '_domainconnect', 'ttl': 3600, 'type': 'CNAME'}
+{'data': 'v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;', 'name': '_dmarc', 'ttl': 3600, 'type': 'TXT'}
