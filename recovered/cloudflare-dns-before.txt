@@ -1,0 +1,18 @@
+TXT   _dmarc.insai.ca              "v=DMARC1;  p=none; rua=mailto:d3861f83ed074eb197d66d3f5a37a9ce@dmarc-reports.cloudflare.net" proxied=False ttl=1
+CNAME _domainconnect.insai.ca      _domainconnect.gd.domaincontrol.com           proxied=True ttl=1
+SRV   _sip._tls.insai.ca           1 443 sipdir.online.lync.com                  proxied=False ttl=1
+SRV   _sipfederationtls._tcp.insai.ca 1 5061 sipfed.online.lync.com                 proxied=False ttl=1
+CNAME autodiscover.insai.ca        autodiscover.outlook.com                      proxied=True ttl=1
+CNAME email.insai.ca               email.secureserver.net                        proxied=True ttl=1
+A     insai.ca                     13.248.243.5                                  proxied=False ttl=1
+MX    insai.ca                     insai-ca.mail.protection.outlook.com          proxied=False ttl=1
+TXT   insai.ca                     "google-site-verification=Jdl_cmbqDBvh9bMiFNbzbx8nEk87J0-YkCU-HMIcBuM" proxied=False ttl=1
+TXT   insai.ca                     "NETORG7392248.onmicrosoft.com"               proxied=False ttl=1
+TXT   insai.ca                     "v=spf1 include:secureserver.net -all"        proxied=False ttl=1
+CNAME lyncdiscover.insai.ca        webdir.online.lync.com                        proxied=True ttl=1
+CNAME msoid.insai.ca               clientconfig.microsoftonline-p.net            proxied=True ttl=1
+A     norma.insai.ca               3.98.61.214                                   proxied=True ttl=1
+A     referral.insai.ca            99.79.176.61                                  proxied=True ttl=1
+CNAME sip.insai.ca                 sipdir.online.lync.com                        proxied=True ttl=1
+CNAME www.insai.ca                 insai.ca                                      proxied=True ttl=1
+CNAME www.test.insai.ca            test-insai-80-372907770.us-east-2.elb.amazonaws.com proxied=True ttl=1
