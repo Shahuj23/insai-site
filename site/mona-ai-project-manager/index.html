@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mona.AI - Project Manager | INSAI inc.</title>
+<meta name="description" content="Mona.ai, your autonomous AI project manager. Streamline your projects with intelligent automation and real-time insights.">
+<link rel="canonical" href="https://insai.ca/mona-ai-project-manager/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSAI inc.">
+<meta property="og:title" content="Mona.AI - Project Manager | INSAI inc.">
+<meta property="og:description" content="Mona.ai, your autonomous AI project manager. Streamline your projects with intelligent automation and real-time insights.">
+<meta property="og:url" content="https://insai.ca/mona-ai-project-manager/">
+<meta property="og:image" content="https://insai.ca/assets/img/untitled-1.jpeg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+.cb, .cb * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+.cb {
+      background: white;
+      color: #333;
+      line-height: 1.6;
+}
+.cb .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+}
+.cb .hero {
+      padding: 80px 0;
+      text-align: center;
+}
+.cb .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      color: #2d3748;
+}
+.cb .hero p {
+      font-size: 1.2rem;
+      color: #4a5568;
+      margin-bottom: 20px;
+}
+.cb .hero-subtitle {
+      font-size: 1.1rem;
+      color: #6b7280;
+      margin-bottom: 40px;
+}
+.cb .integration-icons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+}
+.cb .integration-icons img {
+      height: 30px;
+      width: auto;
+      opacity: 0.8;
+      transition: opacity 0.3s ease;
+}
+.cb .integration-icons img:hover {
+      opacity: 1;
+}
+.cb .features {
+      padding: 60px 0;
+}
+.cb .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+}
+.cb .feature-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      text-align: center;
+}
+.cb .feature-card:hover {
+      transform: translateY(-5px);
+}
+.cb .feature-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: #2d3748;
+}
+.cb .feature-card p {
+      color: #4a5568;
+}
+.cb .feature-image {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 20px;
+}
+.cb .feature-icon {
+      font-size: 3rem;
+      color: #4c51bf;
+      margin-bottom: 20px;
+}
+.cb .cta {
+      background: #4c51bf;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 20px;
+      transition: background 0.3s ease;
+}
+.cb .cta:hover {
+      background: #434190;
+}
+.cb .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+}
+.cb .section-title h2 {
+      font-size: 2.5rem;
+}
+.cb .gradient-text {
+      background: linear-gradient(120deg, #000000, #000000);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: inline-block;
+}
+.cb .hero h1 {
+      font-size: 4.5rem;
+      font-weight: 800;
+      letter-spacing: -2px;
+      line-height: 1.1;
+      margin-bottom: 30px;
+}
+.cb .highlight {
+      position: relative;
+      display: inline-block;
+}
+.cb .highlight::after {
+      content: '';
+      position: absolute;
+      bottom: 8px;
+      left: 0;
+      width: 100%;
+      height: 8px;
+      background: rgba(76, 81, 191, 0.2);
+      z-index: -1;
+}
+.cb .benefits {
+      padding: 80px 0;
+      background: linear-gradient(to bottom, #f7fafc, #fff);
+}
+.cb .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 40px;
+}
+.cb .benefit-card {
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease;
+}
+.cb .benefit-card:hover {
+      transform: translateY(-5px);
+}
+.cb .benefit-icon {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #4c51bf;
+}
+.cb .integrations {
+      padding: 80px 0;
+      background: white;
+}
+.cb .integration-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 40px;
+      margin-top: 40px;
+      align-items: center;
+}
+.cb .integration-item {
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease;
+}
+.cb .integration-item:hover {
+      transform: translateY(-5px);
+}
+.cb .integration-logo {
+      height: 50px;
+      width: auto;
+      margin-bottom: 10px;
+      opacity: 0.8;
+      transition: opacity 0.3s ease;
+}
+.cb .integration-logo:hover {
+      opacity: 1;
+}
+.cb .stats {
+      padding: 60px 0;
+      background: #f7fafc;
+}
+.cb .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+}
+.cb .stat-item {
+      padding: 20px;
+}
+.cb .stat-number {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #4c51bf;
+      margin-bottom: 10px;
+}
+.cb .stat-label {
+      color: #4a5568;
+      font-size: 1.1rem;
+}
+.cb .cta-section {
+      padding: 100px 0;
+      text-align: center;
+      background: linear-gradient(120deg, #4c51bf, #667eea);
+      color: white;
+}
+.cb .cta-section h2 {
+      font-size: 3rem;
+      margin-bottom: 30px;
+}
+.cb .cta-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 40px;
+}
+.cb .cta-primary {
+      background: white;
+      color: #4c51bf;
+      padding: 15px 40px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.3s ease;
+}
+.cb .cta-secondary {
+      background: transparent;
+      color: white;
+      padding: 15px 40px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      border: 2px solid white;
+      transition: transform 0.3s ease;
+}
+.cb .cta-primary:hover, .cb .cta-secondary:hover {
+      transform: translateY(-3px);
+}
+@media (max-width: 768px) {
+.cb .hero h1 {
+        font-size: 2.5rem;
+}
+.cb .feature-grid, .cb .benefits-grid, .cb .stats-grid {
+        grid-template-columns: 1fr;
+}
+.cb .integration-grid {
+        grid-template-columns: repeat(2, 1fr);
+}
+.cb .cta-buttons {
+        flex-direction: column;
+}
+}
+@media (max-width: 768px) { .cb .container > section:first-child { flex-direction: column; text-align: center; } .cb .container > section:first-child > div { padding-right: 0 !important; } .cb .container > section:first-child > img { max-width: 100% !important; margin-top: 1rem; } }
+</style>
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-banner"><a href="/norma-ai-legal-admin/">Norma.AI (Beta Now Live)</a></div>
+<header class="site-header">
+  <div class="site-wrap site-header-inner">
+    <a class="site-logo" href="/" aria-label="INSAI inc. home"><img src="/assets/img/untitled-1.jpeg" alt="" width="57" height="48"><span>INSAI inc.</span></a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+    <ul class="site-nav-list">
+      <li><a href="/">Home</a></li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-products">Products</button>
+        <ul class="site-sub" id="sub-products">
+          <li><a href="/digital-service-platform/">Digital Service Platform</a></li>
+          <li><a href="/ace-lumber-minerals/">ACE Lumber/Minerals</a></li>
+          <li><a href="/carematch/">CareMatch</a></li>
+          <li><a href="/mpay-treat-now-paylater/">MPay - Treat Now PayLater</a></li>
+          <li><a href="/deacon-scoring/">Deacon Scoring</a></li>
+          <li><a href="/digital-health-platform/">Digital Health Platform</a></li>
+          <li><a href="/agency-clinic-referral/">Agency/Clinic Referral</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="site-sub-toggle is-current" type="button" aria-expanded="false" aria-controls="sub-workers">AI Enabled Digital Worker</button>
+        <ul class="site-sub" id="sub-workers">
+          <li><a href="/norma-ai-legal-admin/">Norma.AI - Legal Admin</a></li>
+          <li><a href="/avon-ai-biz-analyst/">Avon.AI - Biz Analyst</a></li>
+          <li><a href="/elba-ai-finance-analyst/">Elba.AI - Finance Analyst</a></li>
+          <li><a href="/mona-ai-project-manager/" aria-current="page">Mona.AI - Project Manager</a></li>
+          <li><a href="/davi-ai-product-manager/">DaVi.AI - Product Manager</a></li>
+          <li><a href="/sakoon-ai-digiinsurance/">Sakoon AI - DigiInsurance</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-about">About Us</button>
+        <ul class="site-sub" id="sub-about">
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/team/">Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="cb">
+<div class="container">
+    <!-- Hero Section -->
+    <section style="display: flex; align-items: center; justify-content: space-between; padding: 20px;">
+      <!-- Text content -->
+      <div style="flex: 1; padding-right: 20px;">
+        <h1 style="font-size: 2.5rem; margin: 0;">
+          Mona<span style="color: #ff6600;">.ai</span>
+        </h1>
+        <p style="font-size: 2rem; font-weight: 600; margin: 10px 0;">
+          Your Autonomous AI Project Manager
+        </p>
+        <p style="margin: 10px 0;">
+          Streamline your projects with intelligent automation and real-time insights.
+        </p>
+      </div>
+      <!-- Main Image -->
+      <img 
+        src="/assets/img/screenshot-2025-02-01-at-2-01-00-pm.png" 
+        alt="Mona.ai Command Center" 
+        style="max-width: 40%; height: auto; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"
+      >
+    </section>
+<!-- System Screenshot Section -->
+    <section class="system-screenshot" style="padding: 60px 0; text-align: center;">
+      <div class="section-title">
+        <h2>Dashboard Preview</h2>
+      </div>
+      <div data-aos="fade-up">
+        <img loading="lazy" decoding="async" 
+          src="/assets/img/screenshot-2025-02-01-at-5-23-12-pm.png" 
+          alt="Mona.ai Dashboard Screenshot" 
+          style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"
+        >
+      </div>
+    </section>
+    <!-- Features Section -->
+    <section class="features">
+      <div class="section-title">
+        <h2>Key Features</h2>
+      </div>
+      <div class="feature-grid">
+        <!-- AI Chat -->
+        <div class="feature-card" data-aos="fade-up">
+          <i class="fas fa-comments feature-icon"></i>
+          <h3>AI Chat</h3>
+          <p>Interact with a smart assistant to manage your projects effortlessly.</p>
+        </div>
+        <!-- Meeting Attendance -->
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-video feature-icon"></i>
+          <h3>Meeting Attendance</h3>
+          <p>Automatically join and monitor meetings for timely updates.</p>
+        </div>
+        <!-- Autonomous Project Risk Analysis -->
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <i class="fas fa-exclamation-triangle feature-icon"></i>
+          <h3>Risk Analysis</h3>
+          <p>Identify potential project risks before they escalate.</p>
+        </div>
+        <!-- Autonomous Milestone Tracking and Mitigation Intervention -->
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <i class="fas fa-flag-checkered feature-icon"></i>
+          <h3>Milestone Tracking</h3>
+          <p>Monitor project milestones and intervene when necessary.</p>
+        </div>
+        <!-- Automated Reminders for Action Items and Critical Milestones -->
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+          <i class="fas fa-bell feature-icon"></i>
+          <h3>Automated Reminders</h3>
+          <p>Get notified of critical tasks and deadlines automatically.</p>
+        </div>
+      </div>
+    </section>
+
+    
+
+    
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (window.AOS) AOS.init({
+        duration: 800,
+        once: true
+      });
+    });
+  </script>
+</div>
+<div class="pg">
+  <section class="pg-cta pg-section" aria-labelledby="cta-h">
+    <h2 id="cta-h">Request A Demo</h2>
+    <p>Contact us today to schedule a Demo</p>
+    <div class="btn-row"><a class="btn" href="mailto:byou@insai.ca?subject=Demo%20request%3A%20Mona.AI&amp;body=Name%3A%0AOrganization%20Name%3A%0A">Request A Demo</a></div>
+    <p class="pg-note">Opens your email app.</p>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="site-wrap">
+    <div class="site-footer-grid">
+      <div>
+        <h2>INSAI inc.</h2>
+        <address>
+          <ul class="office-list">
+          <li>4310 Sherwoodtowne Boulevard, Mississauga, Ontario L4Z 4C4, Canada</li>
+          <li>Level 23, Boulevard Plaza Tower - 2 Sheikh Mohammed bin Rashid Blvd - Dubai - United Arab Emirates</li>
+          </ul>
+          Phone: <a href="tel:+16479198539">647 919 8539</a><br>
+          Email: <a href="mailto:byou@insai.ca">byou@insai.ca</a>
+        </address>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul class="site-footer-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/norma-ai-legal-admin/">Norma.AI - Legal Admin</a></li>
+          <li><a href="/avon-ai-biz-analyst/">Avon.AI - Biz Analyst</a></li>
+          <li><a href="/elba-ai-finance-analyst/">Elba.AI - Finance Analyst</a></li>
+          <li><a href="/mona-ai-project-manager/">Mona.AI - Project Manager</a></li>
+          <li><a href="/davi-ai-product-manager/">DaVi.AI - Product Manager</a></li>
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/team/">Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul class="site-footer-links">
+          <li><a href="/digital-service-platform/">Digital Service Platform</a></li>
+          <li><a href="/ace-lumber-minerals/">ACE Lumber/Minerals</a></li>
+          <li><a href="/carematch/">CareMatch</a></li>
+          <li><a href="/mpay-treat-now-paylater/">MPay - Treat Now PayLater</a></li>
+          <li><a href="/deacon-scoring/">Deacon Scoring</a></li>
+          <li><a href="/digital-health-platform/">Digital Health Platform</a></li>
+          <li><a href="/agency-clinic-referral/">Agency/Clinic Referral</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-copy">Copyright &copy; 2024 INSAI INC. - All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

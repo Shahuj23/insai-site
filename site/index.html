@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INSAI inc. | Enterprise-Grade AI Employees</title>
+<meta name="description" content="Deploy autonomous AI agents trained on private LLMs for your enterprise. Since 2019, the INSAI team has worked with clients across many verticals on digitization, operational efficiency and customer experience.">
+<link rel="canonical" href="https://insai.ca/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSAI inc.">
+<meta property="og:title" content="INSAI inc. | Enterprise-Grade AI Employees">
+<meta property="og:description" content="Deploy autonomous AI agents trained on private LLMs for your enterprise. Since 2019, the INSAI team has worked with clients across many verticals on digitization, operational efficiency and customer experience.">
+<meta property="og:url" content="https://insai.ca/">
+<meta property="og:image" content="https://insai.ca/assets/img/untitled-1.jpeg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+.cb {
+      --primary-color: #000;
+      --primary-gradient: linear-gradient(45deg, #333, #000);
+      --light-bg: #fff;
+      --hover-bg: rgba(0, 0, 0, 0.1);
+}
+.cb, .cb *, .cb *::before, .cb *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+}
+.cb {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+      background: #f5f5f5;
+}
+.cb .animated-grid-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 100%;
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+}
+.cb .grid-cell {
+      position: absolute;
+      width: 33.333%;
+      height: 33.333%;
+      transition: all 2.5s cubic-bezier(0.4, 0, 0.2, 1);
+      background-image: url('/assets/img/placeholder.svg'); 
+      background-size: 300% 300%;
+      background-repeat: no-repeat;
+      opacity: 0.9;
+}
+.cb .grid-cell:hover {
+      transform: scale(1.1) !important;
+      z-index: 10;
+      opacity: 1;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.cb .landing-section {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+}
+.cb .split-container {
+      display: grid;
+      grid-template-columns: 45% 55%;
+      gap: 2rem;
+      align-items: start;
+}
+.cb .main-image-container {
+      width: 100%;
+}
+.cb .content-side {
+      width: 100%;
+}
+.cb .content-section h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      line-height: 1.2;
+}
+.cb .content-section p {
+      font-size: 1.1rem;
+      color: #666;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+}
+.cb .tab-buttons {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+}
+.cb .tab-button {
+      border: none;
+      border-radius: 30px;
+      background: var(--light-bg);
+      color: #000;
+      padding: 0.75rem 1.5rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+      flex: 1 1 auto;
+      min-width: 120px;
+      font-family: 'Montserrat', sans-serif;
+}
+.cb .tab-button.active {
+      background: var(--primary-gradient);
+      color: #fff;
+}
+.cb .tab-button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.cb .sub-button-grid {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+}
+.cb .sub-button {
+      border: none;
+      background: var(--light-bg);
+      border-radius: 20px;
+      padding: 0.75rem 1.25rem;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+      color: #000;
+      flex: 1 1 auto;
+      min-width: 120px;
+      font-family: 'Montserrat', sans-serif;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.cb .sub-button:hover {
+      background: var(--hover-bg);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.cb .sub-button.active {
+      background: var(--primary-color);
+      color: #fff;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.cb .product-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      border: 1px solid rgba(0,0,0,0.1);
+      font-family: 'Montserrat', sans-serif;
+      margin-top: 1rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cb .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+.cb .ai-card {
+      padding: 1.5rem;
+}
+.cb .ai-card-container {
+      display: flex;
+      align-items: flex-start;
+      gap: 2rem;
+}
+.cb .ai-card-image {
+      flex-shrink: 0;
+}
+.cb .ai-card-image img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      border: 3px solid #fff;
+}
+.cb .ai-card-content {
+      flex: 1;
+      min-width: 0;
+}
+.cb .card-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+}
+.cb .card-icon {
+      font-size: 1.5rem;
+      color: #000;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0,0,0,0.05);
+      border-radius: 50%;
+}
+.cb .card-subtitle {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #666;
+      margin-bottom: 0.25rem;
+}
+.cb .card-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0;
+      color: #1a1a1a;
+      line-height: 1.3;
+}
+.cb .card-description {
+      font-size: 1rem;
+      color: #444;
+      margin: 1rem 0;
+      line-height: 1.6;
+}
+.cb .capability-list {
+      margin: 1.25rem 0;
+      padding: 0;
+      list-style: none;
+}
+.cb .capability-list li {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+      color: #444;
+      line-height: 1.5;
+}
+.cb .capability-list li:before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: #000;
+}
+.cb .integration-icons {
+      display: flex;
+      gap: 1.5rem;
+      margin: 1.5rem 0;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+}
+.cb .integration-icons span {
+      font-size: 1.5rem;
+      color: #555;
+      transition: color 0.3s ease;
+      cursor: pointer;
+      padding: 0.5rem;
+}
+.cb .integration-icons span:hover {
+      color: #000;
+}
+.cb .card-footer {
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(0,0,0,0.1);
+      text-align: center;
+}
+.cb .card-button {
+      display: inline-block;
+      padding: 0.75rem 2rem;
+      background: var(--primary-color);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: 2px solid var(--primary-color);
+}
+.cb .card-button:hover {
+      background: #fff;
+      color: var(--primary-color);
+}
+.cb .card-button.disabled {
+      background: #aaa;
+      border-color: #aaa;
+      cursor: not-allowed;
+}
+@media (max-width: 968px) {
+.cb .split-container {
+        grid-template-columns: 1fr;
+}
+.cb .main-image-container {
+        margin-bottom: 2rem;
+}
+.cb .content-section h1 {
+        font-size: 2rem;
+}
+.cb .content-section p {
+        font-size: 1rem;
+}
+}
+@media (max-width: 768px) {
+.cb .product-card {
+        padding: 1.25rem;
+}
+.cb .ai-card-container {
+        gap: 1.5rem;
+}
+.cb .ai-card-image img {
+        width: 80px;
+        height: 80px;
+}
+.cb .card-title {
+        font-size: 1.3rem;
+}
+}
+@media (max-width: 480px) {
+.cb .landing-section {
+        padding: 1rem;
+}
+.cb .content-section h1 {
+        font-size: 1.8rem;
+}
+.cb .product-card {
+        padding: 1rem;
+}
+.cb .ai-card-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+}
+.cb .ai-card-image {
+        margin-bottom: 0.5rem;
+}
+.cb .ai-card-content {
+        width: 100%;
+}
+.cb .card-header {
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+}
+.cb .integration-icons {
+        gap: 1rem;
+}
+.cb .tab-button, .cb .sub-button {
+        min-width: 100%;
+}
+}
+</style>
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-banner"><a href="/norma-ai-legal-admin/">Norma.AI (Beta Now Live)</a></div>
+<header class="site-header">
+  <div class="site-wrap site-header-inner">
+    <a class="site-logo" href="/" aria-label="INSAI inc. home"><img src="/assets/img/untitled-1.jpeg" alt="" width="57" height="48"><span>INSAI inc.</span></a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+    <ul class="site-nav-list">
+      <li><a href="/" aria-current="page">Home</a></li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-products">Products</button>
+        <ul class="site-sub" id="sub-products">
+          <li><a href="/digital-service-platform/">Digital Service Platform</a></li>
+          <li><a href="/ace-lumber-minerals/">ACE Lumber/Minerals</a></li>
+          <li><a href="/carematch/">CareMatch</a></li>
+          <li><a href="/mpay-treat-now-paylater/">MPay - Treat Now PayLater</a></li>
+          <li><a href="/deacon-scoring/">Deacon Scoring</a></li>
+          <li><a href="/digital-health-platform/">Digital Health Platform</a></li>
+          <li><a href="/agency-clinic-referral/">Agency/Clinic Referral</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-workers">AI Enabled Digital Worker</button>
+        <ul class="site-sub" id="sub-workers">
+          <li><a href="/norma-ai-legal-admin/">Norma.AI - Legal Admin</a></li>
+          <li><a href="/avon-ai-biz-analyst/">Avon.AI - Biz Analyst</a></li>
+          <li><a href="/elba-ai-finance-analyst/">Elba.AI - Finance Analyst</a></li>
+          <li><a href="/mona-ai-project-manager/">Mona.AI - Project Manager</a></li>
+          <li><a href="/davi-ai-product-manager/">DaVi.AI - Product Manager</a></li>
+          <li><a href="/sakoon-ai-digiinsurance/">Sakoon AI - DigiInsurance</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-about">About Us</button>
+        <ul class="site-sub" id="sub-about">
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/team/">Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="cb">
+<section class="landing-section">
+    <div class="split-container">
+      <div class="main-image-container">
+        <div class="animated-grid-container" id="portraitGrid"></div>
+      </div>
+      
+      <div class="content-side">
+        <div class="content-section">
+          <h1>Enterprise-Grade AI Employees</h1>
+          <p>
+            Deploy autonomous AI agents trained on private LLMs for your enterprise.
+            Our AI employees integrate seamlessly with your team, attend meetings,
+            and deliver measurable business outcomes.
+          </p>
+        </div>
+        
+        <div class="tab-buttons">
+          <button class="tab-button active" onclick="switchTab('ai', event)">AI Employees</button>
+          <button class="tab-button" onclick="switchTab('products', event)">Enterprise Solutions</button>
+          <button class="tab-button" onclick="switchTab('llm', event)">Private LLMs</button>
+        </div>
+        
+        <div class="sub-button-grid" id="sub-button-grid"></div>
+        <div class="product-display" id="product-display"></div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+// Data Arrays
+    const llmProducts = [
+      {
+        subtitle: "Custom Transformer Architecture",
+        title: "INSAI.Core - Enterprise LLM",
+        description: "Proprietary transformer architecture trained on large volume data, optimized for enterprise deployments with industry-specific knowledge bases.",
+        capabilities: [
+          "Large volume parameter model with domain adaptation",
+          "Custom attention mechanisms for enterprise context",
+          "Multi-modal processing capabilities",
+          "Self-supervised learning on enterprise data",
+          "Deployment on standard enterprise hardware"
+        ],
+        link: "https://insai.ca/enterprise-llm"
+      },
+      {
+        subtitle: "Specialized Industry Models",
+        title: "INSAI.Domain - Vertical LLMs",
+        description: "Industry-specific language models tailored for vertical markets like healthcare and finance.",
+        capabilities: [
+          "Domain-specific training on industry data",
+          "Specialized vocabularies and ontologies",
+          "Regulatory compliance frameworks built-in",
+          "Vertical-specific examples: Healthcare LLM, Finance LLM",
+          "Continuous learning from operational data"
+        ],
+        link: "https://insai.ca/domain-llm"
+      },
+      {
+        subtitle: "Edge Deployment Framework",
+        title: "INSAI.Edge - Distributed LLM",
+        description: "Optimized language models for edge deployment, enabling AI capabilities with minimal latency and complete data privacy.",
+        capabilities: [
+          "Model quantization for edge devices",
+          "Distributed inference architecture",
+          "Local processing guarantees",
+          "Hardware-specific optimizations",
+          "Secure model updates and versioning"
+        ],
+        link: "https://insai.ca/edge-llm"
+      }
+    ];
+
+    const aiEmployees = [
+      {
+        subtitle: "Legal Operations & Administration",
+        title: "Norma.AI - Autonomous Legal Assistant",
+        description: "Enterprise-grade AI legal assistant that transforms legal operations.",
+        capabilities: [
+          "Autonomously handles legal document review and management",
+          "Attends meetings and contributes post-meeting legal analysis",
+          "Manages compliance tracking and deadline monitoring"
+        ],
+        link: "/norma-ai-legal-admin/"
+      },
+      {
+        subtitle: "Financial Analysis & Planning",
+        title: "Elba.AI - Financial Analyst",
+        description: "Autonomous financial analysis and forecasting agent.",
+        capabilities: [
+          "Performs complex financial modeling and analysis",
+          "Generates comprehensive financial reports",
+          "Conducts risk assessments and scenario planning",
+          "Participates in financial planning meetings"
+        ],
+        link: "/elba-ai-finance-analyst/"
+      },
+      {
+        subtitle: "Project Management & Coordination",
+        title: "Mona.AI - Project Manager",
+        description: "AI project manager that ensures delivery excellence.",
+        capabilities: [
+          "Autonomously tracks project milestones and deadlines",
+          "Generates project status reports and updates",
+          "Identifies and mitigates project risks"
+        ],
+        link: "/mona-ai-project-manager/"
+      },
+      {
+        subtitle: "Product Strategy & Development",
+        title: "DaVi.AI - Product Manager",
+        description: "AI product manager driving innovation and growth.",
+        capabilities: [
+          "Conducts product research and market analysis",
+          "Manages product roadmap and backlog",
+          "Generates product strategy recommendations"
+        ],
+        link: "/davi-ai-product-manager/"
+      }
+    ];
+
+    const products = [
+      {
+        subtitle: "Healthcare Payments Innovation",
+        title: "MPay - Treat Now Pay Later",
+        description: "Revolutionary healthcare payment platform that simplifies patient payments.",
+        capabilities: [
+          "Flexible patient payment plans",
+          "Integrated healthcare provider dashboard",
+          "Automated payment processing",
+          "Real-time eligibility verification"
+        ],
+        link: "/mpay-treat-now-paylater/"
+      },
+      {
+        subtitle: "Digital Case Management",
+        title: "CareMatch",
+        description: "Comprehensive case management platform for seamless enterprise operations.",
+        capabilities: [
+          "End-to-end case lifecycle management",
+          "Automated workflow orchestration",
+          "Real-time collaboration tools",
+          "Advanced analytics and reporting"
+        ],
+        link: "/carematch/"
+      },
+      {
+        subtitle: "Digital Health Solution",
+        title: "CareHub - Digital Health Solution",
+        description: "Integrated healthcare management platform for digital transformation.",
+        capabilities: [
+          "Patient engagement tools",
+          "Clinical workflow automation",
+          "Healthcare data analytics",
+          "Compliance and security features"
+        ],
+        link: "/digital-health-platform/"
+      }
+    ];
+
+    // Global Variables
+    let currentTab = 'ai';
+    let currentData = aiEmployees;
+    let selectedIndex = 0;
+
+    // Grid Animation Functions
+    function initializeGrid() {
+      const container = document.getElementById('portraitGrid');
+      const gridSize = 3;
+      const cells = [];
+      
+      // Create 9 cells
+      for (let i = 0; i < gridSize * gridSize; i++) {
+        const cell = document.createElement('div');
+        cell.className = 'grid-cell';
+        
+        // Calculate initial background position
+        const row = Math.floor(i / gridSize);
+        const col = i % gridSize;
+        cell.style.backgroundPosition = `${col * 50}% ${row * 50}%`;
+        
+        // Set initial position
+        cell.style.transform = `translate(${col * 100}%, ${row * 100}%)`;
+        
+        container.appendChild(cell);
+        cells.push(cell);
+      }
+      
+      return cells;
+    }
+
+    function shuffleCells(cells) {
+      const positions = cells.map((_, i) => i);
+      
+      // Fisher-Yates shuffle
+      for (let i = positions.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [positions[i], positions[j]] = [positions[j], positions[i]];
+      }
+      
+      // Apply new positions
+      cells.forEach((cell, i) => {
+        const newPos = positions[i];
+        const row = Math.floor(newPos / 3);
+        const col = newPos % 3;
+        cell.style.transform = `translate(${col * 100}%, ${row * 100}%)`;
+      });
+    }
+
+    // Tab Switching Functions
+    function switchTab(tab, e) {
+      currentTab = tab;
+      switch (tab) {
+        case 'ai':
+          currentData = aiEmployees;
+          break;
+        case 'products':
+          currentData = products;
+          break;
+        case 'llm':
+          currentData = llmProducts;
+          break;
+        default:
+          currentData = aiEmployees;
+      }
+      
+      document.querySelectorAll('.tab-button').forEach(button => {
+        button.classList.remove('active');
+      });
+      if (e && e.target) {
+        e.target.classList.add('active');
+      }
+      
+      selectedIndex = 0;
+      createSubButtons();
+      displayProduct(0);
+    }
+
+    function createSubButtons() {
+      const container = document.getElementById('sub-button-grid');
+      container.innerHTML = "";
+      currentData.forEach((item, index) => {
+        const btn = document.createElement('button');
+        btn.className = 'sub-button';
+        btn.textContent = item.title;
+        btn.onclick = () => displayProduct(index);
+        container.appendChild(btn);
+      });
+      
+      const subButtons = document.querySelectorAll('.sub-button');
+      if (subButtons.length > 0) {
+        subButtons[0].classList.add('active');
+      }
+    }
+
+    function displayProduct(index) {
+      selectedIndex = index;
+      const subButtons = document.querySelectorAll('.sub-button');
+      subButtons.forEach((btn, i) => {
+        if (i === index) btn.classList.add('active');
+        else btn.classList.remove('active');
+      });
+      
+      const product = currentData[index];
+      const display = document.getElementById('product-display');
+      
+      let iconClass = currentTab === 'ai' ? "fa-robot" : 
+                     currentTab === 'products' ? "fa-building" : "fa-clock";
+      
+      let buttonHTML = currentTab === "llm" 
+        ? `<span class="card-button disabled"><i class="fas fa-clock"></i> Coming Soon</span>`
+        : `<a href="${product.link}" class="card-button">Learn More</a>`;
+      
+      const integrationsHTML = `
+        <div class="integration-icons">
+          <span title="Microsoft Teams"><i class="fab fa-microsoft"></i></span>
+          <span title="Zoom"><i class="fas fa-video"></i></span>
+          <span title="Outlook"><i class="fas fa-envelope"></i></span>
+          <span title="Jira"><i class="fas fa-tasks"></i></span>
+          <span title="Confluence"><i class="fas fa-book-open"></i></span>
+        </div>
+      `;
+
+      if (currentTab === 'ai') {
+        // Determine AI employee image
+        let imageURL = "";
+        if(product.title.includes("Norma.AI")) {
+          imageURL = "/assets/img/placeholder.svg"; /* TODO: missing image */
+        } else if(product.title.includes("Elba.AI")) {
+          imageURL = "/assets/img/screenshot-2025-02-01-at-2-00-49-pm.png";
+        } else if(product.title.includes("Mona.AI")) {
+          imageURL = "/assets/img/screenshot-2025-02-01-at-2-01-00-pm.png";
+        } else if(product.title.includes("DaVi.AI")) {
+          imageURL = "/assets/img/screenshot-2025-02-01-at-2-00-36-pm.png";
+        }
+        
+        display.innerHTML = `
+          <div class="product-card ai-card">
+            <div class="ai-card-container">
+              <div class="ai-card-image">
+                <img src="${imageURL}" alt="${product.title}" />
+              </div>
+              <div class="ai-card-content">
+                <div class="card-header">
+                  <div class="card-icon"><i class="fas ${iconClass}"></i></div>
+                  <div>
+                    <div class="card-subtitle">${product.subtitle}</div>
+                    <h3 class="card-title">${product.title}</h3>
+                  </div>
+                </div>
+                <p class="card-description">${product.description}</p>
+                ${
+                  product.capabilities && product.capabilities.length
+                    ? `<ul class="capability-list">
+                         ${product.capabilities.map(cap => `<li>${cap}</li>`).join("")}
+                       </ul>`
+                    : ""
+                }
+                ${integrationsHTML}
+                <div class="card-footer">
+                  ${buttonHTML}
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      } else {
+        display.innerHTML = `
+          <div class="product-card">
+            <div class="card-header">
+              <div class="card-icon"><i class="fas ${iconClass}"></i></div>
+              <div>
+                <div class="card-subtitle">${product.subtitle}</div>
+                <h3 class="card-title">${product.title}</h3>
+              </div>
+            </div>
+            <p class="card-description">${product.description}</p>
+            ${
+              product.capabilities && product.capabilities.length
+                ? `<ul class="capability-list">
+                     ${product.capabilities.map(cap => `<li>${cap}</li>`).join("")}
+                   </ul>`
+                : ""
+            }
+            ${integrationsHTML}
+            <div class="card-footer">
+              ${buttonHTML}
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    // Initialize everything when the page loads
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initialize grid animation
+      const cells = initializeGrid();
+      setInterval(() => shuffleCells(cells), 7000);
+      
+      // Initialize tabs and content
+      currentTab = 'ai';
+      currentData = aiEmployees;
+      selectedIndex = 0;
+      createSubButtons();
+      displayProduct(0);
+    });
+  </script>
+</div>
+<div class="pg">
+  <section class="pg-section pg-card" aria-labelledby="about-h">
+    <h2 id="about-h">About INSAI</h2>
+    <p class="pg-lead">Since 2019, the INSAI team have worked with our clients across many verticals to address key digitization, operational efficiency, and customer experience challenges through discovery, fast prototyping and deployment of purpose built software.</p>
+  </section>
+  <section class="pg-section" aria-labelledby="clients-h">
+    <h2 id="clients-h">Our Clients and Partners</h2>
+    <ul class="logo-grid" role="list" style="list-style:none;padding:0;margin:0">
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+      <li><img src="/assets/img/placeholder.svg" alt="Client or partner logo (image unavailable)" class="ph" loading="lazy"> <!-- TODO: missing image --></li>
+    </ul>
+  </section>
+  <section class="pg-cta pg-section" aria-labelledby="cta-h">
+    <h2 id="cta-h">Contact Us</h2>
+    <p>Drop us a line!</p>
+    <div class="btn-row"><a class="btn" href="mailto:byou@insai.ca?subject=Enquiry%3A%20INSAI%20inc.&amp;body=Name%3A%0A">Contact Us</a></div>
+    <p class="pg-note">Opens your email app.</p>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="site-wrap">
+    <div class="site-footer-grid">
+      <div>
+        <h2>INSAI inc.</h2>
+        <address>
+          <ul class="office-list">
+          <li>4310 Sherwoodtowne Boulevard, Mississauga, Ontario L4Z 4C4, Canada</li>
+          <li>Level 23, Boulevard Plaza Tower - 2 Sheikh Mohammed bin Rashid Blvd - Dubai - United Arab Emirates</li>
+          </ul>
+          Phone: <a href="tel:+16479198539">647 919 8539</a><br>
+          Email: <a href="mailto:byou@insai.ca">byou@insai.ca</a>
+        </address>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul class="site-footer-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/norma-ai-legal-admin/">Norma.AI - Legal Admin</a></li>
+          <li><a href="/avon-ai-biz-analyst/">Avon.AI - Biz Analyst</a></li>
+          <li><a href="/elba-ai-finance-analyst/">Elba.AI - Finance Analyst</a></li>
+          <li><a href="/mona-ai-project-manager/">Mona.AI - Project Manager</a></li>
+          <li><a href="/davi-ai-product-manager/">DaVi.AI - Product Manager</a></li>
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/team/">Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul class="site-footer-links">
+          <li><a href="/digital-service-platform/">Digital Service Platform</a></li>
+          <li><a href="/ace-lumber-minerals/">ACE Lumber/Minerals</a></li>
+          <li><a href="/carematch/">CareMatch</a></li>
+          <li><a href="/mpay-treat-now-paylater/">MPay - Treat Now PayLater</a></li>
+          <li><a href="/deacon-scoring/">Deacon Scoring</a></li>
+          <li><a href="/digital-health-platform/">Digital Health Platform</a></li>
+          <li><a href="/agency-clinic-referral/">Agency/Clinic Referral</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-copy">Copyright &copy; 2024 INSAI INC. - All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

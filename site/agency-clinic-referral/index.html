@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agency/Clinic Referral | INSAI inc.</title>
+<meta name="description" content="ReferSimple: enable automated referrals and faster referral completion through a secure portal between all agencies and clinics.">
+<link rel="canonical" href="https://insai.ca/agency-clinic-referral/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSAI inc.">
+<meta property="og:title" content="Agency/Clinic Referral | INSAI inc.">
+<meta property="og:description" content="ReferSimple: enable automated referrals and faster referral completion through a secure portal between all agencies and clinics.">
+<meta property="og:url" content="https://insai.ca/agency-clinic-referral/">
+<meta property="og:image" content="https://insai.ca/assets/img/untitled-1.jpeg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+.cb, .cb * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+}
+.cb {
+            --primary-color: #2563eb;
+            --secondary-color: #EEF2FF;
+            --text-color: #333;
+            --light-bg: #F8FAFC;
+}
+.cb {
+            background: white;
+            color: var(--text-color);
+            line-height: 1.6;
+}
+.cb .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+}
+.cb .hero {
+            padding: 80px 0;
+            background: var(--light-bg);
+}
+.cb .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 60px;
+}
+.cb .hero-text {
+            flex: 1;
+}
+.cb .hero-image {
+            flex: 1;
+}
+.cb .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.cb h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+}
+.cb .hero-subtitle {
+            font-size: 1.2rem;
+            color: #4A5568;
+            margin-bottom: 40px;
+            max-width: 600px;
+}
+.cb .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+}
+.cb .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+}
+.cb .feature-card:hover {
+            transform: translateY(-5px);
+}
+.cb .feature-image {
+            width: 64px;
+            height: 64px;
+            margin-bottom: 20px;
+}
+.cb .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+}
+.cb .feature-card p {
+            color: #4A5568;
+}
+.cb .visualization-section {
+            padding: 60px 0;
+            background: var(--secondary-color);
+}
+.cb .visualization-container {
+            width: 100%;
+            height: 800px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            margin: 0 auto;
+}
+.cb .node {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            border-radius: 12px;
+            background: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            text-align: center;
+            font-size: 0.85rem;
+            padding: 15px;
+            transition: all 0.3s ease;
+            opacity: 0.9;
+            z-index: 2;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.cb .node.active {
+            transform: scale(1.1);
+            opacity: 1;
+            background: #1d4ed8;
+}
+.cb .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+}
+.cb .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+}
+.cb .section-title p {
+            color: #4A5568;
+            font-size: 1.1rem;
+}
+@media (max-width: 768px) {
+.cb .hero-container {
+                flex-direction: column;
+                text-align: center;
+}
+.cb .hero-text {
+                order: 1;
+}
+.cb .hero-image {
+                order: 2;
+}
+.cb h1 {
+                font-size: 2.5rem;
+}
+.cb .feature-grid {
+                grid-template-columns: 1fr;
+}
+.cb .visualization-container {
+                height: 600px;
+}
+}
+</style>
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-banner"><a href="/norma-ai-legal-admin/">Norma.AI (Beta Now Live)</a></div>
+<header class="site-header">
+  <div class="site-wrap site-header-inner">
+    <a class="site-logo" href="/" aria-label="INSAI inc. home"><img src="/assets/img/untitled-1.jpeg" alt="" width="57" height="48"><span>INSAI inc.</span></a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+    <ul class="site-nav-list">
+      <li><a href="/">Home</a></li>
+      <li class="has-sub">
+        <button class="site-sub-toggle is-current" type="button" aria-expanded="false" aria-controls="sub-products">Products</button>
+        <ul class="site-sub" id="sub-products">
+          <li><a href="/digital-service-platform/">Digital Service Platform</a></li>
+          <li><a href="/ace-lumber-minerals/">ACE Lumber/Minerals</a></li>
+          <li><a href="/carematch/">CareMatch</a></li>
+          <li><a href="/mpay-treat-now-paylater/">MPay - Treat Now PayLater</a></li>
+          <li><a href="/deacon-scoring/">Deacon Scoring</a></li>
+          <li><a href="/digital-health-platform/">Digital Health Platform</a></li>
+          <li><a href="/agency-clinic-referral/" aria-current="page">Agency/Clinic Referral</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-workers">AI Enabled Digital Worker</button>
+        <ul class="site-sub" id="sub-workers">
+          <li><a href="/norma-ai-legal-admin/">Norma.AI - Legal Admin</a></li>
+          <li><a href="/avon-ai-biz-analyst/">Avon.AI - Biz Analyst</a></li>
+          <li><a href="/elba-ai-finance-analyst/">Elba.AI - Finance Analyst</a></li>
+          <li><a href="/mona-ai-project-manager/">Mona.AI - Project Manager</a></li>
+          <li><a href="/davi-ai-product-manager/">DaVi.AI - Product Manager</a></li>
+          <li><a href="/sakoon-ai-digiinsurance/">Sakoon AI - DigiInsurance</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-about">About Us</button>
+        <ul class="site-sub" id="sub-about">
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/team/">Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="cb">
+<div class="container">
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>ReferSimple</h1>
+                    <p class="hero-subtitle">Enable automated referrals and faster referral completion through secure portal between all agencies and clinics.</p>
+                </div>
+                <div class="hero-image">
+                    <img src="/assets/img/placeholder.svg" alt="ReferSimple Dashboard"> <!-- TODO: missing image -->
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Secure Collaboration" class="feature-image"> <!-- TODO: missing image -->
+                    <h3>Secure Collaboration</h3>
+                    <p>Access for all partners to collaborate on client journeys with MFA authentication. Share documents and track progress securely.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Custom Referral Flows" class="feature-image"> <!-- TODO: missing image -->
+                    <h3>Custom Referral Flows</h3>
+                    <p>Build and automate custom referral journeys between multiple agencies. Streamline the referral process and reduce completion time.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Unified Platform" class="feature-image"> <!-- TODO: missing image -->
+                    <h3>Unified Platform</h3>
+                    <p>Collaborate on client and patient needs on a single platform. Track referrals, share documents, and communicate seamlessly.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="visualization-section">
+            <div class="section-title">
+                <h2>Seamless Referral Network</h2>
+                <p>Watch how agencies collaborate to provide comprehensive care</p>
+            </div>
+            <div class="visualization-container" id="visualization">
+                <!-- Dynamic nodes will be added here via JavaScript -->
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.AOS) AOS.init({
+                duration: 800,
+                once: true
+            });
+
+            // Visualization setup
+            const container = document.getElementById('visualization');
+            const agencies = [
+                'Primary Care Clinic',
+                'Mental Health Center',
+                'Community Hospital',
+                'Specialist Clinic',
+                'Rehabilitation Center',
+                'Urgent Care',
+                'Family Practice',
+                'Wellness Center'
+            ];
+
+            // Create canvas for drawing connections
+            const canvas = document.createElement('canvas');
+            canvas.style.position = 'absolute';
+            canvas.style.top = '0';
+            canvas.style.left = '0';
+            canvas.style.width = '100%';
+            canvas.style.height = '100%';
+            canvas.style.pointerEvents = 'none';
+            container.appendChild(canvas);
+
+            // Set canvas size
+            function resizeCanvas() {
+                canvas.width = container.offsetWidth;
+                canvas.height = container.offsetHeight;
+            }
+            resizeCanvas();
+            window.addEventListener('resize', resizeCanvas);
+
+            const nodePositions = [];
+            let connections = [];
+            let currentJourney = 0;
+            let journeyQueued = false;
+            const journeys = [
+                // Primary Care -> Specialist -> Hospital
+                [0, 3, 2],
+                // Primary Care -> Mental Health -> Rehabilitation
+                [0, 1, 4],
+                // Urgent Care -> Hospital -> Rehabilitation
+                [5, 2, 4],
+                // Family Practice -> Specialist -> Wellness
+                [6, 3, 7]
+            ];
+
+            // Create and position nodes
+            agencies.forEach((agency, index) => {
+                const node = document.createElement('div');
+                node.className = 'node';
+                node.textContent = agency;
+                
+                // Calculate grid position
+                const gridSize = Math.ceil(Math.sqrt(agencies.length));
+                const row = Math.floor(index / gridSize);
+                const col = index % gridSize;
+                
+                const spacing = Math.min(container.offsetWidth, container.offsetHeight) * 0.22;
+                const offsetX = (container.offsetWidth - (gridSize - 1) * spacing) / 2;
+                const offsetY = (container.offsetHeight - (Math.ceil(agencies.length / gridSize) - 1) * spacing) / 2;
+                
+                const x = offsetX + col * spacing - 70;
+                const y = offsetY + row * spacing - 70;
+                
+                node.style.left = x + 'px';
+                node.style.top = y + 'px';
+                
+                nodePositions.push({x: x + 70, y: y + 70, agency});
+                container.appendChild(node);
+            });
+
+            // Function to create a connection
+            function createConnection(sourceIndex, targetIndex) {
+                return {
+                    source: sourceIndex,
+                    target: targetIndex,
+                    progress: 0,
+                    complete: false
+                };
+            }
+
+            // Function to start new journey
+            function startNewJourney() {
+                const journey = journeys[currentJourney];
+                connections = [];
+                
+                // Create connections for current journey
+                for (let i = 0; i < journey.length - 1; i++) {
+                    connections.push(createConnection(journey[i], journey[i + 1]));
+                }
+                
+                // Reset all nodes
+                document.querySelectorAll('.node').forEach(node => node.classList.remove('active'));
+                
+                // Activate first node in journey
+                document.querySelectorAll('.node')[journey[0]].classList.add('active');
+                
+                currentJourney = (currentJourney + 1) % journeys.length;
+            }
+
+            // Start first journey
+            startNewJourney();
+
+            // Animation function
+            function animate() {
+                const ctx = canvas.getContext('2d');
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                
+                let allComplete = true;
+                
+                // Draw connections
+                connections.forEach((conn, index) => {
+                    const source = nodePositions[conn.source];
+                    const target = nodePositions[conn.target];
+                    
+                    if (!conn.complete) {
+                        // Animate connection progress
+                        conn.progress = Math.min(1, conn.progress + 0.01);
+                        if (conn.progress === 1) {
+                            conn.complete = true;
+                            // Activate next node
+                            document.querySelectorAll('.node')[conn.target].classList.add('active');
+                        }
+                        allComplete = false;
+                    }
+                    
+                    ctx.beginPath();
+                    ctx.moveTo(source.x, source.y);
+                    
+                    // Calculate control points for curved line
+                    const midX = (source.x + target.x) / 2;
+                    const midY = (source.y + target.y) / 2;
+                    const offset = 50;
+                    const ctrl1x = midX + offset;
+                    const ctrl1y = midY - offset;
+                    const ctrl2x = midX - offset;
+                    const ctrl2y = midY + offset;
+                    
+                    // Draw path
+                    const endX = source.x + (target.x - source.x) * conn.progress;
+                    const endY = source.y + (target.y - source.y) * conn.progress;
+                    
+                    ctx.bezierCurveTo(ctrl1x, ctrl1y, ctrl2x, ctrl2y, endX, endY);
+                    
+                    // Gradient line
+                    const gradient = ctx.createLinearGradient(source.x, source.y, target.x, target.y);
+                    gradient.addColorStop(0, '#2563eb');
+                    gradient.addColorStop(1, '#3b82f6');
+                    
+                    ctx.strokeStyle = gradient;
+                    ctx.lineWidth = 3;
+                    ctx.stroke();
+                    
+                    // Draw arrow if connection is complete
+                    if (conn.progress > 0.9) {
+                        const angle = Math.atan2(target.y - source.y, target.x - source.x);
+                        const size = 10;
+                        
+                        ctx.beginPath();
+                        ctx.moveTo(endX, endY);
+                        ctx.lineTo(endX - size * Math.cos(angle - Math.PI/6),
+                                 endY - size * Math.sin(angle - Math.PI/6));
+                        ctx.lineTo(endX - size * Math.cos(angle + Math.PI/6),
+                                 endY - size * Math.sin(angle + Math.PI/6));
+                        ctx.closePath();
+                        
+                        ctx.fillStyle = '#3b82f6';
+                        ctx.fill();
+                    }
+                });
+                
+                // Start new journey if current one is complete
+                if (allComplete && connections.length > 0 && !journeyQueued) {
+                    journeyQueued = true;
+                    setTimeout(function () { journeyQueued = false; startNewJourney(); }, 1000);
+                }
+                
+                requestAnimationFrame(animate);
+            }
+            
+            animate();
+        });
+    </script>
+</div>
+<div class="pg">
+  <section class="pg-section pg-card" aria-labelledby="engine-h">
+    <h2 id="engine-h">Agency/Clinic Collaboration Engine</h2>
+    <p class="pg-lead">Enable automated referrals and faster referral completion through API marketplace between all agencies and clinics.</p>
+    <ul class="pg-list">
+      <li>Access for all partners to collaborate on client journeys</li>
+      <li>Collaborate on client and patient needs on a single platform.</li>
+      <li>Initiate MFA authentication for users at partner agencies and clinics</li>
+      <li>Collaborate on client needs, documents and other client journeys</li>
+      <li>Build custom referral journeys between multiple agencies</li>
+    </ul>
+    <p>Integrated with Digital service platform, Telus PS, Alayacare and other EMRs</p>
+    <a class="btn" href="mailto:jshah@insai.ca?subject=Agency%2FClinic%20Referral">Learn More</a>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="site-wrap">
+    <div class="site-footer-grid">
+      <div>
+        <h2>INSAI inc.</h2>
+        <address>
+          <ul class="office-list">
+          <li>4310 Sherwoodtowne Boulevard, Mississauga, Ontario L4Z 4C4, Canada</li>
+          <li>Level 23, Boulevard Plaza Tower - 2 Sheikh Mohammed bin Rashid Blvd - Dubai - United Arab Emirates</li>
+          </ul>
+          Phone: <a href="tel:+16479198539">647 919 8539</a><br>
+          Email: <a href="mailto:byou@insai.ca">byou@insai.ca</a>
+        </address>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul class="site-footer-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/norma-ai-legal-admin/">Norma.AI - Legal Admin</a></li>
+          <li><a href="/avon-ai-biz-analyst/">Avon.AI - Biz Analyst</a></li>
+          <li><a href="/elba-ai-finance-analyst/">Elba.AI - Finance Analyst</a></li>
+          <li><a href="/mona-ai-project-manager/">Mona.AI - Project Manager</a></li>
+          <li><a href="/davi-ai-product-manager/">DaVi.AI - Product Manager</a></li>
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/team/">Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul class="site-footer-links">
+          <li><a href="/digital-service-platform/">Digital Service Platform</a></li>
+          <li><a href="/ace-lumber-minerals/">ACE Lumber/Minerals</a></li>
+          <li><a href="/carematch/">CareMatch</a></li>
+          <li><a href="/mpay-treat-now-paylater/">MPay - Treat Now PayLater</a></li>
+          <li><a href="/deacon-scoring/">Deacon Scoring</a></li>
+          <li><a href="/digital-health-platform/">Digital Health Platform</a></li>
+          <li><a href="/agency-clinic-referral/">Agency/Clinic Referral</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-copy">Copyright &copy; 2024 INSAI INC. - All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
