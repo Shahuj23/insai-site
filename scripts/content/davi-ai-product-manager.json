@@ -1,0 +1,374 @@
+{
+  "slug": "davi-ai-product-manager",
+  "product": "DaVi.AI",
+  "title": "DaVi.AI Product Manager: Autonomous AI Product Manager | INSAI inc.",
+  "meta_description": "DaVi.AI is an autonomous AI product manager that runs feature requests and sprint planning in Jira, syncs roadmaps to Confluence and tracks OKRs for your teams.",
+  "tagline": "An AI product manager for research, roadmaps, sprints and OKRs.",
+  "eyebrow": "Product management",
+  "h1": "DaVi.AI Product Manager",
+  "lead": "AI product manager driving innovation and growth.",
+  "highlights": [
+    "Feature requests and sprint planning",
+    "Roadmaps synced to Confluence",
+    "Meeting summaries",
+    "OKR tracking"
+  ],
+  "spec": [
+    [
+      "Category",
+      "AI employee for product management"
+    ],
+    [
+      "Built for",
+      "Product leaders, product managers, product ops and agile teams"
+    ],
+    [
+      "Works in",
+      "Microsoft Teams, Google Meet, Outlook, Gmail, Jira, Confluence"
+    ],
+    [
+      "Delivers",
+      "Research briefs, roadmaps, sprint plans, OKR reports"
+    ]
+  ],
+  "problem": {
+    "title": "Product managers are buried in backlog admin.",
+    "intro": "Feature requests arrive from sales, support and customers through every channel. Grooming, sprint prep, roadmap updates and status reporting take the time that should go into research and strategy.",
+    "before_label": "Without DaVi.AI",
+    "before": [
+      "Feature requests are scattered across email, chat and meeting notes",
+      "Backlog grooming and sprint prep happen the night before planning",
+      "The roadmap in Confluence is out of date by the time it is shared",
+      "OKR progress is collected by hand at the end of the quarter",
+      "Market research is the first thing dropped when the sprint gets busy"
+    ],
+    "after_label": "With DaVi.AI",
+    "after": [
+      "DaVi.AI collects feature requests, groups duplicates and links them to Jira",
+      "Sprint plans arrive drafted, with story point estimates and capacity checks",
+      "Roadmaps sync to Confluence as priorities change",
+      "OKR progress updates flow from Jira into Confluence reports",
+      "DaVi.AI conducts product research and market analysis on request"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your product teams",
+    "intro": "The outcomes product leaders look for when they assign work to DaVi.AI.",
+    "items": [
+      {
+        "name": "Sprint planning that starts prepared",
+        "text": "The team walks into planning with a drafted sprint, estimates and a capacity check, and spends the meeting on trade-offs."
+      },
+      {
+        "name": "A roadmap people trust",
+        "text": "The Confluence roadmap reflects current priorities, so stakeholders stop asking which version is real."
+      },
+      {
+        "name": "No lost feature requests",
+        "text": "Every request is captured, deduplicated and linked to Jira, with the original requester attached."
+      },
+      {
+        "name": "Meeting follow-ups that actually happen",
+        "text": "Stakeholder reviews end with a summary of decisions and owners in everyone's inbox."
+      },
+      {
+        "name": "OKRs tracked without the scramble",
+        "text": "Progress is synced from the work itself, so quarter end is a review, not a data collection exercise."
+      },
+      {
+        "name": "Time back for strategy",
+        "text": "Research briefs and strategy recommendations arrive drafted, leaving product managers time to talk to customers and decide."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "Product Strategy & Development for every product team",
+    "intro": "Deploy autonomous AI agents trained on private LLMs for your enterprise. Our AI employees integrate seamlessly with your team, attend meetings, and deliver measurable business outcomes. DaVi.AI is the AI employee for product teams. It is usually sponsored by the head of product and introduced with one product team first.",
+    "items": [
+      {
+        "tag": "Product leadership",
+        "name": "Heads of product",
+        "text": "Leaders get roadmap, OKR and portfolio views that stay current, and strategy recommendations they can test in planning."
+      },
+      {
+        "tag": "Product management",
+        "name": "Product managers",
+        "text": "PMs hand DaVi.AI the request triage, backlog grooming and meeting summaries, and keep the decisions."
+      },
+      {
+        "tag": "Product ops",
+        "name": "Product operations",
+        "text": "Product ops teams standardize how requests, roadmaps and OKRs are captured across teams, with DaVi.AI doing the upkeep."
+      },
+      {
+        "tag": "Agile delivery",
+        "name": "Engineering and agile teams",
+        "text": "Scrum masters and engineering leads get sprint plans with story point estimates and velocity context before planning starts."
+      }
+    ]
+  },
+  "features": {
+    "title": "What DaVi.AI does for product teams",
+    "intro": "AI product manager driving innovation and growth. DaVi.AI works inside Jira, Confluence, Microsoft Teams, Google Meet, Outlook and Gmail. It prepares the work and your product managers make the calls.",
+    "items": [
+      {
+        "name": "Product research and market analysis",
+        "text": "Conducts product research and market analysis: DaVi.AI compiles research briefs from customer feedback, request history and the sources you provide.",
+        "points": [
+          "Research briefs on request",
+          "Feedback themes from requests",
+          "Market notes from sources you supply"
+        ]
+      },
+      {
+        "name": "Feature requests and prioritization",
+        "text": "DaVi.AI collects feature requests from email, chat and meetings, groups duplicates and scores them against your prioritization framework.",
+        "points": [
+          "Requests linked to Jira issues",
+          "Duplicate detection",
+          "Scoring framework you define"
+        ]
+      },
+      {
+        "name": "Sprint planning",
+        "text": "AI-powered sprint planning in Jira: story point estimation, capacity checks against sprint velocity and a draft sprint for the team to adjust.",
+        "points": [
+          "Story point estimates",
+          "Velocity and capacity checks",
+          "Draft sprint for team review"
+        ]
+      },
+      {
+        "name": "Roadmap and backlog management",
+        "text": "Manages product roadmap and backlog, with roadmaps that sync to your Confluence workspace as priorities change.",
+        "points": [
+          "Roadmap pages in Confluence",
+          "Backlog grooming in Jira",
+          "Release schedule views"
+        ]
+      },
+      {
+        "name": "Strategy recommendations",
+        "text": "Generates product strategy recommendations, with each one linked to the evidence behind it so product leaders can test it in planning.",
+        "points": [
+          "Evidence linked to each recommendation",
+          "Market opportunity notes",
+          "Options framed for a decision"
+        ]
+      },
+      {
+        "name": "Meetings and scheduling",
+        "text": "Schedules meetings through Outlook and Gmail, joins stakeholder reviews on Microsoft Teams and Google Meet, and sends meeting summaries with decisions and actions.",
+        "points": [
+          "Scheduling through Outlook and Gmail",
+          "Joins Teams and Google Meet",
+          "Summaries with decisions and owners"
+        ]
+      },
+      {
+        "name": "OKR tracking and progress",
+        "text": "DaVi.AI syncs progress updates from Jira, builds OKR reports in Confluence and shares updates through Teams and Meet.",
+        "points": [
+          "Key results linked to Jira work",
+          "OKR reports in Confluence",
+          "At-risk objectives flagged"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "A product cycle with DaVi.AI",
+    "intro": "From a raw request to a measured outcome.",
+    "steps": [
+      {
+        "name": "Collect",
+        "text": "DaVi.AI gathers requests and feedback from the channels you connect and links them to Jira."
+      },
+      {
+        "name": "Prioritize",
+        "text": "It scores requests, grooms the backlog and proposes roadmap changes for the product manager."
+      },
+      {
+        "name": "Plan",
+        "text": "Before sprint planning, DaVi.AI drafts the sprint with estimates and capacity checks. The team adjusts and commits."
+      },
+      {
+        "name": "Sync",
+        "text": "Approved changes update Jira and the Confluence roadmap, and stakeholders get a summary."
+      },
+      {
+        "name": "Measure",
+        "text": "OKR progress is tracked from Jira and reported in Confluence on the cadence you set."
+      }
+    ]
+  },
+  "api": {
+    "title": "Plug DaVi.AI into your product stack",
+    "intro": "DaVi.AI is an agent you can assign product work to, attach to meetings and receive research, plans and reports from.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/agents/davi/requests",
+        "text": "Submit a feature request from a portal, CRM note or support tool."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/agents/davi/tasks",
+        "text": "Assign a task: research_brief, request_triage, sprint_plan, roadmap_update or okr_report."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks/{id}",
+        "text": "Get task status and the work product."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/tasks/{id}/approvals",
+        "text": "Approve a drafted sprint plan or roadmap change so DaVi.AI applies it in Jira or Confluence."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/agents/davi/okrs?quarter=2027-Q1",
+        "text": "List objectives and key results with progress synced from Jira."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/meetings/{id}/attendees",
+        "text": "Attach DaVi.AI to a Teams or Google Meet review for a meeting summary."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "task.completed",
+        "text": "Sent when a research brief, sprint plan or report is ready."
+      }
+    ],
+    "python": "import os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Ask DaVi.AI to draft the next sprint from the Jira backlog\ntask = session.post(f\"{API}/agents/davi/tasks\", json={\n    \"type\": \"sprint_plan\",\n    \"jira\": {\"board_id\": 42, \"sprint\": \"Sprint 2027.03\"},\n    \"capacity\": {\"engineers\": 6, \"days_off\": {\"eng_04\": 2}},\n    \"priorities\": [\"checkout-redesign\", \"sso-for-enterprise\"],\n    \"estimate_unpointed\": True,\n}).json()\n\nwhile (task := session.get(f\"{API}/tasks/{task['id']}\").json())[\"status\"] not in (\"completed\", \"failed\"):\n    time.sleep(10)\n\nplan = task[\"output\"]\nprint(f\"Planned {plan['points_planned']} of {plan['capacity_points']} points\")\nfor issue in plan[\"issues\"]:\n    print(f\"  {issue['key']} {issue['summary']} ({issue['estimate']} pts)\")\n\n# 2. After the team reviews the draft, approve it so DaVi.AI updates Jira\nsession.post(f\"{API}/tasks/{task['id']}/approvals\", json={\n    \"decision\": \"approve\",\n    \"approved_by\": \"pm-checkout@example.com\",\n    \"changes\": [{\"remove\": \"CHK-212\"}, {\"add\": \"CHK-219\"}],\n}).raise_for_status()\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/agents/davi/requests \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"title\": \"Bulk export of invoices to CSV\",\n    \"description\": \"Finance admins want to export all invoices for a date range.\",\n    \"source\": \"support_ticket\",\n    \"source_ref\": \"SUP-48213\",\n    \"requester\": \"support-team@example.com\",\n    \"product_area\": \"billing\"\n  }'\n",
+    "webhook": "{\n  \"type\": \"task.completed\",\n  \"created_at\": \"2026-03-30T16:20:05Z\",\n  \"data\": {\n    \"task_id\": \"tsk_0b6d\",\n    \"agent\": \"davi\",\n    \"task_type\": \"okr_report\",\n    \"quarter\": \"2027-Q1\",\n    \"status\": \"completed\",\n    \"confluence_page\": \"https://example.atlassian.net/wiki/spaces/PROD/pages/OKR-2027-Q1\",\n    \"objectives_at_risk\": [\n      \"Improve self-serve onboarding\"\n    ]\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Works with the tools your product team uses",
+    "intro": "DaVi.AI runs inside your planning, documentation, meeting and mail tools. Each connection is granted by your administrator.",
+    "items": [
+      {
+        "name": "Microsoft Teams",
+        "text": "Joins stakeholder reviews and planning sessions, answers questions in chat and shares OKR updates."
+      },
+      {
+        "name": "Google Meet",
+        "text": "Attends reviews on Google Meet and sends meeting summaries with decisions and owners."
+      },
+      {
+        "name": "Outlook",
+        "text": "Schedules reviews and planning sessions, and sends summaries and updates."
+      },
+      {
+        "name": "Gmail",
+        "text": "Handles the same scheduling and summary flow for teams on Google Workspace."
+      },
+      {
+        "name": "Jira",
+        "text": "Links feature requests, grooms the backlog, estimates story points and applies approved sprint plans."
+      },
+      {
+        "name": "Confluence",
+        "text": "Keeps roadmap pages current and publishes research briefs and OKR reports."
+      }
+    ]
+  },
+  "security": {
+    "title": "Designed to protect your product plans",
+    "intro": "Roadmaps and strategy are confidential by nature, so DaVi.AI is designed to keep them inside your organization and make every change traceable.",
+    "items": [
+      {
+        "name": "Data stays in your tenant",
+        "text": "DaVi.AI is designed to keep documents, prompts and work products inside your organization's tenant, separate from other customers. Private model deployment can be discussed on request: INSAI's private LLM offerings are on the roadmap."
+      },
+      {
+        "name": "Scoped access to connected tools",
+        "text": "DaVi.AI only sees the Jira boards, Confluence spaces, mailboxes and meetings you connect, with permissions set per connection."
+      },
+      {
+        "name": "Human approval for outbound actions",
+        "text": "Messages to customers or partners, and anything else that leaves your organization, wait for approval from a named product manager."
+      },
+      {
+        "name": "Audit log of agent actions",
+        "text": "Requests triaged, estimates made, Jira and Confluence changes applied and approvals given are recorded in an audit log."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How product teams roll out DaVi.AI",
+    "intro": "INSAI works the same way on every engagement: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map your request channels, prioritization framework, sprint rhythm, roadmap pages and OKRs.",
+        "points": [
+          "Request sources and framework",
+          "Jira boards and Confluence spaces",
+          "OKR structure and owners"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Connect one team's Jira board and Confluence space and have DaVi.AI triage requests and draft a sprint.",
+        "points": [
+          "One board connected",
+          "First triage and sprint draft",
+          "PM feedback session"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run DaVi.AI live with one product team through planning, reviews and OKR updates.",
+        "points": [
+          "Live sprint planning",
+          "Meeting summaries",
+          "Audit log review with IT"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Add more teams and products, and standardize roadmaps and OKR reporting across the organization.",
+        "points": [
+          "More teams and products",
+          "Shared roadmap and OKR formats",
+          "Ongoing support and tuning"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does DaVi.AI make product decisions?",
+      "a": "No. DaVi.AI prepares research, prioritization, sprint drafts and recommendations. Product managers decide, and approved changes are what reach Jira and Confluence."
+    },
+    {
+      "q": "Which tools does it work with?",
+      "a": "Microsoft Teams, Google Meet, Outlook, Gmail, Jira and Confluence."
+    },
+    {
+      "q": "How does it estimate story points?",
+      "a": "From your team's past estimates and sprint velocity in Jira. Estimates are drafts for the team to accept or change during planning."
+    },
+    {
+      "q": "Can we use our own prioritization framework?",
+      "a": "Yes. You define the scoring criteria, and DaVi.AI applies them consistently to every request and shows its reasoning."
+    },
+    {
+      "q": "Who usually owns the rollout?",
+      "a": "The head of product usually sponsors it, with product ops and IT setting up connections. Rollout starts with one product team before expanding."
+    }
+  ],
+  "related": [
+    "mona-ai-project-manager",
+    "avon-ai-biz-analyst",
+    "elba-ai-finance-analyst"
+  ],
+  "cta": {
+    "title": "Let DaVi.AI prepare your next sprint",
+    "text": "Book a demo, then assign DaVi.AI one team's backlog in a pilot and walk into your next planning session with a drafted sprint."
+  }
+}

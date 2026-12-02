@@ -1,0 +1,383 @@
+{
+  "slug": "carematch",
+  "product": "CareMatch",
+  "title": "CareMatch: Case Management for Community Social Services | INSAI inc.",
+  "meta_description": "CareMatch connects settlement, language, employment, mental health, food bank and housing services in one client record, from online intake to follow-up.",
+  "tagline": "One client record across every community program.",
+  "eyebrow": "Community social services",
+  "h1": "CareMatch",
+  "lead": "Transform community social services with a comprehensive care management platform. Connect services, track outcomes, and improve lives together.",
+  "highlights": [
+    "Online multi-service intake",
+    "Assessments and case checklists",
+    "Workshops and attendance",
+    "Follow-ups and warm handoffs"
+  ],
+  "spec": [
+    [
+      "Category",
+      "Case management for community agencies"
+    ],
+    [
+      "Built for",
+      "Settlement, newcomer and family service organizations"
+    ],
+    [
+      "Programs covered",
+      "Settlement, language, employment, mental health, food bank, housing, health"
+    ],
+    [
+      "Connects to",
+      "FileMaker Data API, PostgreSQL, Amazon S3, email"
+    ]
+  ],
+  "problem": {
+    "title": "Clients move between programs. Their records usually do not.",
+    "intro": "A newcomer family might need settlement support, language classes, a food bank referral and a mental health check in the same month. When every program keeps its own spreadsheet or intake form, staff re-ask the same questions and nobody sees the whole journey.",
+    "before_label": "Without CareMatch",
+    "before": [
+      "Clients repeat their story at every program desk",
+      "Intake lives on paper, in email and in separate databases",
+      "Urgent needs, such as a mental health contact, are easy to miss",
+      "Workshop sign-ups and attendance are tracked by hand",
+      "Managers rebuild the same reports from several sources"
+    ],
+    "after_label": "With CareMatch",
+    "after": [
+      "One profile per client, with household members and income in one place",
+      "A single online intake that routes to each service",
+      "Urgent-contact flags travel with the case to the right worker",
+      "Program schedules, sign-ups, cancellations and attendance in one system",
+      "Live case and client dashboards for program leads"
+    ]
+  },
+  "audiences": {
+    "title": "Built around how community agencies actually work",
+    "intro": "CareMatch is shaped for multi-program organizations that serve the same people across many services.",
+    "items": [
+      {
+        "tag": "Settlement",
+        "name": "Newcomer and settlement agencies",
+        "text": "Run settlement intake, assessments and meetings, and connect clients to language, employment and housing support."
+      },
+      {
+        "tag": "Language",
+        "name": "Language training providers",
+        "text": "Capture LINC, ESL and French training needs at intake and record language assessments against the client profile."
+      },
+      {
+        "tag": "Health and wellness",
+        "name": "Community health and mental health teams",
+        "text": "Track health access, physician and emergency visit history alongside mental health intake and meetings."
+      },
+      {
+        "tag": "Food security",
+        "name": "Food bank and family programs",
+        "text": "Record food bank intake, preferred agency, high-risk delivery needs and every visit received."
+      }
+    ]
+  },
+  "features": {
+    "title": "Everything a caseworker needs on one screen",
+    "intro": "Each feature below is part of the CareMatch platform, from the client-facing portal to the staff dashboard.",
+    "items": [
+      {
+        "name": "Online intake for the whole household",
+        "text": "A guided, multi-page intake collects the client, household members and income once, then reuses it for every program.",
+        "points": [
+          "Household and family member records",
+          "Income and finance details",
+          "Service selection at intake"
+        ]
+      },
+      {
+        "name": "Service intakes by program",
+        "text": "Dedicated intake flows for language, settlement, mental health, food bank, health, employment and housing.",
+        "points": [
+          "Urgent contact flag for mental health",
+          "Preferred food bank agency and high-risk delivery",
+          "Program-specific questions"
+        ]
+      },
+      {
+        "name": "Meetings and appointments",
+        "text": "Clients and staff book, update and cancel meetings for each service, so every appointment sits on the client's record.",
+        "points": [
+          "Settlement, employment, health and housing meetings",
+          "Mental health meetings",
+          "Change and cancellation history"
+        ]
+      },
+      {
+        "name": "Assessments and case checklists",
+        "text": "Structured settlement and language assessments, with case checklists that show what has been done and what is next.",
+        "points": [
+          "Settlement assessment",
+          "Language assessment",
+          "Checklist per case"
+        ]
+      },
+      {
+        "name": "Workshops and programs",
+        "text": "Publish program schedules, let clients sign up or cancel, and record attendance against each session.",
+        "points": [
+          "Program and workshop schedule",
+          "Online sign-up and cancellation",
+          "Attendance and history"
+        ]
+      },
+      {
+        "name": "Follow-ups and warm handoffs",
+        "text": "Log follow-ups and pass clients between services with the context intact, so no one falls through the cracks.",
+        "points": [
+          "Follow-up log per client",
+          "Partner agencies linked to the case",
+          "Shared notes across programs"
+        ]
+      },
+      {
+        "name": "Health and food security history",
+        "text": "See health access, physicians, emergency visits, direct health services and food bank visits in one timeline.",
+        "points": [
+          "Physician and health access records",
+          "Emergency visit history",
+          "Food bank visits received"
+        ]
+      },
+      {
+        "name": "Documents and dashboards",
+        "text": "Clients upload documents securely, and program leads see case and client charts in an admin dashboard.",
+        "points": [
+          "Secure document upload and removal",
+          "Case and client charts",
+          "Volunteer and donor registration"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "From first contact to lasting outcomes",
+    "intro": "A typical client journey in CareMatch.",
+    "steps": [
+      {
+        "name": "Intake",
+        "text": "The client completes one online intake for themselves and their household, or a worker completes it with them."
+      },
+      {
+        "name": "Route",
+        "text": "Each requested service gets its own case, and urgent flags reach the right team right away."
+      },
+      {
+        "name": "Assess and meet",
+        "text": "Workers run assessments, book meetings and work through the case checklist."
+      },
+      {
+        "name": "Connect",
+        "text": "Clients join workshops and programs, and warm handoffs move them to the next service."
+      },
+      {
+        "name": "Follow up and report",
+        "text": "Follow-ups close the loop, and dashboards show caseloads and outcomes by program."
+      }
+    ]
+  },
+  "api": {
+    "title": "Plug CareMatch into the systems you already run",
+    "intro": "CareMatch can sit on top of an existing system of record such as FileMaker, or run on its own database. The API lets your team move intake, cases and attendance in and out.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/clients",
+        "text": "Create a client with household members and income."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/clients/{id}/intakes",
+        "text": "Open a service intake (settlement, language, mental_health, food_bank, health, employment, housing)."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/cases/{id}/meetings",
+        "text": "Book, move or cancel a meeting on a case."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/cases/{id}/assessments",
+        "text": "Record a settlement or language assessment."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/programs?from=2026-01-01",
+        "text": "List program and workshop sessions."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/programs/{id}/attendance",
+        "text": "Mark attendance for a session."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "case.flagged_urgent",
+        "text": "Sent when an intake is flagged for urgent contact."
+      }
+    ],
+    "python": "import os\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Create the client and household once\nclient = session.post(f\"{API}/clients\", json={\n    \"first_name\": \"Amina\",\n    \"last_name\": \"Rahman\",\n    \"preferred_language\": \"ar\",\n    \"household\": [{\"first_name\": \"Omar\", \"relationship\": \"child\", \"birth_year\": 2016}],\n}).json()\n\n# 2. Open the services she asked for at intake\nfor service in (\"settlement\", \"language\", \"food_bank\"):\n    session.post(f\"{API}/clients/{client['id']}/intakes\", json={\n        \"service\": service,\n        \"answers\": {\"program\": \"LINC\"} if service == \"language\" else {},\n    }).raise_for_status()\n\n# 3. Pull this week's workshops and enrol her in the first open seat\nsessions = session.get(f\"{API}/programs\", params={\"from\": \"2026-01-05\", \"to\": \"2026-01-11\"}).json()\nopen_seat = next(s for s in sessions[\"data\"] if s[\"seats_left\"] > 0)\nsession.post(f\"{API}/programs/{open_seat['id']}/registrations\", json={\"client_id\": client[\"id\"]})\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/cases/case_8f2c/meetings \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"service\": \"settlement\",\n    \"starts_at\": \"2026-01-08T14:00:00-05:00\",\n    \"mode\": \"in_person\",\n    \"notes\": \"Bring PR card and lease\"\n  }'\n",
+    "webhook": "{\n  \"type\": \"case.flagged_urgent\",\n  \"created_at\": \"2026-01-06T10:22:31Z\",\n  \"data\": {\n    \"case_id\": \"case_8f2c\",\n    \"client_id\": \"cli_19ab\",\n    \"service\": \"mental_health\",\n    \"reason\": \"urgent_contact_requested\",\n    \"assigned_team\": \"mental-health-intake\"\n  }\n}\n"
+  },
+  "security": {
+    "title": "Client trust is the whole job",
+    "intro": "CareMatch holds sensitive personal, health and income information, so access is designed to be narrow by default.",
+    "items": [
+      {
+        "name": "Role-based access",
+        "text": "Clients see their own record. Workers see the programs they serve. Program leads see dashboards."
+      },
+      {
+        "name": "Secure documents",
+        "text": "Uploaded documents are stored in private cloud storage and served only to authorized users."
+      },
+      {
+        "name": "Account security",
+        "text": "Email verification at sign-up and time-limited password reset links."
+      },
+      {
+        "name": "Your system of record",
+        "text": "Keep FileMaker or your existing database as the source of truth, with CareMatch as the client and staff experience on top."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How agencies go live",
+    "intro": "INSAI works the same way it has since 2019: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map your programs, intake forms and reporting needs with the people who run them.",
+        "points": [
+          "Program and service inventory",
+          "Current intake and data sources",
+          "Reporting requirements"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Stand up your intake and one or two programs with your real questions and fields.",
+        "points": [
+          "Branded client portal",
+          "Program-specific intake",
+          "Staff walkthrough"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run live with a subset of programs, connect your system of record and tune the workflow.",
+        "points": [
+          "System of record connection",
+          "Workshop schedule and attendance",
+          "Feedback loop with staff"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Roll out to every program, add dashboards and train new staff.",
+        "points": [
+          "All services onboarded",
+          "Admin dashboards",
+          "Ongoing support"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Do we have to replace our current database?",
+      "a": "No. CareMatch can read and write to an existing system of record, such as FileMaker, or run on its own database if you are starting fresh."
+    },
+    {
+      "q": "Can clients complete intake themselves?",
+      "a": "Yes. The intake is an online, multi-page flow that clients can complete on their own or with a worker, including household members and income."
+    },
+    {
+      "q": "Which programs are supported?",
+      "a": "Settlement, language training (LINC, ESL and French), employment, mental health, food bank, health and housing, plus workshops and community programs."
+    },
+    {
+      "q": "How are urgent needs handled?",
+      "a": "Intake can flag a case for urgent contact, for example in mental health, so it reaches the right team without waiting in a general queue."
+    },
+    {
+      "q": "Can partner agencies collaborate on a case?",
+      "a": "Yes. Partner agencies can be linked to a case, and our Agency/Clinic Referral product extends this into full referral journeys between organizations."
+    }
+  ],
+  "related": [
+    "agency-clinic-referral",
+    "digital-service-platform",
+    "digital-health-platform"
+  ],
+  "cta": {
+    "title": "See CareMatch running your intake",
+    "text": "Book a demo. Send us your current intake form and we will show it working in CareMatch, end to end."
+  },
+  "benefits": {
+    "title": "What changes for your agency",
+    "intro": "The day-to-day difference for clients, caseworkers and program leads.",
+    "items": [
+      {
+        "name": "Clients tell their story once",
+        "text": "One intake covers the household, income and every service requested, so no one repeats the same answers at each desk."
+      },
+      {
+        "name": "Urgent needs surface right away",
+        "text": "Urgent-contact flags travel with the case, so a mental health request does not wait in a general queue."
+      },
+      {
+        "name": "Caseworkers see the whole journey",
+        "text": "Meetings, assessments, follow-ups, workshops, health access and food bank visits sit on one timeline."
+      },
+      {
+        "name": "Programs fill and run smoothly",
+        "text": "Clients sign up for workshops online, cancellations free seats, and attendance is recorded without paper lists."
+      },
+      {
+        "name": "Reporting stops being a project",
+        "text": "Case and client dashboards replace the monthly scramble to merge spreadsheets from each program."
+      },
+      {
+        "name": "Keep the systems you trust",
+        "text": "Run CareMatch on top of your existing system of record instead of migrating everything on day one."
+      }
+    ]
+  },
+  "integrations": {
+    "title": "Works with your existing stack",
+    "intro": "CareMatch connects to the systems community agencies already use.",
+    "items": [
+      {
+        "name": "FileMaker",
+        "text": "Read and write clients, cases, meetings, assessments and attendance through the FileMaker Data API, keeping FileMaker as the system of record."
+      },
+      {
+        "name": "PostgreSQL",
+        "text": "Run the online intake, client accounts and service cases on a managed PostgreSQL database."
+      },
+      {
+        "name": "Amazon S3",
+        "text": "Store client documents and profile images in private cloud storage."
+      },
+      {
+        "name": "Email",
+        "text": "Send welcome, intake confirmation, verification and password reset emails from your organization's address."
+      },
+      {
+        "name": "Agency/Clinic Referral",
+        "text": "Extend partner agencies on a case into full referral journeys between organizations."
+      },
+      {
+        "name": "CareHub Digital Health Platform",
+        "text": "Share health access and appointment context with care teams."
+      }
+    ]
+  }
+}

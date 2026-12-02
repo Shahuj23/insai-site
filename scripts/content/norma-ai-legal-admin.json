@@ -1,0 +1,383 @@
+{
+  "slug": "norma-ai-legal-admin",
+  "product": "Norma.AI",
+  "title": "Norma.AI Legal Assistant: AI Employee for Legal Ops | INSAI inc.",
+  "meta_description": "Norma.AI, now in public beta, is an AI legal assistant that reviews contracts, tracks compliance deadlines and joins legal meetings for in-house legal teams.",
+  "tagline": "An AI legal assistant for contract review and compliance tracking.",
+  "eyebrow": "Legal operations",
+  "h1": "Norma.AI Legal Assistant",
+  "lead": "Enterprise-grade AI legal assistant that transforms legal operations.",
+  "highlights": [
+    "Public beta now live",
+    "Contract review and redline summaries",
+    "Compliance tracking and deadline monitoring",
+    "Post-meeting legal analysis"
+  ],
+  "spec": [
+    [
+      "Category",
+      "AI employee for legal operations"
+    ],
+    [
+      "Built for",
+      "In-house legal, legal ops, law firm administration and compliance teams"
+    ],
+    [
+      "Works in",
+      "Microsoft Teams, Google Meet, Zoom, Outlook, Gmail, Slack"
+    ],
+    [
+      "Status",
+      "Public beta (Beta Now Live)"
+    ]
+  ],
+  "problem": {
+    "title": "Legal teams spend their best hours on work that is not legal judgment.",
+    "intro": "Contract intake, first-pass review, deadline calendars and meeting follow-ups pile up in inboxes and chat threads. Norma.AI takes on that administrative load so lawyers and legal operations staff can spend their time on the decisions only they can make.",
+    "before_label": "Without Norma.AI",
+    "before": [
+      "Contracts wait in a shared inbox until someone has time for a first read",
+      "Clause positions are checked against the playbook from memory",
+      "Regulatory and filing deadlines live in personal calendars and spreadsheets",
+      "Action items from legal meetings are lost in notes nobody circulates",
+      "Status requests from the business interrupt counsel all day"
+    ],
+    "after_label": "With Norma.AI",
+    "after": [
+      "Norma.AI picks up each contract, runs a first-pass review and returns a redline summary",
+      "Deviations from your playbook are flagged with the clause and a suggested position",
+      "Obligations and deadlines sit in one compliance register with automated reminders",
+      "Norma.AI attends the meeting and circulates post-meeting legal analysis for review",
+      "Business users check review status with Norma.AI in Teams or Slack"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your legal team",
+    "intro": "The outcomes legal leaders look for when they assign work to Norma.AI.",
+    "items": [
+      {
+        "name": "Faster first drafts of every review",
+        "text": "Counsel start from a redline summary with the issues already pulled out, instead of a blank first read."
+      },
+      {
+        "name": "Fewer missed deadlines",
+        "text": "Filing dates, renewals and regulatory obligations live in one register, and owners are reminded before the date, not after."
+      },
+      {
+        "name": "Meeting follow-ups that actually happen",
+        "text": "Every legal meeting ends with a circulated summary, an issues list and named owners for each action."
+      },
+      {
+        "name": "A consistent playbook",
+        "text": "Every agreement is checked against the same positions and fallback language, whoever is on the desk that day."
+      },
+      {
+        "name": "Fewer status interruptions",
+        "text": "The business asks Norma.AI where a contract stands, so counsel are not pulled out of focused work to answer."
+      },
+      {
+        "name": "Visibility for legal ops",
+        "text": "Workload, review status and upcoming deadlines are visible across the team without a manual tracker."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "Legal Operations & Administration, for the teams that run it",
+    "intro": "Deploy autonomous AI agents trained on private LLMs for your enterprise. Our AI employees integrate seamlessly with your team, attend meetings, and deliver measurable business outcomes. Norma.AI is the AI employee for legal work. It is usually sponsored by the general counsel or head of legal operations and rolled out one team at a time.",
+    "items": [
+      {
+        "tag": "In-house legal",
+        "name": "Corporate legal departments",
+        "text": "Counsel hand Norma.AI the first-pass review of NDAs, vendor agreements and commercial contracts, then make the call on the issues it flags."
+      },
+      {
+        "tag": "Legal ops",
+        "name": "Legal operations teams",
+        "text": "Legal ops leads use Norma.AI to run intake, track review status across agreements and report on workload without chasing updates."
+      },
+      {
+        "tag": "Law firms",
+        "name": "Law firm administration",
+        "text": "Firm administrators and practice support staff use Norma.AI for document management, matter deadlines and meeting follow-ups so lawyers stay on client work."
+      },
+      {
+        "tag": "Compliance",
+        "name": "Compliance and risk functions",
+        "text": "Compliance teams keep a live register of obligations, deadlines and training schedules, with reminders sent to the owners who need them."
+      }
+    ]
+  },
+  "features": {
+    "title": "What Norma.AI does on the legal team",
+    "intro": "Enterprise-grade AI legal assistant that transforms legal operations. Norma.AI is in public beta, and every capability below assists legal professionals: Norma.AI prepares the work and a lawyer or authorized reviewer decides. It does not provide legal advice.",
+    "items": [
+      {
+        "name": "Document review and management",
+        "text": "Autonomously handles legal document review and management, from intake through to a filed, searchable record.",
+        "points": [
+          "Contract intake from email and chat",
+          "Document classification and tagging",
+          "Version tracking per agreement"
+        ]
+      },
+      {
+        "name": "Automated contract review",
+        "text": "Norma.AI reads each agreement against your playbook, identifies risks and returns a redline summary with recommended positions for the reviewer.",
+        "points": [
+          "Clause extraction and comparison to the playbook",
+          "Risk flags with the source clause quoted",
+          "Redline summary for counsel sign-off"
+        ]
+      },
+      {
+        "name": "Compliance tracking and deadline monitoring",
+        "text": "Manages compliance tracking and deadline monitoring in one register, so filings, renewals and regulatory dates are not left to personal calendars.",
+        "points": [
+          "Obligation and deadline register",
+          "Automated reminders to owners",
+          "Training schedules and completion records"
+        ]
+      },
+      {
+        "name": "Meeting attendance and legal analysis",
+        "text": "Attends meetings and contributes post-meeting legal analysis: Norma.AI joins as a participant, captures the legal points raised and circulates a summary to the team.",
+        "points": [
+          "Joins Microsoft Teams, Google Meet and Zoom",
+          "Action items with owners",
+          "Issues list for counsel review"
+        ]
+      },
+      {
+        "name": "Legal assistance in chat",
+        "text": "Legal staff ask Norma.AI questions in Teams or Slack and get answers grounded in your own templates, policies and prior agreements, with the source cited.",
+        "points": [
+          "Answers from your approved knowledge",
+          "Source citation on every answer",
+          "Escalation to a named lawyer"
+        ]
+      },
+      {
+        "name": "Review status dashboard",
+        "text": "Track review status and manage many agreements from one dashboard, with each item showing who holds it and what is outstanding.",
+        "points": [
+          "Queue by agreement type and priority",
+          "Assignee and due date per item",
+          "Exportable workload reports"
+        ]
+      },
+      {
+        "name": "Inbox and calendar handling",
+        "text": "Norma.AI works from Outlook or Gmail to acknowledge requests, schedule review calls and send reminders. Messages that leave your organization wait for approval.",
+        "points": [
+          "Request acknowledgement and triage",
+          "Scheduling for review calls",
+          "Draft replies held for human approval"
+        ]
+      },
+      {
+        "name": "Regulatory change watch",
+        "text": "For the regulations you choose to track, Norma.AI summarizes what changed and lists the internal policies and agreements the compliance owner may want to assess.",
+        "points": [
+          "Watchlist you control",
+          "Plain language change summaries",
+          "Impact list for the owner"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "How a contract moves through Norma.AI",
+    "intro": "A typical request, from a business user's email to counsel sign-off.",
+    "steps": [
+      {
+        "name": "Intake",
+        "text": "A contract arrives by email, Slack, Teams or the API. Norma.AI logs it, identifies the agreement type and acknowledges the requester."
+      },
+      {
+        "name": "Review",
+        "text": "Norma.AI compares each clause to your playbook, flags risks and drafts a redline summary with recommended positions."
+      },
+      {
+        "name": "Counsel decides",
+        "text": "The assigned lawyer reviews the summary, accepts or changes the positions and approves anything that goes back to the counterparty."
+      },
+      {
+        "name": "Track",
+        "text": "Obligations and dates from the signed agreement go into the compliance register, with reminders to their owners."
+      },
+      {
+        "name": "Report",
+        "text": "Legal ops sees status, workload and upcoming deadlines across every agreement in the dashboard."
+      }
+    ]
+  },
+  "api": {
+    "title": "Assign work to Norma.AI from your own systems",
+    "intro": "Norma.AI is an agent you can assign tasks to, attach to meetings and receive work products from. Intake forms, internal portals and document systems can use the same API your team uses.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/files",
+        "text": "Upload an agreement or supporting document and get a file id."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/agents/norma/tasks",
+        "text": "Assign a task: contract_review, compliance_check, document_summary or deadline_extraction."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks/{id}",
+        "text": "Get task status and, when complete, the work product: redline summary, issues list or extracted dates."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/meetings/{id}/attendees",
+        "text": "Attach Norma.AI to a Teams, Google Meet or Zoom meeting for post-meeting legal analysis."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/agents/norma/obligations?due_before=2026-03-31",
+        "text": "List tracked compliance obligations and deadlines."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/tasks/{id}/approvals",
+        "text": "Approve or reject an action held for sign-off, such as an email to a counterparty."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "task.completed",
+        "text": "Sent when a work product is ready for review. Signed with HMAC SHA-256."
+      }
+    ],
+    "python": "import hashlib\nimport hmac\nimport json\nimport os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Upload the agreement\nwith open(\"vendor_msa_v3.docx\", \"rb\") as fh:\n    upload = session.post(f\"{API}/files\", files={\"file\": fh}).json()\n\n# 2. Ask Norma.AI for a first-pass review against the company playbook\ntask = session.post(f\"{API}/agents/norma/tasks\", json={\n    \"type\": \"contract_review\",\n    \"file_id\": upload[\"id\"],\n    \"playbook\": \"vendor-msa-2026\",\n    \"focus\": [\"limitation_of_liability\", \"indemnity\", \"data_protection\", \"termination\"],\n    \"reviewer\": \"legal-commercial@example.com\",\n}).json()\n\n# 3. Wait for the redline summary, then print the issues for counsel\nwhile (task := session.get(f\"{API}/tasks/{task['id']}\").json())[\"status\"] not in (\"completed\", \"failed\"):\n    time.sleep(10)\n\nsummary = task[\"output\"][\"redline_summary\"]\nfor issue in summary[\"issues\"]:\n    print(f\"[{issue['risk']}] {issue['clause']}: {issue['recommended_position']}\")\n\n\n# 4. Or skip polling: receive task.completed and verify the signature first\ndef parse_webhook(raw_body: bytes, signature_header: str) -> dict:\n    secret = os.environ[\"INSAI_WEBHOOK_SECRET\"].encode()\n    expected = \"sha256=\" + hmac.new(secret, raw_body, hashlib.sha256).hexdigest()\n    if not hmac.compare_digest(expected, signature_header):\n        raise PermissionError(\"signature mismatch, ignore this request\")\n    return json.loads(raw_body)\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/meetings/mtg_41c7/attendees \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"agent\": \"norma\",\n    \"platform\": \"microsoft_teams\",\n    \"join_url\": \"https://teams.microsoft.com/l/meetup-join/...\",\n    \"deliverables\": [\"action_items\", \"legal_issues_list\"],\n    \"share_with\": [\"legal-team@example.com\"]\n  }'\n",
+    "webhook": "{\n  \"type\": \"task.completed\",\n  \"created_at\": \"2026-02-10T15:04:12Z\",\n  \"data\": {\n    \"task_id\": \"tsk_7d21\",\n    \"agent\": \"norma\",\n    \"task_type\": \"contract_review\",\n    \"file_id\": \"file_93ab\",\n    \"status\": \"completed\",\n    \"issues_flagged\": 4,\n    \"requires_approval\": true,\n    \"output_url\": \"https://api.insai.ca/v1/tasks/tsk_7d21\"\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Works with your existing legal tech stack",
+    "intro": "Norma.AI joins the meeting, mail and chat tools your legal team already uses. Each connection is granted by your administrator and can be revoked at any time.",
+    "items": [
+      {
+        "name": "Microsoft Teams",
+        "text": "Joins legal meetings as a participant, answers questions in chat and posts review status to team channels."
+      },
+      {
+        "name": "Google Meet",
+        "text": "Attends calls on Google Meet and sends post-meeting legal analysis and action items afterward."
+      },
+      {
+        "name": "Zoom",
+        "text": "Joins Zoom meetings, including calls with outside counsel, and circulates a summary for internal review."
+      },
+      {
+        "name": "Outlook",
+        "text": "Picks up contract requests from a shared mailbox, schedules review calls and drafts replies for approval."
+      },
+      {
+        "name": "Gmail",
+        "text": "Works the same intake and reminder flow for teams on Google Workspace mail and calendar."
+      },
+      {
+        "name": "Slack",
+        "text": "Takes requests and status questions from the business in the channels you connect."
+      }
+    ]
+  },
+  "security": {
+    "title": "Built for privileged and confidential work",
+    "intro": "Legal documents carry privilege, personal information and commercial terms, so Norma.AI is designed to keep access narrow and every action traceable.",
+    "items": [
+      {
+        "name": "Data stays in your tenant",
+        "text": "Norma.AI is designed to keep documents, prompts and work products inside your organization's tenant, separate from other customers. Private model deployment can be discussed on request: INSAI's private LLM offerings are on the roadmap."
+      },
+      {
+        "name": "Scoped access to connected tools",
+        "text": "Norma.AI only sees the mailboxes, channels, folders and meetings you connect, with permissions set per connection by your administrator."
+      },
+      {
+        "name": "Human approval for outbound actions",
+        "text": "Anything that leaves your organization, such as an email to a counterparty or a shared redline, waits for approval from a named person."
+      },
+      {
+        "name": "Audit log of agent actions",
+        "text": "Documents opened, tasks completed, messages drafted and approvals given are recorded in an audit log that legal ops and IT can review and export."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How legal teams roll out Norma.AI",
+    "intro": "INSAI works the same way on every engagement: discovery, fast prototyping and deployment of purpose built software. Norma.AI is in public beta, so early teams help shape the playbooks and workflows it supports.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map your agreement types, playbooks, compliance obligations and the tools your legal team works in.",
+        "points": [
+          "Agreement types and review playbooks",
+          "Compliance register and deadline sources",
+          "Approval rules and reviewers"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Configure Norma.AI on a sample of your own agreements and one compliance area, and review its output with counsel.",
+        "points": [
+          "Playbook loaded and tested",
+          "Sample redline summaries",
+          "Counsel feedback session"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run Norma.AI live with one team, connected to their mailbox, chat and meetings, with approvals switched on.",
+        "points": [
+          "Live intake for one team",
+          "Meeting attendance and summaries",
+          "Audit log review with IT"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Extend to more agreement types, teams and compliance areas, and add reporting for legal operations.",
+        "points": [
+          "More teams and playbooks",
+          "Legal ops dashboards",
+          "Ongoing support and tuning"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does Norma.AI give legal advice?",
+      "a": "No. Norma.AI assists legal professionals. It prepares first-pass reviews, summaries and reminders, and a lawyer or authorized reviewer makes every legal decision."
+    },
+    {
+      "q": "Is Norma.AI available now?",
+      "a": "Norma.AI is in public beta (Beta Now Live). Teams joining the beta work directly with INSAI to configure playbooks and workflows."
+    },
+    {
+      "q": "Which meeting and messaging tools does it work with?",
+      "a": "Microsoft Teams, Google Meet, Zoom, Outlook, Gmail and Slack. Norma.AI joins meetings as a participant and works from the mailboxes and channels you connect."
+    },
+    {
+      "q": "Can it use our own playbook and templates?",
+      "a": "Yes. Contract review runs against the positions, fallback language and templates your team provides, and answers cite the source they came from."
+    },
+    {
+      "q": "Who usually owns the rollout?",
+      "a": "The general counsel or head of legal operations usually sponsors it, with IT setting up connections and access. Rollout starts with one team and one agreement type before expanding."
+    }
+  ],
+  "related": [
+    "avon-ai-biz-analyst",
+    "mona-ai-project-manager",
+    "sakoon-ai-digiinsurance"
+  ],
+  "cta": {
+    "title": "Join the Norma.AI beta with a real contract",
+    "text": "Book a demo, then assign Norma.AI a live agreement from your queue in a pilot and compare its redline summary with your own first read."
+  }
+}

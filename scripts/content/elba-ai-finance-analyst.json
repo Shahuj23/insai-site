@@ -1,0 +1,383 @@
+{
+  "slug": "elba-ai-finance-analyst",
+  "product": "Elba.AI",
+  "title": "Elba.AI Financial Analytics Hub: AI Finance Analyst | INSAI inc.",
+  "meta_description": "Elba.AI is an AI finance analyst that builds three-statement models, revenue forecasts, scenarios and headcount plans, and joins financial planning meetings.",
+  "tagline": "An AI finance analyst for forecasting, scenarios and headcount planning.",
+  "eyebrow": "Finance and FP&A",
+  "h1": "Elba.AI Financial Analytics Hub",
+  "lead": "Autonomous financial analysis and forecasting agent.",
+  "highlights": [
+    "Three-statement financial models",
+    "Revenue forecasting and scenarios",
+    "Division performance analytics",
+    "Headcount planning"
+  ],
+  "spec": [
+    [
+      "Category",
+      "AI employee for finance and FP&A"
+    ],
+    [
+      "Built for",
+      "FP&A, controllers, corporate finance and finance business partners"
+    ],
+    [
+      "Works with",
+      "Microsoft Excel, Tableau, PowerBI, Salesforce, QuickBooks, NetSuite"
+    ],
+    [
+      "Delivers",
+      "Models, forecasts, scenario packs, variance reports"
+    ]
+  ],
+  "problem": {
+    "title": "FP&A teams spend the cycle assembling data instead of analyzing it.",
+    "intro": "Actuals sit in the ledger, pipeline sits in the CRM, headcount sits in a spreadsheet, and every forecast cycle starts by rebuilding the same model. Elba.AI does the assembly and first-pass analysis so analysts can focus on the questions leadership is asking.",
+    "before_label": "Without Elba.AI",
+    "before": [
+      "Each forecast cycle starts with exporting and reconciling data by hand",
+      "Scenario requests from leadership mean rebuilding linked spreadsheets",
+      "Division results arrive in a different format from each business unit",
+      "Headcount plans drift from the budget between planning cycles",
+      "Commentary for the monthly pack is written at the last minute"
+    ],
+    "after_label": "With Elba.AI",
+    "after": [
+      "Elba.AI pulls actuals and pipeline from connected systems into one model",
+      "New scenarios run from changed drivers, with the assumptions written down",
+      "Division revenue, headcount and margin are tracked side by side",
+      "Headcount forecasts, attrition and hiring targets tie back to the plan",
+      "Draft variance commentary is ready for the analyst to edit and approve"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your finance team",
+    "intro": "The outcomes finance leaders look for when they assign work to Elba.AI.",
+    "items": [
+      {
+        "name": "Analysts analyze, not assemble",
+        "text": "Data pulls and model refreshes are done before the analyst opens the file, so the cycle starts with questions, not exports."
+      },
+      {
+        "name": "Scenarios on request",
+        "text": "When leadership asks what happens if a driver moves, the answer comes back as a rerun model with written notes, not a rebuild."
+      },
+      {
+        "name": "Consistent reports",
+        "text": "Month end and quarterly packs follow the same structure, definitions and formats every cycle."
+      },
+      {
+        "name": "Faster first drafts of commentary",
+        "text": "Variance explanations arrive drafted and sourced, ready for the analyst to sharpen."
+      },
+      {
+        "name": "Headcount that matches the budget",
+        "text": "Hiring plans, attrition and department growth stay tied to the financial plan between cycles."
+      },
+      {
+        "name": "Planning meetings with answers in the room",
+        "text": "Elba.AI answers questions from the approved model during the meeting and follows up on what it could not answer."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "Financial Analysis & Planning for the whole finance function",
+    "intro": "Deploy autonomous AI agents trained on private LLMs for your enterprise. Our AI employees integrate seamlessly with your team, attend meetings, and deliver measurable business outcomes. Elba.AI is the AI employee for finance. It is usually sponsored by the CFO or head of FP&A and introduced one planning process at a time.",
+    "items": [
+      {
+        "tag": "FP&A",
+        "name": "FP&A teams",
+        "text": "Analysts assign Elba.AI the model refresh, scenario runs and first draft of the forecast pack, then review and adjust."
+      },
+      {
+        "tag": "Controllership",
+        "name": "Controllers and corporate finance",
+        "text": "Controllers use Elba.AI to bring actuals from QuickBooks or NetSuite into reporting views and explain variances against plan."
+      },
+      {
+        "tag": "Business partners",
+        "name": "Finance business partners",
+        "text": "Partners supporting sales, operations or product get division performance analytics and answers to ad hoc questions without waiting for a model rebuild."
+      },
+      {
+        "tag": "Workforce",
+        "name": "HR and workforce planning",
+        "text": "Workforce planners and finance work from one headcount plan, with attrition, department growth and hiring targets tracked against budget."
+      }
+    ]
+  },
+  "features": {
+    "title": "What Elba.AI does for finance",
+    "intro": "Autonomous financial analysis and forecasting agent. Elba.AI supports internal planning and analysis. It does not provide investment advice, and your finance team reviews every model, forecast and report before it is used.",
+    "items": [
+      {
+        "name": "Complex financial modeling",
+        "text": "Performs complex financial modeling and analysis, including three-statement models that link the income statement, balance sheet and cash flow.",
+        "points": [
+          "Models built on your chart of accounts",
+          "Driver-based revenue and cost lines",
+          "Assumptions documented in the model"
+        ]
+      },
+      {
+        "name": "Revenue forecasting",
+        "text": "Elba.AI builds revenue forecasts from ledger history and pipeline, with cost analysis and margin projections alongside.",
+        "points": [
+          "Pipeline from Salesforce",
+          "Actuals from QuickBooks or NetSuite",
+          "Year over year growth tracking"
+        ]
+      },
+      {
+        "name": "Risk assessments and scenario planning",
+        "text": "Conducts risk assessments and scenario planning: change a driver such as pricing, hiring pace or churn, and Elba.AI reruns the model and explains the difference.",
+        "points": [
+          "Base, upside and downside cases",
+          "Sensitivity on key drivers",
+          "Written scenario notes"
+        ]
+      },
+      {
+        "name": "Comprehensive financial reports",
+        "text": "Generates comprehensive financial reports for month end, quarterly reviews and board packs, in the formats your team already uses.",
+        "points": [
+          "Excel workbooks with live formulas",
+          "Tableau and PowerBI datasets",
+          "Draft variance commentary"
+        ]
+      },
+      {
+        "name": "Division performance analytics",
+        "text": "Track revenue, headcount and margin by division, with department distribution and growth trends for each business unit.",
+        "points": [
+          "Division and department views",
+          "Trend and variance analysis",
+          "KPI definitions agreed with finance"
+        ]
+      },
+      {
+        "name": "Headcount planning",
+        "text": "AI-driven headcount forecasting ties hiring plans, attrition and department growth back to the budget.",
+        "points": [
+          "Attrition and backfill tracking",
+          "Hiring targets by department",
+          "Headcount cost by scenario"
+        ]
+      },
+      {
+        "name": "Planning meeting participant",
+        "text": "Participates in financial planning meetings: Elba.AI joins the call, answers questions from the current model and sends a summary of decisions and follow-up analysis.",
+        "points": [
+          "Answers from the approved model",
+          "Decisions and follow-ups captured",
+          "Follow-up analysis assigned after the call"
+        ]
+      },
+      {
+        "name": "Traceable numbers",
+        "text": "Every figure Elba.AI reports points back to a model version and source system, so an analyst can check it before it goes into a pack.",
+        "points": [
+          "Version history on every model",
+          "Source references per figure",
+          "Escalation to the owning analyst"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "One planning cycle with Elba.AI",
+    "intro": "How a forecast moves from data to decision.",
+    "steps": [
+      {
+        "name": "Connect",
+        "text": "Elba.AI reads actuals, pipeline and headcount from the systems you connect, with read-only access by default."
+      },
+      {
+        "name": "Model",
+        "text": "It refreshes the three-statement model and revenue forecast and notes any data it could not reconcile."
+      },
+      {
+        "name": "Scenario",
+        "text": "Analysts and leaders request scenarios. Elba.AI reruns the drivers and writes up the differences."
+      },
+      {
+        "name": "Review",
+        "text": "The finance team reviews, edits and approves the model and commentary before anything is shared."
+      },
+      {
+        "name": "Present",
+        "text": "Elba.AI joins the planning meeting, answers questions from the approved model and records follow-ups."
+      }
+    ]
+  },
+  "api": {
+    "title": "Give Elba.AI work from your planning tools",
+    "intro": "Elba.AI is an agent you can assign analysis to, attach to planning meetings and receive models and reports from.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/agents/elba/sources",
+        "text": "Connect a data source such as NetSuite, QuickBooks, Salesforce or an Excel workbook, read-only by default."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/agents/elba/tasks",
+        "text": "Assign a task: model_refresh, revenue_forecast, scenario, headcount_plan or variance_report."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks/{id}",
+        "text": "Get task status and the work product: workbook, dataset or report."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks/{id}/files/{name}",
+        "text": "Download an output file, for example the scenario workbook."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/meetings/{id}/attendees",
+        "text": "Attach Elba.AI to a planning meeting."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/tasks/{id}/approvals",
+        "text": "Approve or reject an action held for sign-off, such as sending a report outside your organization."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "task.completed",
+        "text": "Sent when a model, scenario or report is ready for review."
+      }
+    ],
+    "python": "import os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Push a downside scenario against the approved base model\ntask = session.post(f\"{API}/agents/elba/tasks\", json={\n    \"type\": \"scenario\",\n    \"base_model\": \"fy2027-plan-v4\",\n    \"name\": \"Downside: slower enterprise pipeline\",\n    \"drivers\": {\n        \"enterprise_win_rate\": {\"change_pct\": -15},\n        \"new_hires_q2\": {\"set\": 6},\n        \"price_increase_effective\": {\"set\": \"2027-07-01\"},\n    },\n    \"outputs\": [\"three_statement\", \"cash_runway\", \"headcount_cost\"],\n    \"format\": \"xlsx\",\n}).json()\n\n# 2. Wait for Elba.AI to rerun the model\nwhile (task := session.get(f\"{API}/tasks/{task['id']}\").json())[\"status\"] not in (\"completed\", \"failed\"):\n    time.sleep(15)\n\n# 3. Read the scenario notes and the largest variances against base\nprint(task[\"output\"][\"summary\"])\nfor line in task[\"output\"][\"variances\"][:10]:\n    print(f\"{line['account']}: base {line['base']:,.0f}, scenario {line['scenario']:,.0f}\")\n\n# 4. Save the workbook for the analyst to review before it goes in the pack\nworkbook = session.get(f\"{API}/tasks/{task['id']}/files/scenario.xlsx\")\nworkbook.raise_for_status()\nwith open(\"downside_scenario.xlsx\", \"wb\") as fh:\n    fh.write(workbook.content)\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/agents/elba/sources \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"system\": \"netsuite\",\n    \"access\": \"read_only\",\n    \"entities\": [\"income_statement\", \"balance_sheet\", \"departments\"],\n    \"subsidiaries\": [\"CA\", \"AE\"],\n    \"refresh\": \"daily\"\n  }'\n",
+    "webhook": "{\n  \"type\": \"task.completed\",\n  \"created_at\": \"2026-01-28T21:15:44Z\",\n  \"data\": {\n    \"task_id\": \"tsk_e58f\",\n    \"agent\": \"elba\",\n    \"task_type\": \"scenario\",\n    \"base_model\": \"fy2027-plan-v4\",\n    \"status\": \"completed\",\n    \"files\": [\n      \"scenario.xlsx\",\n      \"scenario_notes.pdf\"\n    ],\n    \"unreconciled_items\": 1,\n    \"review_required\": true\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Works with your existing tools",
+    "intro": "Elba.AI reads from your finance systems and delivers into the spreadsheets and BI tools your team already uses. Access to finance systems is read-only by default.",
+    "items": [
+      {
+        "name": "Microsoft Excel",
+        "text": "Delivers models and scenarios as Excel workbooks with live formulas, and reads existing workbooks as inputs."
+      },
+      {
+        "name": "Tableau",
+        "text": "Publishes division performance and forecast datasets for the dashboards your leaders already use."
+      },
+      {
+        "name": "PowerBI",
+        "text": "Feeds forecast, variance and headcount data into PowerBI reports."
+      },
+      {
+        "name": "Salesforce",
+        "text": "Reads pipeline and bookings data to drive the revenue forecast."
+      },
+      {
+        "name": "QuickBooks",
+        "text": "Reads actuals and the chart of accounts for smaller entities and subsidiaries."
+      },
+      {
+        "name": "NetSuite",
+        "text": "Reads actuals, departments and subsidiaries for the three-statement model and division views."
+      }
+    ]
+  },
+  "security": {
+    "title": "Designed for sensitive financial data",
+    "intro": "Forecasts, margins and headcount plans are among the most sensitive data a company holds, so Elba.AI is designed to keep access narrow and every change traceable.",
+    "items": [
+      {
+        "name": "Data stays in your tenant",
+        "text": "Elba.AI is designed to keep documents, prompts and work products inside your organization's tenant, separate from other customers. Private model deployment can be discussed on request: INSAI's private LLM offerings are on the roadmap."
+      },
+      {
+        "name": "Scoped access to connected tools",
+        "text": "Elba.AI connects to finance systems with read-only access by default, and only to the entities, subsidiaries and workbooks you select."
+      },
+      {
+        "name": "Human approval for outbound actions",
+        "text": "Reports and files sent outside your organization, such as to a lender or auditor, wait for approval from a named person in finance."
+      },
+      {
+        "name": "Audit log of agent actions",
+        "text": "Data pulls, model versions, scenarios run and approvals given are recorded in an audit log finance and IT can review."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How finance teams roll out Elba.AI",
+    "intro": "INSAI works the same way on every engagement: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map your planning calendar, models, data sources and reporting formats with the people who own them.",
+        "points": [
+          "Planning calendar and processes",
+          "Models and source systems",
+          "Report formats and reviewers"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Connect read-only data and rebuild one existing model or report with Elba.AI, side by side with your own.",
+        "points": [
+          "Read-only data connections",
+          "One model or report rebuilt",
+          "Analyst comparison and feedback"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run Elba.AI through a live forecast cycle, including scenarios and the planning meeting.",
+        "points": [
+          "Live forecast cycle",
+          "Scenario requests from leadership",
+          "Audit log review with IT"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Add more processes such as headcount planning and division analytics, and more business units.",
+        "points": [
+          "More planning processes",
+          "More business units",
+          "Ongoing support and tuning"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does Elba.AI give investment advice?",
+      "a": "No. Elba.AI supports internal financial analysis and planning. It does not provide investment advice, and your finance team reviews and approves its output."
+    },
+    {
+      "q": "Do we have to replace our models or BI tools?",
+      "a": "No. Elba.AI works with Microsoft Excel, Tableau and PowerBI, and reads from Salesforce, QuickBooks and NetSuite. Outputs come back in the formats your team already uses."
+    },
+    {
+      "q": "Can Elba.AI write back to our ledger?",
+      "a": "It is designed to work with read-only access to finance systems. Any write back to a system of record would be a separate, approved integration."
+    },
+    {
+      "q": "How do we know where a number came from?",
+      "a": "Every model keeps its assumptions, version history and source references, so an analyst can trace a figure back to the system it came from."
+    },
+    {
+      "q": "Who usually owns the rollout?",
+      "a": "The CFO or head of FP&A usually sponsors it, with finance systems and IT setting up data connections. Teams start with one forecast or reporting process before adding others."
+    }
+  ],
+  "related": [
+    "mona-ai-project-manager",
+    "avon-ai-biz-analyst",
+    "davi-ai-product-manager"
+  ],
+  "cta": {
+    "title": "Give Elba.AI your next forecast",
+    "text": "Book a demo, then assign Elba.AI a real model refresh or scenario in a pilot, using read-only data, and compare it with your own."
+  }
+}

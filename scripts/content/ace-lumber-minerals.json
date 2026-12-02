@@ -1,0 +1,406 @@
+{
+  "slug": "ace-lumber-minerals",
+  "product": "ACE",
+  "title": "ACE: Lumber and Minerals Inventory and Trading ERP | INSAI inc.",
+  "meta_description": "ACE is cloud ERP inventory software for lumberyards, building materials and minerals dealers: board-foot tallies, yard bins, quotes, trades and settlement.",
+  "tagline": "Trade, track and settle lumber and minerals inventory.",
+  "eyebrow": "Lumber and minerals",
+  "h1": "ACE - Lumber/Minerals",
+  "lead": "ACE is an industry-specific, cloud-based ERP lumber inventory software for lumberyards, building materials dealers, and minerals dealers.",
+  "highlights": [
+    "Board-foot and piece-count inventory",
+    "Species, grade and dimension SKUs",
+    "Yard locations, bins and tallies",
+    "Trades with verified counterparties",
+    "Appraisal and credit documents on every trade"
+  ],
+  "spec": [
+    [
+      "Category",
+      "Cloud-based ERP for lumber and minerals inventory"
+    ],
+    [
+      "Built for",
+      "Lumberyards, building materials dealers and minerals dealers"
+    ],
+    [
+      "Units",
+      "Board feet, linear feet, pieces and bundles; lots for minerals"
+    ],
+    [
+      "Trade documents",
+      "Appraisals, letters of credit, assays and certificates"
+    ]
+  ],
+  "problem": {
+    "title": "Lumber is sold by the board foot. Most yards still track it on paper.",
+    "intro": "A yard receives a truck of mixed bundles, counts it against a paper tally, keys it into a generic inventory tool that only knows pieces, and quotes contractors from a price sheet that may be out of date. Selling surplus to another dealer means phone calls, unknown counterparties and documents sent by email.",
+    "before_label": "Today",
+    "before": [
+      "Tallies on paper, re-keyed into systems that do not understand board feet",
+      "Stock by species, grade and length is a guess until someone walks the yard",
+      "Contractor quotes built from spreadsheets and price sheets",
+      "Trades with other dealers depend on phone calls and trust",
+      "Appraisals and letters of credit travel separately from the deal"
+    ],
+    "after_label": "With ACE",
+    "after": [
+      "Allowing firms to securely Trade, Track and Settle Inventory digitally.",
+      "Firms relying on costly and inefficient manual processes can transact on platform with Verified Counterparties",
+      "Buyers also can Access New Markets and Lower Operational Risks with no additional fixed costs, reduced transaction and execution costs",
+      "Access Certified Appraisal Documents from accredited third parties",
+      "Access Certified Credit Documents like Letters of Credit and other financial instruments"
+    ]
+  },
+  "audiences": {
+    "title": "Made for yards and dealers, not generic warehouses",
+    "intro": "ACE is built around the units, items and trades of the lumber and minerals business.",
+    "items": [
+      {
+        "tag": "Lumberyards",
+        "name": "Independent and multi-location lumberyards",
+        "text": "Track every bundle by species, grade, dimension and length across yards, sheds and bins, in board feet and pieces."
+      },
+      {
+        "tag": "Building materials",
+        "name": "Building materials dealers",
+        "text": "Quote contractors from live stock, convert quotes to orders and manage picks, deliveries and backorders."
+      },
+      {
+        "tag": "Minerals",
+        "name": "Minerals dealers",
+        "text": "Manage inventory by lot, attach assays and certificates as documents and trade lots with verified buyers."
+      },
+      {
+        "tag": "Trade buyers",
+        "name": "Buyers and contractors",
+        "text": "Source from verified sellers, see the appraisal and credit documents behind a trade and settle on platform."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "What changes in the yard and the back office",
+    "intro": "The outcomes dealers look for when they move inventory, quoting and trading into ACE.",
+    "items": [
+      {
+        "name": "Fewer manual tallies",
+        "text": "Bundles are tallied once at receiving, in board feet and pieces, and variances against the supplier's tally show up right away."
+      },
+      {
+        "name": "Stock you can trust",
+        "text": "On-hand by species, grade, dimension, length and bin is visible before anyone walks the yard."
+      },
+      {
+        "name": "Faster contractor quotes",
+        "text": "Quotes are built from live stock and current pricing and turn into orders without re-entry."
+      },
+      {
+        "name": "Documents attached to every trade",
+        "text": "Appraisals, letters of credit, assays and certificates sit on the trade they support, visible to both parties."
+      },
+      {
+        "name": "Safer trading with other dealers",
+        "text": "Trades happen with verified counterparties, and settlement is tracked on platform until inventory changes hands."
+      },
+      {
+        "name": "New buyers without new overhead",
+        "text": "Surplus stock can reach verified buyers in new markets without adding fixed costs to the business."
+      }
+    ]
+  },
+  "features": {
+    "title": "Inventory, quoting, trading and settlement in one ERP",
+    "intro": "Each capability below is part of ACE, from the receiving dock to a settled trade.",
+    "items": [
+      {
+        "name": "Lumber-native items and units",
+        "text": "Items are defined the way the trade talks about them, and every line carries board feet and piece count together.",
+        "points": [
+          "Species, grade, treatment and moisture on each SKU",
+          "Nominal dimension and length",
+          "Board feet, linear feet, pieces and bundles"
+        ]
+      },
+      {
+        "name": "Yard locations and bins",
+        "text": "Know where every bundle sits across yards, sheds, bays and bins, and move stock between locations with a record of each transfer.",
+        "points": [
+          "Multiple yards and locations",
+          "Bin-level on-hand",
+          "Transfers and cycle counts"
+        ]
+      },
+      {
+        "name": "Receiving and tally",
+        "text": "Receive mill and wholesale deliveries against the purchase order, enter the tally per bundle and compare it with the supplier's count.",
+        "points": [
+          "Receipt against purchase order",
+          "Tally sheet per bundle",
+          "Variance report against supplier tally"
+        ]
+      },
+      {
+        "name": "Contractor quotes and orders",
+        "text": "Turn a contractor's material list into a quote from live stock, then into an order, pick and delivery.",
+        "points": [
+          "Contractor-specific pricing",
+          "Quote to order conversion",
+          "Partial deliveries and backorders"
+        ]
+      },
+      {
+        "name": "Trade with verified counterparties",
+        "text": "List surplus or wanted inventory to other dealers and buyers whose business identity has been verified, then negotiate and accept on platform.",
+        "points": [
+          "Counterparty verification before trading",
+          "Offers, counteroffers and acceptance",
+          "Trade history per counterparty"
+        ]
+      },
+      {
+        "name": "Settlement",
+        "text": "Follow each trade from acceptance to settlement, with inventory moving to the buyer when the trade settles.",
+        "points": [
+          "Trade confirmation and invoice",
+          "Settlement status by trade",
+          "Inventory transfer on settlement"
+        ]
+      },
+      {
+        "name": "Appraisal and credit documents",
+        "text": "Attach certified appraisal documents from accredited third parties, and letters of credit and other financial instruments, directly to the trade they support.",
+        "points": [
+          "Certified appraisals on trades and lots",
+          "Letters of credit and other instruments",
+          "Document status visible to both parties"
+        ]
+      },
+      {
+        "name": "Minerals lots, assays and certificates",
+        "text": "Minerals dealers track inventory by lot and keep assays, certificates and other quality documents with the lot as it is stored and traded.",
+        "points": [
+          "Lot-based inventory",
+          "Assays and certificates as documents",
+          "Documents carried into every trade of the lot"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "From the receiving dock to a settled trade",
+    "intro": "How inventory moves through ACE.",
+    "steps": [
+      {
+        "name": "Receive",
+        "text": "A delivery is checked against the purchase order and tallied per bundle in board feet and pieces."
+      },
+      {
+        "name": "Stock",
+        "text": "Bundles or lots are put away to a yard and bin, and on-hand updates by species, grade, dimension and length."
+      },
+      {
+        "name": "Quote and sell",
+        "text": "Contractors get quotes from live stock, which become orders, picks and deliveries."
+      },
+      {
+        "name": "Trade",
+        "text": "Surplus is offered to verified counterparties, with appraisal and credit documents attached to the trade."
+      },
+      {
+        "name": "Settle",
+        "text": "The trade settles on platform and inventory transfers to the buyer, with every document kept on the record."
+      }
+    ]
+  },
+  "api": {
+    "title": "Connect ACE to your accounting and yard tools",
+    "intro": "Most dealers already have accounting, point of sale or scanning tools. The ACE API moves receipts, stock, quotes and trades in and out, and webhooks report each settlement.",
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/v1/inventory?species=spf&grade=no2_and_btr&yard=main",
+        "text": "On-hand by SKU, yard and bin, in board feet and pieces."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/receipts",
+        "text": "Receive a delivery against a purchase order with a per-bundle tally."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/quotes",
+        "text": "Create a contractor quote from live stock."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/trades",
+        "text": "Open a buy or sell trade with a verified counterparty."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/trades/{id}/documents",
+        "text": "Attach an appraisal, letter of credit, assay or certificate to a trade."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/trades/{id}/settle",
+        "text": "Mark a trade settled and transfer the inventory."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "trade.settled",
+        "text": "Sent when a trade settles and inventory changes hands."
+      }
+    ],
+    "python": "import hashlib\nimport hmac\nimport os\nimport time\nfrom decimal import Decimal\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n\ndef board_feet(thickness_in, width_in, length_ft, pieces):\n    \"\"\"Nominal board feet: thickness (in) x width (in) x length (ft) / 12, per piece.\"\"\"\n    return (Decimal(thickness_in) * Decimal(width_in) * Decimal(length_ft) / 12) * pieces\n\n\n# 1. Receive a mill delivery against its purchase order, with our own tally\ntally = [  # (thickness, width, length, pieces) per bundle\n    (2, 6, 16, 168),\n    (2, 6, 12, 168),\n    (2, 10, 16, 96),\n]\nreceipt = session.post(f\"{API}/receipts\", json={\n    \"purchase_order\": \"PO-24817\",\n    \"yard\": \"main\",\n    \"bin\": \"shed-b-bay-04\",\n    \"lines\": [{\n        \"sku\": f\"SPF-NO2BTR-KD-{t}x{w}-{l}\",\n        \"species\": \"spf\", \"grade\": \"no2_and_btr\", \"treatment\": \"kiln_dried\",\n        \"pieces\": pcs,\n        \"board_feet\": str(board_feet(t, w, l, pcs)),\n    } for t, w, l, pcs in tally],\n}).json()\nfor variance in receipt[\"variances\"]:  # our tally vs the supplier's\n    print(f\"{variance['sku']}: supplier {variance['supplier_pieces']}, counted {variance['counted_pieces']}\")\n\n# 2. Offer surplus stock to a verified counterparty and attach the credit document\ntrade = session.post(f\"{API}/trades\", json={\n    \"side\": \"sell\",\n    \"counterparty_id\": \"cp_verified_0192\",\n    \"lines\": [{\"sku\": \"SPF-NO2BTR-KD-2x10-16\", \"pieces\": 96, \"price_per_mbf\": \"910.00\"}],\n    \"currency\": \"CAD\",\n    \"settlement\": {\"method\": \"letter_of_credit\", \"deliver_by\": \"2026-05-15\"},\n}).json()\nwith open(\"lc_draft.pdf\", \"rb\") as fh:\n    session.post(f\"{API}/trades/{trade['id']}/documents\",\n                 data={\"kind\": \"letter_of_credit\"}, files={\"file\": fh}).raise_for_status()\n\n\n# 3. Verify trade.* webhooks before moving inventory or posting to accounting\ndef verify_webhook(raw_body: bytes, signature_header: str, secret: str) -> bool:\n    \"\"\"X-Insai-Signature looks like: t=1767700000,v1=<hex sha256>\"\"\"\n    parts = dict(item.split(\"=\", 1) for item in signature_header.split(\",\"))\n    message = parts[\"t\"].encode() + b\".\" + raw_body\n    expected = hmac.new(secret.encode(), message, hashlib.sha256).hexdigest()\n    fresh = abs(time.time() - int(parts[\"t\"])) <= 300\n    return fresh and hmac.compare_digest(expected, parts[\"v1\"])\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/trades/trd_5a61/documents \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -F \"kind=appraisal\" \\\n  -F \"issuer=Accredited appraiser on file\" \\\n  -F \"covers_lines=SPF-NO2BTR-KD-2x10-16\" \\\n  -F \"file=@appraisal_report.pdf\"\n",
+    "webhook": "{\n  \"type\": \"trade.settled\",\n  \"created_at\": \"2026-05-16T13:27:44Z\",\n  \"data\": {\n    \"trade_id\": \"trd_5a61\",\n    \"seller\": \"org_yard_mississauga\",\n    \"buyer\": \"cp_verified_0192\",\n    \"lines\": [\n      {\"sku\": \"SPF-NO2BTR-KD-2x10-16\", \"pieces\": 96, \"board_feet\": \"2560\", \"price_per_mbf\": \"910.00\"}\n    ],\n    \"total\": {\"amount\": \"2329.60\", \"currency\": \"CAD\"},\n    \"settlement_method\": \"letter_of_credit\",\n    \"documents\": [\"doc_lc_77f0\", \"doc_appraisal_31aa\"],\n    \"inventory_transferred\": true\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Works with the rest of your business",
+    "intro": "ACE connects through its API and webhooks to the kinds of systems and parties a yard or dealer already works with. Specific connections are confirmed during discovery.",
+    "items": [
+      {
+        "name": "Your accounting system",
+        "text": "Invoices, receipts and settled trades post to your books, and customer and supplier records stay in sync."
+      },
+      {
+        "name": "Banks issuing letters of credit",
+        "text": "Letters of credit and other financial instruments are attached to the trade, with their status visible to both parties."
+      },
+      {
+        "name": "Accredited appraisers",
+        "text": "Certified appraisal documents from accredited third parties are linked to the lots and trades they cover."
+      },
+      {
+        "name": "Assay and certification providers",
+        "text": "Assays and certificates for minerals lots are stored with the lot and carried into every trade."
+      },
+      {
+        "name": "Email",
+        "text": "Quotes, order confirmations and trade documents go out by email, and supplier tallies can arrive the same way."
+      }
+    ]
+  },
+  "security": {
+    "title": "Trust between trading partners",
+    "intro": "ACE holds stock positions, pricing and financial documents for every firm on the platform, so access is limited to the people and parties who need it.",
+    "items": [
+      {
+        "name": "Verified counterparties",
+        "text": "Firms are verified before they can trade, so every offer comes from a known business."
+      },
+      {
+        "name": "Trade-level document access",
+        "text": "Appraisals, letters of credit and assays are visible only to the parties to the trade they are attached to."
+      },
+      {
+        "name": "Role-based access",
+        "text": "Yard staff, sales, buyers and finance each see the screens and actions their role needs."
+      },
+      {
+        "name": "Inventory audit trail",
+        "text": "Every receipt, transfer, adjustment, sale and settlement is recorded with who did it and when."
+      }
+    ]
+  },
+  "media": {
+    "title": "Product screens",
+    "intro": "Screens from ACE: inventory by species and grade, receiving, quoting and trading.",
+    "items": [
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/Screenshot%202022-10-27%20220807.png",
+        "alt": "ACE inventory screen",
+        "caption": "Inventory overview"
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/Screenshot%202022-10-27%20221647.png",
+        "alt": "ACE inventory screen",
+        "caption": "Stock by item and location"
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/Screenshot%202022-10-27%20222808.png",
+        "alt": "ACE inventory screen",
+        "caption": "Orders and quotes"
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/Screenshot%202022-10-27%20230045.png",
+        "alt": "ACE inventory screen",
+        "caption": "Trades and documents"
+      }
+    ]
+  },
+  "rollout": {
+    "title": "Who buys ACE and how a yard goes live",
+    "intro": "ACE is usually bought by the owner, general manager or operations lead of a lumberyard, building materials dealer or minerals dealer who is tired of paper tallies and spreadsheets. The case for starting now: buyers expect accurate stock and quick quotes, and trading surplus with other dealers needs documents both sides can trust. INSAI works the same way it has since 2019: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Walk the yard and the office with your team to map items, locations, tallies, pricing and how you trade today.",
+        "points": [
+          "Item and SKU structure",
+          "Yards, sheds and bins",
+          "Current tally, quote and trade process"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Load a slice of your real items and locations and run receiving and quoting in ACE with your own data.",
+        "points": [
+          "Species, grade and dimension SKUs",
+          "Receiving with board-foot tally",
+          "Contractor quote walkthrough"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Go live at one yard or product line, connect accounting and run first trades with verified counterparties.",
+        "points": [
+          "One yard live",
+          "Accounting connection",
+          "First verified trades with documents attached"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Bring on every yard and product line, add minerals lots if you carry them and train new staff.",
+        "points": [
+          "All locations onboarded",
+          "Minerals lots and assays",
+          "Ongoing support"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does ACE track board feet as well as pieces?",
+      "a": "Yes. Every inventory line carries board feet and piece count together, along with species, grade, treatment, dimension and length."
+    },
+    {
+      "q": "Can we quote contractors from live stock?",
+      "a": "Yes. Quotes are built from current on-hand and contractor pricing, then converted to orders, picks and deliveries."
+    },
+    {
+      "q": "What makes a counterparty verified?",
+      "a": "Firms go through business identity verification before they can trade on the platform, so every offer comes from a known business."
+    },
+    {
+      "q": "Does ACE issue letters of credit or appraisals?",
+      "a": "No. Certified appraisal documents come from accredited third parties, and letters of credit and other financial instruments come from the issuing institution. ACE gives you access to them and attaches them to the trade."
+    },
+    {
+      "q": "Does ACE work for minerals dealers?",
+      "a": "Yes. Minerals inventory is tracked by lot, with assays and certificates stored as documents and carried into every trade of that lot."
+    }
+  ],
+  "related": [
+    "deacon-scoring",
+    "digital-service-platform",
+    "mpay-treat-now-paylater"
+  ],
+  "cta": {
+    "title": "Book an ACE demo with your own yard data",
+    "text": "Contact Us to learn more. Send a recent tally sheet or price list and we will show your items, bins and a sample trade running in ACE."
+  }
+}

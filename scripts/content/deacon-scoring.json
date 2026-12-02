@@ -1,0 +1,401 @@
+{
+  "slug": "deacon-scoring",
+  "product": "Deacon",
+  "title": "Deacon: Traditional and Digital Asset Scoring (Beta) | INSAI inc.",
+  "meta_description": "Deacon (beta) adjudicates traditional and digital assets for lenders, insurers and marketplaces: evidence intake, authenticity checks and explainable scores.",
+  "tagline": "Explainable scores for traditional and digital assets.",
+  "eyebrow": "Asset scoring (Beta)",
+  "h1": "DEACON - Adjudicate traditional and digital assets",
+  "lead": "DEACON - Adjudicate traditional and digital assets (BETA). Deacon is an adjudication and scoring engine for lenders, insurers and marketplaces that need to value or accept an asset, with every score explained and every document checked.",
+  "highlights": [
+    "Traditional and digital asset classes",
+    "Document authenticity checks",
+    "Explainable score with reasons",
+    "Configurable policy rules",
+    "Human review queue and audit trail"
+  ],
+  "spec": [
+    [
+      "Category",
+      "Asset adjudication and scoring engine"
+    ],
+    [
+      "Status",
+      "Beta"
+    ],
+    [
+      "Asset classes",
+      "Real estate, equipment, inventory, receivables, digital assets, tokenized assets"
+    ],
+    [
+      "Built for",
+      "Lenders, insurers and marketplaces"
+    ]
+  ],
+  "problem": {
+    "title": "Accepting an asset still depends on a stack of documents and one person's judgment.",
+    "intro": "Whether the asset is a warehouse, a fleet of loaders, a book of receivables or a tokenized interest, someone has to collect the evidence, decide whether it is genuine and decide what the asset is worth to the business. That work is usually manual, inconsistent between reviewers and hard to explain later.",
+    "before_label": "Without Deacon",
+    "before": [
+      "Every asset class has its own checklist, spreadsheet and inbox",
+      "Altered invoices, appraisals and photos are hard to spot by eye",
+      "Two reviewers can reach different answers on the same file",
+      "Policy changes live in memos that reviewers may not have read",
+      "Explaining a past decision means reconstructing it from email"
+    ],
+    "after_label": "With Deacon",
+    "after": [
+      "One engine for traditional and digital assets, with a checklist per class",
+      "Metadata and image tampering signals on every document",
+      "A consistent score with ranked reasons tied to the evidence",
+      "Versioned policy rules that decide accept, refer or decline",
+      "A complete audit trail of inputs, rules, scores and reviewer decisions"
+    ]
+  },
+  "audiences": {
+    "title": "For anyone who has to say yes or no to an asset",
+    "intro": "Deacon is built for teams that accept assets as collateral, insure them or let them be traded, and need decisions they can defend.",
+    "items": [
+      {
+        "tag": "Lending",
+        "name": "Asset-based and equipment lenders",
+        "text": "Score real estate, equipment, inventory and receivables offered as collateral, with reasons a credit committee can read."
+      },
+      {
+        "tag": "Insurance",
+        "name": "Insurers and MGAs",
+        "text": "Check the evidence behind a property, equipment or inventory schedule at underwriting, and the documents behind a claim."
+      },
+      {
+        "tag": "Marketplaces",
+        "name": "Trading and listing marketplaces",
+        "text": "Decide which assets and counterparties can list, with authenticity checks on the documents sellers upload."
+      },
+      {
+        "tag": "Digital assets",
+        "name": "Digital and tokenized asset platforms",
+        "text": "Apply the same adjudication discipline to digital assets and tokenized interests as to traditional ones."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your risk team",
+    "intro": "The outcomes lenders, insurers and marketplaces look for as they bring Deacon into adjudication.",
+    "items": [
+      {
+        "name": "Explainable decisions",
+        "text": "Every score comes with ranked reasons linked to the evidence, so applicants, auditors and committees can see why."
+      },
+      {
+        "name": "Consistent answers",
+        "text": "The same policy rules apply to every file, so the outcome does not depend on which reviewer picked it up."
+      },
+      {
+        "name": "Altered documents caught earlier",
+        "text": "Metadata and image tampering signals flag suspect invoices, appraisals and photos before money moves."
+      },
+      {
+        "name": "Reviewers focus on the hard cases",
+        "text": "Clear files move on their own, and only referred cases reach the human review queue."
+      },
+      {
+        "name": "Policy changes take effect cleanly",
+        "text": "Rule sets are versioned, so a change applies from a known point and past decisions stay tied to the rules used."
+      },
+      {
+        "name": "New asset classes without a new process",
+        "text": "Digital and tokenized assets run through the same intake, scoring and review as traditional ones."
+      }
+    ]
+  },
+  "features": {
+    "title": "An adjudication engine, from evidence to decision",
+    "intro": "Deacon is in beta. The capabilities below are available to beta participants and are being shaped with them.",
+    "items": [
+      {
+        "name": "Traditional and digital asset classes",
+        "text": "One engine covers traditional assets and digital ones, each with its own attributes, evidence checklist and scoring model.",
+        "points": [
+          "Real estate, equipment, inventory and receivables",
+          "Digital assets and tokenized assets",
+          "Class-specific attributes and checklists"
+        ]
+      },
+      {
+        "name": "Document and evidence intake",
+        "text": "Collect the documents, images and data an asset decision depends on, through upload, email or the API, attached to the asset record.",
+        "points": [
+          "Titles, appraisals, invoices and aging reports",
+          "Photos, serial plates and inspection reports",
+          "Custody statements and token documentation"
+        ]
+      },
+      {
+        "name": "Document authenticity checks",
+        "text": "Each file is examined for signs it was created or changed in ways that do not match its story. Findings are signals for a reviewer, not verdicts.",
+        "points": [
+          "Metadata consistency: dates, authoring software, edits",
+          "Image tampering signals such as cloned or pasted regions",
+          "Duplicate documents reused across applications"
+        ]
+      },
+      {
+        "name": "Explainable score with reasons",
+        "text": "Deacon produces a score, a band and an outcome, with the reasons ranked by how much each one moved the result.",
+        "points": [
+          "Score, band and recommended outcome",
+          "Ranked reason codes in plain language",
+          "Each reason linked to the evidence behind it"
+        ]
+      },
+      {
+        "name": "Configurable policy rules",
+        "text": "Risk teams set the rules that turn a score and its evidence into accept, refer or decline, without waiting on a software release.",
+        "points": [
+          "Eligibility, exclusions and minimum evidence",
+          "Thresholds for accept, refer and decline",
+          "Versioned rule sets with effective dates"
+        ]
+      },
+      {
+        "name": "Human review queue",
+        "text": "Referred cases land in a queue with the evidence, findings and reasons on one screen, and reviewers record their decision and why.",
+        "points": [
+          "Queues by asset class or team",
+          "Side-by-side evidence and findings",
+          "Overrides require a written reason"
+        ]
+      },
+      {
+        "name": "Digital and tokenized asset checks",
+        "text": "For digital assets, Deacon looks at the evidence of ownership, custody and the documents that define what a token represents.",
+        "points": [
+          "Proof of ownership and custody statements",
+          "Token terms and underlying asset documents",
+          "Same reasons and review flow as traditional assets"
+        ]
+      },
+      {
+        "name": "Audit trail",
+        "text": "Every input, rule version, score, finding and reviewer action is recorded, so any decision can be replayed and explained later.",
+        "points": [
+          "Event history per asset",
+          "Rule version stored with each decision",
+          "Exportable case file"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "How an asset is adjudicated in Deacon",
+    "intro": "A typical path from submission to recorded decision.",
+    "steps": [
+      {
+        "name": "Intake",
+        "text": "The asset is registered with its class and attributes, and the supporting evidence is attached."
+      },
+      {
+        "name": "Verify",
+        "text": "Authenticity checks run on each document and image, and gaps against the class checklist are flagged."
+      },
+      {
+        "name": "Score",
+        "text": "Deacon scores the asset and explains the result with ranked reasons tied to the evidence."
+      },
+      {
+        "name": "Apply policy",
+        "text": "Your rules turn the score and findings into accept, refer or decline, and referred cases go to the review queue."
+      },
+      {
+        "name": "Decide and record",
+        "text": "A reviewer confirms or overrides with a reason, and the full case is written to the audit trail."
+      }
+    ]
+  },
+  "api": {
+    "title": "Call Deacon from your origination, underwriting or listing flow",
+    "intro": "Deacon is designed to sit behind the systems your teams already use. Send the asset and its evidence, receive a score with reasons, and let webhooks tell you when a case is referred or decided.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/assets",
+        "text": "Register an asset with its class, attributes and declared value."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/assets/{id}/evidence",
+        "text": "Attach a document, image or data file as evidence."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/assets/{id}/adjudications",
+        "text": "Run an adjudication against a policy and rule version."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/adjudications/{id}",
+        "text": "Read the score, band, outcome, reasons and authenticity findings."
+      },
+      {
+        "method": "PATCH",
+        "path": "/v1/adjudications/{id}/review",
+        "text": "Record a reviewer's decision, conditions and reason."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/policies/{id}/versions",
+        "text": "List rule set versions and their effective dates."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "adjudication.referred",
+        "text": "Sent when policy rules refer a case to human review."
+      }
+    ],
+    "python": "import hashlib\nimport hmac\nimport os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Register the asset offered as collateral\nasset = session.post(f\"{API}/assets\", json={\n    \"asset_class\": \"equipment\",\n    \"description\": \"Wheel loader, model year 2021\",\n    \"attributes\": {\"serial_number\": \"WL21-004417\", \"hours\": 3120, \"location\": \"Mississauga, ON\"},\n    \"declared_value\": {\"amount\": \"185000.00\", \"currency\": \"CAD\"},\n    \"external_ref\": \"loan-app-55120\",\n}).json()\n\n# 2. Attach the evidence the borrower supplied\nevidence = [(\"invoice\", \"purchase_invoice.pdf\"),\n            (\"appraisal\", \"appraisal_2026.pdf\"),\n            (\"photo\", \"serial_plate.jpg\")]\nfor kind, path in evidence:\n    with open(path, \"rb\") as fh:\n        session.post(f\"{API}/assets/{asset['id']}/evidence\",\n                     data={\"kind\": kind}, files={\"file\": fh}).raise_for_status()\n\n# 3. Adjudicate against the lender's equipment policy\nrun = session.post(f\"{API}/assets/{asset['id']}/adjudications\", json={\n    \"policy_id\": \"pol_equipment_lending\",\n    \"policy_version\": \"current\",\n}).json()\n\nwhile run[\"status\"] == \"running\":\n    time.sleep(3)\n    run = session.get(f\"{API}/adjudications/{run['id']}\").json()\n\nprint(run[\"outcome\"], run[\"score\"], run[\"band\"])  # e.g. refer 612 C\nfor reason in run[\"reasons\"]:\n    print(f\"  {reason['code']}: {reason['text']} (evidence {reason['evidence_ids']})\")\nfor finding in run[\"authenticity_findings\"]:\n    print(f\"  authenticity: {finding['check']} on {finding['evidence_id']}: {finding['signal']}\")\n\n\n# 4. Verify adjudication.* webhooks before acting on them\ndef verify_webhook(raw_body: bytes, signature_header: str, secret: str) -> bool:\n    \"\"\"X-Insai-Signature looks like: t=1767700000,v1=<hex sha256>\"\"\"\n    parts = dict(item.split(\"=\", 1) for item in signature_header.split(\",\"))\n    message = parts[\"t\"].encode() + b\".\" + raw_body\n    expected = hmac.new(secret.encode(), message, hashlib.sha256).hexdigest()\n    if abs(time.time() - int(parts[\"t\"])) > 300:\n        return False  # stale or replayed delivery\n    return hmac.compare_digest(expected, parts[\"v1\"])\n",
+    "curl": "curl -X PATCH https://api.insai.ca/v1/adjudications/adj_3c9e/review \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"decision\": \"accept_with_conditions\",\n    \"reviewer\": \"credit.analyst@lender.example\",\n    \"reason\": \"Serial plate photo matches invoice; appraisal dated within policy window\",\n    \"conditions\": [\"Updated hour-meter photo at funding\"],\n    \"override_of\": \"refer\"\n  }'\n",
+    "webhook": "{\n  \"type\": \"adjudication.referred\",\n  \"created_at\": \"2026-04-14T18:41:09Z\",\n  \"data\": {\n    \"adjudication_id\": \"adj_3c9e\",\n    \"asset_id\": \"ast_7b20\",\n    \"asset_class\": \"equipment\",\n    \"policy_id\": \"pol_equipment_lending\",\n    \"policy_version\": 7,\n    \"outcome\": \"refer\",\n    \"score\": 612,\n    \"band\": \"C\",\n    \"reasons\": [\n      {\"code\": \"EVIDENCE_AGE\", \"text\": \"Appraisal is older than the policy allows\"},\n      {\"code\": \"META_MISMATCH\", \"text\": \"Invoice PDF was edited after its stated issue date\"}\n    ],\n    \"queue\": \"equipment-review\"\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Fits into the decision systems you already run",
+    "intro": "Deacon connects through its API and webhooks to the kinds of systems asset decisions already pass through. Specific connections are agreed during the beta.",
+    "items": [
+      {
+        "name": "Loan origination and underwriting systems",
+        "text": "Assets and evidence come in from the application, and scores, reasons and outcomes go back to the file."
+      },
+      {
+        "name": "Document stores",
+        "text": "Evidence is pulled from where documents already live, and the case file with findings can be written back."
+      },
+      {
+        "name": "Appraisal providers",
+        "text": "Appraisal reports arrive as evidence and are checked like any other document before they count toward the score."
+      },
+      {
+        "name": "Sakoon AI",
+        "text": "Insurance submissions in the Sakoon AI marketplace can send scheduled property, equipment or inventory to Deacon for adjudication."
+      },
+      {
+        "name": "ACE",
+        "text": "Inventory and trades in ACE can be scored by Deacon, with appraisal and credit documents checked before settlement."
+      }
+    ]
+  },
+  "security": {
+    "title": "Built for decisions you have to defend",
+    "intro": "Asset files hold financial statements, ownership records and pricing, so access is narrow and every action is recorded.",
+    "items": [
+      {
+        "name": "Role-based access",
+        "text": "Submitters see their own assets. Reviewers see their queues. Policy owners manage rules. Auditors get read-only history."
+      },
+      {
+        "name": "Private evidence storage",
+        "text": "Documents and images are kept in private storage and served only to authorized users on that case."
+      },
+      {
+        "name": "Transparent rules",
+        "text": "Policy rules are readable and versioned, and each decision stores the exact rule version and reasons that produced it."
+      },
+      {
+        "name": "People stay accountable",
+        "text": "Deacon recommends. Referred cases and overrides are decided by named reviewers who record why."
+      }
+    ]
+  },
+  "media": {
+    "title": "Product screens",
+    "intro": "Screens from the Deacon beta: asset intake, scoring with reasons and the review view.",
+    "items": [
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/Screen%20Shot%202022-11-14%20at%2011.30.05%20PM.png",
+        "alt": "Deacon scoring screen",
+        "caption": "Asset intake and evidence"
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/Screen%20Shot%202022-11-14%20at%2011.19.35%20PM.png",
+        "alt": "Deacon scoring screen",
+        "caption": "Score and reasons"
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/Screen%20Shot%202022-11-14%20at%2011.23.17%20PM.png",
+        "alt": "Deacon scoring screen",
+        "caption": "Review and decision"
+      }
+    ]
+  },
+  "rollout": {
+    "title": "Who joins the Deacon beta and how it rolls out",
+    "intro": "Deacon is usually sponsored by a head of credit risk, underwriting or marketplace trust who needs consistent, explainable asset decisions. The timing matters because applications now arrive with more digital documents, easier-to-edit images and new asset types such as tokenized interests. As a beta product, Deacon is introduced one asset class at a time. INSAI works the same way it has since 2019: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Pick the first asset class and map the evidence, policy rules and review steps you use today.",
+        "points": [
+          "Asset class and decision in scope",
+          "Evidence checklist and sample files",
+          "Current policy and override practice"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Configure the class, load your rules and run Deacon on past files so reviewers can compare its reasons with their own.",
+        "points": [
+          "Class attributes and checklist",
+          "Policy rules in Deacon",
+          "Back-test on historical files"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run Deacon alongside live decisions, connect your origination or underwriting system and tune rules and queues.",
+        "points": [
+          "Side-by-side live adjudication",
+          "API and webhook connection",
+          "Reviewer feedback on reasons and findings"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Let Deacon drive the decision for the first class, then add more traditional and digital asset classes.",
+        "points": [
+          "Policy-driven accept, refer, decline",
+          "Additional asset classes",
+          "Ongoing support through general availability"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Deacon generally available?",
+      "a": "Not yet. Deacon is in beta, and we work directly with beta participants to configure asset classes, rules and integrations for their use case."
+    },
+    {
+      "q": "Which assets can Deacon adjudicate?",
+      "a": "Traditional assets such as real estate, equipment, inventory and receivables, and digital assets including tokenized assets. Each class has its own attributes and evidence checklist."
+    },
+    {
+      "q": "Does Deacon make the final decision?",
+      "a": "Your policy rules decide which cases are accepted, referred or declined. Referred cases and any overrides are decided by your reviewers, and their reasons are recorded."
+    },
+    {
+      "q": "Does an authenticity finding prove fraud?",
+      "a": "No. Metadata and image tampering checks produce signals for a reviewer to weigh. A document can be edited for innocent reasons, which is why findings go to a person rather than triggering automatic action."
+    },
+    {
+      "q": "Can we use our own scoring policy?",
+      "a": "Yes. Eligibility rules, minimum evidence and the thresholds for accept, refer and decline are configured by your risk team and versioned over time."
+    }
+  ],
+  "related": [
+    "ace-lumber-minerals",
+    "sakoon-ai-digiinsurance",
+    "mpay-treat-now-paylater"
+  ],
+  "cta": {
+    "title": "Book a Deacon beta demo with your own files",
+    "text": "Bring a few past asset files with personal details removed. In the demo we will run them through Deacon and walk through the score, the reasons and any authenticity findings."
+  }
+}

@@ -6,7 +6,10 @@ site/ directly; rerunning this overwrites the pages (not assets/css or assets/js
 
   python3 scripts/build_site.py
 """
-import html, json, os, re, shutil, subprocess, urllib.parse
+import html, json, os, re, shutil, subprocess, sys, urllib.parse
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import detail_pages  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
@@ -46,6 +49,11 @@ WORKERS = [
     ("sakoon-ai-digiinsurance", "Sakoon AI - DigiInsurance"),
 ]
 ABOUT = [("careers", "Careers"), ("team", "Team"), ("contact-us", "Contact Us")]
+
+TEAM = [("Shah Javed", "", "jshah@insai.ca", "https://www.linkedin.com/in/shahusamajaved/"),
+        ("Bill You", "", "byou@insai.ca", "https://www.linkedin.com/in/bill-you-b6992474/?originalSubdomain=ca"),
+        ("Steven Yu", "Advisor", "syu@insai.ca", "https://ca.linkedin.com/in/steven-tsz-on-yu"),
+        ("Yunlong Lin", "", "hlin@insai.ca", "https://www.linkedin.com/in/yunlonglin")]
 
 WS = "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/"
 LOGO_URL = WS + "Untitled%20(1).jpeg"
@@ -332,6 +340,7 @@ def page(slug, title, desc, main, extra_head="", scoped_css="", noindex=False):
 {extra_head}
 <link rel="stylesheet" href="/assets/css/site.css">{style}
 <script src="/assets/js/site.js" defer></script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Organization","name":"INSAI inc.","url":"{BASE}/","logo":"{BASE}{og_img or ""}","email":"{EMAIL}","telephone":"{PHONE_TEL}","address":[{{"@type":"PostalAddress","streetAddress":"4310 Sherwoodtowne Boulevard","addressLocality":"Mississauga","addressRegion":"ON","postalCode":"L4Z 4C4","addressCountry":"CA"}},{{"@type":"PostalAddress","streetAddress":"Level 23, Boulevard Plaza Tower 2, Sheikh Mohammed bin Rashid Blvd","addressLocality":"Dubai","addressCountry":"AE"}}],"sameAs":[]}}</script>
 </head>
 <body>
 {header(slug)}
@@ -405,7 +414,7 @@ CUSTOM_META = {
 }
 
 CLIENT_LOGOS = ["HATP%20Logo%20-%20New_1.jpg", "TNO%20LOgo.png", "SJTCC-Logo-Final_a.png", "Stjames.png",
-                "sherbourne-health-logo.png", "stjames.jpeg", "logo.png", "S4eWzL9i_400x400.jpg", "NFL%20100.png",
+                "sherbourne-health-logo.png", "stjames.jpeg", "logo.png", "S4eWzL9i_400x400.jpg",
                 "Screen%20Shot%202022-03-03%20at%202.41.02%20AM.png", "ETHP-Logo.png", "Tradesconnect.png"]
 
 
@@ -454,7 +463,11 @@ def build_custom(name):
     css = scope_css(rewrite_images(b["css"]))
     if name in EXTRA_BLOCK_CSS:
         css += "\n" + EXTRA_BLOCK_CSS[name]
-    main = f'<div class="cb">\n{fix_block_body(name, b["body"])}\n</div>\n{custom_extra(name)}'
+    c = detail_pages.load(name) if name != "index" else None
+    extra = detail_pages.render(c, sys.modules[__name__], with_hero=False) if c else custom_extra(name)
+    if c:
+        title, desc = c["title"], c["meta_description"]
+    main = f'<div class="cb">\n{fix_block_body(name, b["body"])}\n</div>\n{extra}'
     write("index.html" if name == "index" else f"{name}/index.html",
           page(slug, title, desc, main, head_assets(b), css))
 
@@ -586,10 +599,7 @@ def build_builder_pages():
        "Opens your email app. Please attach your resume.")}
 </div>""")
 
-    team = [("Shah Javed", "", "jshah@insai.ca", "https://www.linkedin.com/in/shahusamajaved/"),
-            ("Bill You", "", "byou@insai.ca", "https://www.linkedin.com/in/bill-you-b6992474/?originalSubdomain=ca"),
-            ("Steven Yu", "Advisor", "syu@insai.ca", "https://ca.linkedin.com/in/steven-tsz-on-yu"),
-            ("Yunlong Lin", "", "hlin@insai.ca", "https://www.linkedin.com/in/yunlonglin")]
+    team = TEAM
     cards = "\n".join(f"""      <li class="pg-card team-card">
         <div class="team-avatar" aria-hidden="true">{"".join(w[0] for w in n.split()[:2])}</div>
         <h2 style="font-size:1.25rem;margin:0">{esc(n)}</h2>{f'{chr(10)}        <p class="pg-note" style="margin:.25rem 0 0">{r}</p>' if r else ""}
@@ -628,6 +638,10 @@ def build_builder_pages():
 </div>""")
 
     for slug, (title, desc, main) in P.items():
+        c = detail_pages.load(slug)
+        if c:
+            title, desc = c["title"], c["meta_description"]
+            main = detail_pages.render(c, sys.modules[__name__], with_hero=True)
         write(f"{slug}/index.html", page(slug, title, desc, main))
 
 

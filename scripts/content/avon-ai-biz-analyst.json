@@ -1,0 +1,365 @@
+{
+  "slug": "avon-ai-biz-analyst",
+  "product": "Avon.AI",
+  "title": "Avon.AI: AI Business Systems Analyst | INSAI inc.",
+  "meta_description": "Avon.AI is an AI business systems analyst that maps processes, gathers and documents requirements, assesses system integration and runs root cause analysis.",
+  "tagline": "An AI business systems analyst for process, requirements and root cause.",
+  "eyebrow": "Business analysis",
+  "h1": "Avon: Your AI Business Systems Analyst",
+  "lead": "Avon is your AI-powered business systems analyst, designed to optimize your business operations and drive efficiency. By customizing to your business, Avon helps you identify improvement areas, streamline workflows, and make data-driven decisions.",
+  "highlights": [
+    "Process Mapping and Optimization",
+    "Requirement Gathering and Documentation",
+    "System Integration",
+    "Root Cause Analysis"
+  ],
+  "spec": [
+    [
+      "Category",
+      "AI employee for business systems analysis"
+    ],
+    [
+      "Built for",
+      "Operations, IT, transformation and PMO teams"
+    ],
+    [
+      "Works in",
+      "Microsoft Teams, Zoom, Outlook, Jira, Confluence"
+    ],
+    [
+      "Delivers",
+      "Process maps, requirements, integration assessments, root cause reports"
+    ]
+  ],
+  "problem": {
+    "title": "Optimize your business operations with Avon.AI",
+    "intro": "Improvement work often stalls before it starts: the process is undocumented, requirements live in meeting notes, and nobody has time to trace why the same issue keeps coming back. Avon takes on the analysis groundwork so your team can decide and act.",
+    "before_label": "Without Avon",
+    "before": [
+      "Processes live in people's heads, not in a current map",
+      "Requirements are scattered across email, chat and meeting notes",
+      "Integration questions wait for a busy architect or vendor",
+      "Recurring issues get patched without anyone finding the cause",
+      "The analysis backlog grows faster than the BA team can hire"
+    ],
+    "after_label": "With Avon",
+    "after": [
+      "Avon maps the current process and marks the bottlenecks",
+      "Requirements are captured from meetings and documented in Confluence",
+      "System compatibility is assessed and integration options are laid out",
+      "Root causes are traced and corrective actions recommended",
+      "Analysts review and refine Avon's work instead of starting from a blank page"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your organization",
+    "intro": "The outcomes operations and IT leaders look for when they assign work to Avon.",
+    "items": [
+      {
+        "name": "Processes you can see",
+        "text": "Current state maps exist for the processes that matter, so improvement discussions start from the same picture."
+      },
+      {
+        "name": "Faster first drafts of requirements",
+        "text": "Stakeholder sessions turn into documented requirements and user stories without waiting for an analyst to write them up."
+      },
+      {
+        "name": "Fewer surprises at integration time",
+        "text": "Compatibility and data flow questions are answered before a project commits, not discovered during testing."
+      },
+      {
+        "name": "Problems fixed at the source",
+        "text": "Recurring issues are traced to their cause, with corrective actions that owners can track to completion."
+      },
+      {
+        "name": "Consistent analysis across initiatives",
+        "text": "Every initiative gets the same baseline: current state, requirements, integration impact and open questions."
+      },
+      {
+        "name": "Discovery meetings that produce something",
+        "text": "Avon attends the workshop and sends notes, open questions and draft requirements to everyone who was there."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "Where Avon does its best work",
+    "intro": "Deploy autonomous AI agents trained on private LLMs for your enterprise. Our AI employees integrate seamlessly with your team, attend meetings, and deliver measurable business outcomes. Avon is usually sponsored by an operations, IT or transformation leader and assigned to one process or initiative first.",
+    "items": [
+      {
+        "tag": "Operations",
+        "name": "Operations and process excellence",
+        "text": "Map end-to-end processes, find bottlenecks and build the case for change, with Avon doing the discovery and documentation."
+      },
+      {
+        "tag": "IT",
+        "name": "IT and enterprise applications",
+        "text": "Capture requirements for system development or enhancements and assess how a new system fits with what you already run."
+      },
+      {
+        "tag": "Transformation",
+        "name": "Transformation offices and PMOs",
+        "text": "Give every initiative a consistent analysis baseline before budgets and timelines are committed."
+      },
+      {
+        "tag": "Service",
+        "name": "Service and support leaders",
+        "text": "Trace recurring incidents and complaints to their underlying causes and get recommended corrective actions."
+      }
+    ]
+  },
+  "features": {
+    "title": "Key Features",
+    "intro": "Avon is your customized AI powered business analyst driving operational excellence. The first four capabilities are its core. The rest describe how Avon works alongside your team.",
+    "items": [
+      {
+        "name": "Process Mapping and Optimization",
+        "text": "Map business processes to eliminate bottlenecks and improve efficiency.",
+        "points": [
+          "Current state maps from interviews and documents",
+          "Bottleneck and handoff analysis",
+          "Future state options for review"
+        ]
+      },
+      {
+        "name": "Requirement Gathering and Documentation",
+        "text": "Efficiently capture and document business requirements for system development or enhancements.",
+        "points": [
+          "Requirements captured in stakeholder meetings",
+          "User stories and acceptance criteria",
+          "Documents published to Confluence"
+        ]
+      },
+      {
+        "name": "System Integration",
+        "text": "Analyze system compatibility and recommend integration solutions to improve data flow and collaboration.",
+        "points": [
+          "System and data flow inventory",
+          "Compatibility and gap assessment",
+          "Integration options with trade-offs"
+        ]
+      },
+      {
+        "name": "Root Cause Analysis",
+        "text": "Identify underlying causes of operational issues and recommend corrective actions.",
+        "points": [
+          "Issue timeline and evidence",
+          "Cause analysis tied to the data",
+          "Corrective action recommendations"
+        ]
+      },
+      {
+        "name": "Attends stakeholder meetings",
+        "text": "Avon joins discovery workshops and stakeholder interviews on Microsoft Teams or Zoom, then sends notes, open questions and draft requirements.",
+        "points": [
+          "Joins Microsoft Teams and Zoom",
+          "Open questions tracked per stakeholder",
+          "Follow-ups scheduled through Outlook"
+        ]
+      },
+      {
+        "name": "Hands off to delivery",
+        "text": "Approved requirements become Jira epics and stories, linked back to the Confluence documentation they came from.",
+        "points": [
+          "Jira epics and stories",
+          "Traceability to requirements",
+          "Change log when requirements move"
+        ]
+      },
+      {
+        "name": "Customized to your business",
+        "text": "Avon works from your terminology, systems and process standards, taken from the documents you share, so its maps and requirements follow your templates.",
+        "points": [
+          "Your templates and notation",
+          "Your glossary and system names",
+          "Private model deployment discussed on request"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "From a question to a documented answer",
+    "intro": "A typical Avon engagement on one process or initiative.",
+    "steps": [
+      {
+        "name": "Assign",
+        "text": "A sponsor gives Avon a process, initiative or recurring issue, along with the people and documents involved."
+      },
+      {
+        "name": "Discover",
+        "text": "Avon joins workshops and interviews, reads the documents you share and tracks open questions per stakeholder."
+      },
+      {
+        "name": "Analyze",
+        "text": "It maps the process, documents requirements, assesses integration impact or traces the root cause."
+      },
+      {
+        "name": "Review",
+        "text": "Your analysts and process owners review the drafts, answer open questions and approve the final version."
+      },
+      {
+        "name": "Hand off",
+        "text": "Approved work is published to Confluence and turned into Jira epics, stories or corrective actions."
+      }
+    ]
+  },
+  "api": {
+    "title": "Assign analysis to Avon from your own tools",
+    "intro": "Avon is an agent you can assign tasks to, attach to meetings and receive work products from: process maps, requirements documents, integration assessments and root cause reports.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/agents/avon/tasks",
+        "text": "Assign a task: process_map, requirements, integration_assessment or root_cause."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/meetings/{id}/attendees",
+        "text": "Attach Avon to a discovery workshop or stakeholder interview on Teams or Zoom."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks/{id}",
+        "text": "Get task status and, when complete, the work product."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks/{id}/questions",
+        "text": "List open questions Avon needs a stakeholder to answer."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/tasks/{id}/publish",
+        "text": "Publish an approved document to Confluence or create items in Jira."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "task.completed",
+        "text": "Sent when a work product is ready for review."
+      }
+    ],
+    "python": "import os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Ask Avon to investigate a recurring operational issue\ntask = session.post(f\"{API}/agents/avon/tasks\", json={\n    \"type\": \"root_cause\",\n    \"title\": \"Duplicate invoices after order changes\",\n    \"description\": \"Orders edited after confirmation sometimes produce two invoices.\",\n    \"evidence_file_ids\": [\"file_order_export\", \"file_incident_log\"],\n    \"stakeholders\": [\"billing-ops@example.com\", \"erp-support@example.com\"],\n    \"deliverable\": {\"format\": \"confluence\", \"space_key\": \"OPS\"},\n}).json()\n\n# 2. Surface Avon's open questions while it works, then wait for the report\nseen = set()\nwhile (task := session.get(f\"{API}/tasks/{task['id']}\").json())[\"status\"] not in (\"completed\", \"failed\"):\n    for q in session.get(f\"{API}/tasks/{task['id']}/questions\").json()[\"data\"]:\n        if q[\"id\"] not in seen:\n            seen.add(q[\"id\"])\n            print(f\"Question for {q['stakeholder']}: {q['text']}\")\n    time.sleep(30)\n\nreport = task[\"output\"]\nfor cause in report[\"root_causes\"]:\n    print(f\"Cause: {cause['summary']} (evidence: {', '.join(cause['evidence'])})\")\n\n# 3. Once the process owner approves, turn corrective actions into Jira issues\nsession.post(f\"{API}/tasks/{task['id']}/publish\", json={\n    \"target\": \"jira\",\n    \"project_key\": \"OPS\",\n    \"items\": \"corrective_actions\",\n    \"approved_by\": \"ops-lead@example.com\",\n}).raise_for_status()\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/meetings/mtg_2b90/attendees \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"agent\": \"avon\",\n    \"platform\": \"zoom\",\n    \"join_url\": \"https://zoom.us/j/...\",\n    \"role\": \"requirements_workshop\",\n    \"deliverables\": [\"notes\", \"open_questions\", \"draft_requirements\"],\n    \"publish_to\": {\"confluence_space\": \"CRM\"}\n  }'\n",
+    "webhook": "{\n  \"type\": \"task.completed\",\n  \"created_at\": \"2026-03-04T18:41:09Z\",\n  \"data\": {\n    \"task_id\": \"tsk_c310\",\n    \"agent\": \"avon\",\n    \"task_type\": \"requirements\",\n    \"status\": \"completed\",\n    \"artifacts\": [\n      {\n        \"kind\": \"requirements_document\",\n        \"url\": \"https://api.insai.ca/v1/tasks/tsk_c310/files/requirements.docx\"\n      },\n      {\n        \"kind\": \"user_stories\",\n        \"count\": 18\n      }\n    ],\n    \"open_questions\": 2\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Avon works where your team already works",
+    "intro": "Avon joins meetings, follows up by email and publishes into your delivery tools. Each connection is granted by your administrator.",
+    "items": [
+      {
+        "name": "Microsoft Teams",
+        "text": "Joins discovery workshops and stakeholder interviews, and answers questions about its work in chat."
+      },
+      {
+        "name": "Zoom",
+        "text": "Attends Zoom sessions and sends notes, open questions and draft requirements afterward."
+      },
+      {
+        "name": "Outlook",
+        "text": "Schedules follow-up interviews and sends open questions to the stakeholders who can answer them."
+      },
+      {
+        "name": "Jira",
+        "text": "Turns approved requirements and corrective actions into epics, stories and tasks, linked to their source."
+      },
+      {
+        "name": "Confluence",
+        "text": "Publishes process maps, requirements documents and root cause reports to the spaces you choose."
+      }
+    ]
+  },
+  "security": {
+    "title": "Designed for enterprise process data",
+    "intro": "Process maps and requirements describe how your business runs, so Avon is designed to keep that knowledge inside your organization.",
+    "items": [
+      {
+        "name": "Data stays in your tenant",
+        "text": "Avon is designed to keep documents, prompts and work products inside your organization's tenant, separate from other customers. Private model deployment can be discussed on request: INSAI's private LLM offerings are on the roadmap."
+      },
+      {
+        "name": "Scoped access to connected tools",
+        "text": "Avon only sees the meetings, mailboxes, Jira projects and Confluence spaces you connect, with permissions set per connection."
+      },
+      {
+        "name": "Human approval for outbound actions",
+        "text": "Messages to anyone outside your organization, such as a vendor or partner, wait for approval from a named person."
+      },
+      {
+        "name": "Audit log of agent actions",
+        "text": "Meetings attended, documents read, drafts produced and items published are recorded in an audit log your team can review."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How organizations roll out Avon",
+    "intro": "INSAI works the same way on every engagement: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Pick the first process or initiative and agree on the deliverables, templates and reviewers.",
+        "points": [
+          "First process or initiative",
+          "Templates and notation",
+          "Reviewers and approvers"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Configure Avon with your documents and terminology and produce a first process map or requirements set.",
+        "points": [
+          "Glossary and system inventory",
+          "Sample deliverable",
+          "Analyst feedback session"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run Avon live on one initiative, attending meetings and publishing to Jira and Confluence.",
+        "points": [
+          "Meeting attendance",
+          "Jira and Confluence publishing",
+          "Audit log review with IT"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Assign Avon to more processes and teams, and standardize how analysis is captured across initiatives.",
+        "points": [
+          "More initiatives and teams",
+          "Shared templates",
+          "Ongoing support and tuning"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "What does Avon produce?",
+      "a": "Process maps, requirements documents and user stories, system integration assessments and root cause reports, published to Confluence and Jira once approved."
+    },
+    {
+      "q": "Does Avon replace our business analysts?",
+      "a": "No. Avon does the groundwork of discovery and documentation. Your analysts and process owners review, refine and approve its work."
+    },
+    {
+      "q": "Which tools does Avon work in?",
+      "a": "Microsoft Teams and Zoom for meetings, Outlook for follow-ups, and Jira and Confluence for requirements, stories and documentation."
+    },
+    {
+      "q": "How is Avon customized to our business?",
+      "a": "Avon works from the documents, templates, glossary and system inventory you share, so its output uses your names and formats."
+    },
+    {
+      "q": "Who usually owns the rollout?",
+      "a": "An operations, IT or transformation leader usually sponsors it, with IT setting up connections. Most organizations start with one process or initiative."
+    }
+  ],
+  "related": [
+    "mona-ai-project-manager",
+    "davi-ai-product-manager",
+    "norma-ai-legal-admin"
+  ],
+  "cta": {
+    "title": "Ready to get started?",
+    "text": "Contact us today to schedule a Demo. Bring one process or recurring issue and assign it to Avon in a pilot. Optimize your business operations. Try Avon today."
+  }
+}

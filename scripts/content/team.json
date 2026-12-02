@@ -1,0 +1,112 @@
+{
+  "slug": "team",
+  "kind": "team",
+  "product": "INSAI inc.",
+  "title": "Team | INSAI inc.",
+  "meta_description": "Meet the INSAI inc. team building purpose built software and AI enabled digital workers since 2019, with offices in Mississauga, Ontario and Dubai.",
+  "tagline": "The people behind INSAI.",
+  "eyebrow": "About us",
+  "h1": "About Us",
+  "lead": "Since 2019, the INSAI team have worked with our clients across many verticals to address key digitization, operational efficiency, and customer experience challenges through discovery, fast prototyping and deployment of purpose built software.",
+  "highlights": [
+    "Building since 2019",
+    "Mississauga and Dubai",
+    "Software and AI digital workers"
+  ],
+  "spec": [
+    [
+      "Working with clients since",
+      "2019"
+    ],
+    [
+      "Offices",
+      "Mississauga, Ontario and Dubai"
+    ],
+    [
+      "What we build",
+      "Purpose built software and AI enabled digital workers"
+    ],
+    [
+      "How we work",
+      "Discovery, fast prototyping and deployment"
+    ]
+  ],
+  "people": {
+    "title": "Team",
+    "intro": "Reach any of us directly by email or on LinkedIn."
+  },
+  "features": {
+    "title": "What we build",
+    "intro": "Four product families, one way of working.",
+    "items": [
+      {
+        "name": "Community and health platforms",
+        "text": "CareMatch, Agency/Clinic Referral and the CareHub Digital Health Platform connect clients, caseworkers, clinics and partner agencies.",
+        "points": [
+          "Multi-service intake and case management",
+          "Referrals between agencies and clinics",
+          "Patient engagement and clinical workflow"
+        ]
+      },
+      {
+        "name": "Payments and financial services",
+        "text": "MPay brings digital lending and scheduled payment to care providers, and Deacon adjudicates traditional and digital assets.",
+        "points": [
+          "Treat now, pay later financing",
+          "E-signature and identity verification",
+          "Asset adjudication (beta)"
+        ]
+      },
+      {
+        "name": "AI Enabled Digital Workers",
+        "text": "Norma, Avon, Elba, Mona and DaVi join your tools and meetings to handle legal, analysis, finance, project and product work.",
+        "points": [
+          "Norma.AI legal assistant (beta now live)",
+          "Business, finance, project and product analysts",
+          "Built to work inside Teams, Zoom, Outlook, Jira and Confluence"
+        ]
+      },
+      {
+        "name": "Industry platforms",
+        "text": "ACE serves lumberyards and minerals dealers, Sakoon AI serves insurance distribution, and the Digital Service Platform serves service providers.",
+        "points": [
+          "Inventory, trade and settlement",
+          "Insurance marketplace for brokers, MGAs and carriers",
+          "Portals for staff, customers and third parties"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "How we work with clients",
+    "intro": "The same approach on every engagement.",
+    "steps": [
+      {
+        "name": "Discovery",
+        "text": "We sit with the people who do the work, map the process and agree on what success looks like."
+      },
+      {
+        "name": "Fast prototyping",
+        "text": "We put a working version in front of real users early, using real fields and real data shapes."
+      },
+      {
+        "name": "Deployment",
+        "text": "We ship purpose built software into production and connect it to the systems already in place."
+      },
+      {
+        "name": "Iteration",
+        "text": "We keep improving with the client after launch, one release at a time."
+      }
+    ]
+  },
+  "related": [
+    "careers",
+    "contact-us",
+    "norma-ai-legal-admin"
+  ],
+  "cta": {
+    "title": "Work with the INSAI team",
+    "text": "Tell us about the process you want to change, and we will get back to you with ideas."
+  },
+  "related_title": "Keep exploring"
+}

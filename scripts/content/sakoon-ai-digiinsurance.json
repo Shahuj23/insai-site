@@ -1,0 +1,391 @@
+{
+  "slug": "sakoon-ai-digiinsurance",
+  "product": "Sakoon AI",
+  "title": "Sakoon AI: Insurance Marketplace for Brokers and MGAs | INSAI inc.",
+  "meta_description": "Sakoon AI is an insurance marketplace for brokers, MGAs and carriers: product appetite, AI submission intake, quote and bind, renewals and clear policy answers.",
+  "tagline": "One marketplace for appetite, submissions, quotes and binding.",
+  "eyebrow": "Insurance",
+  "h1": "Sakoon AI - DigiInsurance",
+  "lead": "AI Powered Insurance Marketplace for Brokers, MGAs, Carriers and more.",
+  "highlights": [
+    "Product listings and appetite",
+    "AI submission intake",
+    "Quote and bind workflow",
+    "Plain-language policy and billing answers",
+    "Renewals in one queue"
+  ],
+  "spec": [
+    [
+      "Category",
+      "AI powered insurance distribution marketplace"
+    ],
+    [
+      "Built for",
+      "Brokers, MGAs, carriers, wholesalers and program administrators"
+    ],
+    [
+      "Documents read",
+      "Applications, declarations pages, loss runs"
+    ],
+    [
+      "Covers",
+      "Appetite, submission, quote, bind, policyholder service, renewal"
+    ]
+  ],
+  "problem": {
+    "title": "Placing a risk still runs on email, PDFs and guesses about appetite.",
+    "intro": "A broker with a new commercial account usually emails the same application, expiring declarations page and loss runs to several markets, then waits to learn which ones would never write it. Underwriters re-key those PDFs by hand, quotes come back in different formats, and the policyholder later calls with questions nobody has time to answer clearly.",
+    "before_label": "Without Sakoon AI",
+    "before": [
+      "Appetite lives in underwriting guides, emails and people's heads",
+      "Brokers send the same submission package to every market by email",
+      "Underwriters re-key applications and loss runs before they can quote",
+      "Quotes arrive in different formats and are compared in spreadsheets",
+      "Policyholders call about coverage and bills that are hard to read"
+    ],
+    "after_label": "With Sakoon AI",
+    "after": [
+      "Carriers and MGAs publish products and appetite brokers can search",
+      "One submission goes to every market whose appetite fits",
+      "AI extracts applications, declarations pages and loss runs into structured fields",
+      "Quotes, terms and subjectivities line up side by side for the broker",
+      "Plain-language explanations of each policy and bill for the policyholder"
+    ]
+  },
+  "audiences": {
+    "title": "One marketplace, every side of the placement",
+    "intro": "Sakoon AI connects the people who sell, design and carry insurance products, and the policyholders they serve. Each party works in its own view of the same submission.",
+    "items": [
+      {
+        "tag": "Brokers",
+        "name": "Retail brokers and brokerages",
+        "text": "Search appetite across markets, build one submission from the client's documents, compare quotes and request binding without re-sending the package."
+      },
+      {
+        "tag": "MGAs",
+        "name": "Managing general agents and program administrators",
+        "text": "List programs with clear appetite rules, receive clean, pre-extracted submissions and quote and bind within the authority a carrier has delegated."
+      },
+      {
+        "tag": "Carriers",
+        "name": "Carriers and underwriting teams",
+        "text": "Publish products and appetite to the broker channel, triage incoming submissions by fit and keep underwriting files complete from first look to bind."
+      },
+      {
+        "tag": "Service",
+        "name": "Policyholder service teams",
+        "text": "Give policyholders plain-language answers about what is covered, what they owe and when, with a clear handoff to their broker for anything that needs advice."
+      }
+    ]
+  },
+  "benefits": {
+    "title": "What changes when placement runs on Sakoon AI",
+    "intro": "The outcomes brokers, markets and policyholders notice once submissions, quotes and service move onto one marketplace.",
+    "items": [
+      {
+        "name": "Faster first quotes",
+        "text": "Underwriters open a structured, pre-checked submission instead of re-keying PDFs, so they can respond sooner."
+      },
+      {
+        "name": "Fewer dead-end submissions",
+        "text": "Brokers see appetite before they submit, so risks go only to markets that want to write them."
+      },
+      {
+        "name": "Less re-keying, fewer errors",
+        "text": "Applications, declarations pages and loss runs are read once and every field is traced to its source page."
+      },
+      {
+        "name": "Easier quote comparison",
+        "text": "Premiums, limits, deductibles and subjectivities arrive in one format, ready to compare and present to the client."
+      },
+      {
+        "name": "Fewer service calls",
+        "text": "Policyholders get plain-language answers about coverage and bills on their own, and brokers handle only the questions that need advice."
+      },
+      {
+        "name": "Renewals that start early",
+        "text": "Expiring accounts surface in one queue with last term's submission pre-filled, so nothing waits until the last minute."
+      }
+    ]
+  },
+  "features": {
+    "title": "From appetite to renewal on one platform",
+    "intro": "Each capability below is part of the Sakoon AI marketplace. Markets, brokers and policyholders each see the parts that apply to them.",
+    "items": [
+      {
+        "name": "Product listings and appetite",
+        "text": "Carriers and MGAs list each product with the lines, classes, territories and limits they want to write, so brokers know where a risk fits before they submit.",
+        "points": [
+          "Line, class and territory filters",
+          "Appetite rules with stated decline reasons",
+          "Required documents listed per product"
+        ]
+      },
+      {
+        "name": "AI submission intake",
+        "text": "Brokers upload the documents they already have. Sakoon AI reads them and builds a structured submission instead of a folder of PDFs.",
+        "points": [
+          "Applications and supplemental questionnaires",
+          "Declarations pages from the expiring policy",
+          "Loss runs with claims, dates and amounts"
+        ]
+      },
+      {
+        "name": "Extraction review with sources",
+        "text": "Every extracted field links back to the page it came from and shows how confident the model is, so a person confirms what matters before it reaches a market.",
+        "points": [
+          "Source document and page on every field",
+          "Confidence and conflict flags between documents",
+          "Edit history on corrected values"
+        ]
+      },
+      {
+        "name": "Appetite matching and routing",
+        "text": "The structured submission is checked against each listed product's appetite and sent only to markets that can write it, with missing information flagged up front.",
+        "points": [
+          "Match against listed appetite rules",
+          "Missing-information checklist for the broker",
+          "One submission, many markets"
+        ]
+      },
+      {
+        "name": "Quote and bind workflow",
+        "text": "Markets respond with quotes, declinations or questions in one format. Brokers compare terms side by side, request binding and track subjectivities to close.",
+        "points": [
+          "Side-by-side premium, limits and deductibles",
+          "Bind requests with subjectivity tracking",
+          "Binder and policy documents on the file"
+        ]
+      },
+      {
+        "name": "Plain-language policy and billing explanations",
+        "text": "Policyholders ask questions in their own words and get answers grounded in their actual policy and billing documents, not generic insurance definitions.",
+        "points": [
+          "What is covered and what is excluded",
+          "Deductibles, limits and premium changes explained",
+          "Installment schedule and next amount due"
+        ]
+      },
+      {
+        "name": "Renewals",
+        "text": "Upcoming renewals sit in one queue. Last term's submission is pre-filled, updated loss runs are requested early and the account can be re-marketed from the same screen.",
+        "points": [
+          "Renewal queue by expiry date",
+          "Pre-filled renewal submissions",
+          "Re-marketing to markets with matching appetite"
+        ]
+      },
+      {
+        "name": "Shared workspace and audit trail",
+        "text": "Questions, documents and decisions stay attached to the submission, so brokers and underwriters never hunt through inboxes for the latest version.",
+        "points": [
+          "Messaging on each submission",
+          "Document vault per account",
+          "Activity log of every status change"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "How a risk moves through Sakoon AI",
+    "intro": "A typical placement, from listing to renewal.",
+    "steps": [
+      {
+        "name": "List",
+        "text": "Carriers and MGAs publish products, appetite and required documents to the marketplace."
+      },
+      {
+        "name": "Submit",
+        "text": "The broker uploads the application, declarations page and loss runs, and AI turns them into a structured submission for review."
+      },
+      {
+        "name": "Match",
+        "text": "The submission goes to every product whose appetite fits, with gaps flagged before an underwriter opens it."
+      },
+      {
+        "name": "Quote and bind",
+        "text": "Markets quote in a common format, the broker compares and requests binding, and subjectivities are tracked to completion."
+      },
+      {
+        "name": "Service and renew",
+        "text": "Policyholders get plain-language answers about coverage and billing, and the account returns to the renewal queue ahead of expiry."
+      }
+    ]
+  },
+  "api": {
+    "title": "Connect Sakoon AI to your agency and policy systems",
+    "intro": "Brokers can push submissions from their own management system, and markets can pull structured submissions into rating and policy administration. Webhooks report quotes, binds and renewals as they happen.",
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/v1/products?line=commercial_property&territory=ON",
+        "text": "Search listed products and their appetite."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/submissions",
+        "text": "Open a submission and choose the products to send it to."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/submissions/{id}/documents",
+        "text": "Upload an application, declarations page or loss run for AI extraction."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/submissions/{id}/extraction",
+        "text": "Read extracted fields with source page, confidence and conflicts."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/quotes/{id}/bind",
+        "text": "Request binding on a quote and report subjectivities."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/policies/{id}/explanations",
+        "text": "Generate a plain-language explanation of coverage or a bill for the policyholder."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "quote.received",
+        "text": "Sent when a market quotes, declines or asks a question on a submission."
+      }
+    ],
+    "python": "import hashlib\nimport hmac\nimport os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Find listed products whose appetite fits the risk\nproducts = session.get(f\"{API}/products\", params={\n    \"line\": \"commercial_property\",\n    \"territory\": \"ON\",\n    \"class_code\": \"bakery\",\n}).json()[\"data\"]\nmarkets = [p[\"id\"] for p in products if p[\"appetite\"][\"status\"] == \"open\"]\n\n# 2. Open one submission and send it to every matching market\nsub = session.post(f\"{API}/submissions\", json={\n    \"line\": \"commercial_property\",\n    \"effective_date\": \"2026-03-01\",\n    \"insured\": {\"legal_name\": \"Maple Row Bakery Ltd.\", \"province\": \"ON\"},\n    \"product_ids\": markets,\n}).json()\n\n# 3. Attach the broker's documents for AI extraction\ndocs = [(\"application\", \"application.pdf\"),\n        (\"declarations_page\", \"expiring_dec_page.pdf\"),\n        (\"loss_run\", \"loss_runs_5yr.pdf\")]\nfor kind, path in docs:\n    with open(path, \"rb\") as fh:\n        session.post(f\"{API}/submissions/{sub['id']}/documents\",\n                     data={\"kind\": kind}, files={\"file\": fh}).raise_for_status()\n\n# 4. Wait for extraction, then list fields a person should confirm\nwhile True:\n    ex = session.get(f\"{API}/submissions/{sub['id']}/extraction\").json()\n    if ex[\"status\"] != \"processing\":\n        break\n    time.sleep(5)\nfor field in ex[\"fields\"]:\n    if field[\"confidence\"] < 0.85 or field[\"conflicts\"]:\n        print(f\"Confirm {field['name']}={field['value']!r} \"\n              f\"({field['source']['document']}, page {field['source']['page']})\")\n\n\n# 5. Verify quote.received webhooks before trusting them\ndef verify_webhook(raw_body: bytes, signature_header: str, secret: str) -> bool:\n    \"\"\"X-Insai-Signature looks like: t=1767700000,v1=<hex sha256>\"\"\"\n    parts = dict(item.split(\"=\", 1) for item in signature_header.split(\",\"))\n    signed_payload = parts[\"t\"].encode() + b\".\" + raw_body\n    expected = hmac.new(secret.encode(), signed_payload, hashlib.sha256).hexdigest()\n    recent = abs(time.time() - int(parts[\"t\"])) < 300\n    return recent and hmac.compare_digest(expected, parts[\"v1\"])\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/quotes/qte_71d0/bind \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"submission_id\": \"sub_4e1a\",\n    \"requested_effective_date\": \"2026-03-01\",\n    \"payment_plan\": \"monthly_installments\",\n    \"subjectivities\": [\n      {\"code\": \"signed_application\", \"status\": \"attached\", \"document_id\": \"doc_93b2\"},\n      {\"code\": \"sprinkler_inspection\", \"status\": \"to_follow\"}\n    ]\n  }'\n",
+    "webhook": "{\n  \"type\": \"quote.received\",\n  \"created_at\": \"2026-02-10T15:04:12Z\",\n  \"data\": {\n    \"quote_id\": \"qte_71d0\",\n    \"submission_id\": \"sub_4e1a\",\n    \"product_id\": \"prd_cp_retail_food\",\n    \"status\": \"quoted\",\n    \"premium\": {\"amount\": \"4820.00\", \"currency\": \"CAD\"},\n    \"deductible\": {\"amount\": \"2500.00\", \"currency\": \"CAD\"},\n    \"subjectivities\": [\"signed_application\", \"sprinkler_inspection\"],\n    \"valid_until\": \"2026-02-24\"\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Works with the systems each party already runs",
+    "intro": "Sakoon AI connects through its API and webhooks to the categories of systems brokers, markets and policyholders already rely on. Specific connections are confirmed during discovery.",
+    "items": [
+      {
+        "name": "Carrier rating and policy systems",
+        "text": "Structured submissions flow in for rating, and quotes, binders and issued policies flow back to the marketplace."
+      },
+      {
+        "name": "Broker management systems",
+        "text": "Client and policy details push into new submissions, and quotes, binds and renewals sync back to the broker's records."
+      },
+      {
+        "name": "E-signature",
+        "text": "Applications, bind requests and subjectivity documents go out for signature, and signed copies return to the submission file."
+      },
+      {
+        "name": "Payments and billing",
+        "text": "Premium, installment schedules and amounts due feed the policyholder billing explanations and payment status."
+      },
+      {
+        "name": "Document storage and email",
+        "text": "Submission documents arrive from email or document stores, and notifications go out when a quote, question or renewal needs attention."
+      }
+    ]
+  },
+  "security": {
+    "title": "Each party sees only its own business",
+    "intro": "A marketplace holds submissions, loss history and pricing from many firms at once, so access follows the placement, not the platform.",
+    "items": [
+      {
+        "name": "Party-based access",
+        "text": "Brokers see their own submissions. Markets see only the submissions sent to them. Policyholders see only their own policies and bills."
+      },
+      {
+        "name": "Private document storage",
+        "text": "Applications, declarations pages and loss runs are kept in private storage and served only to authorized users on that submission."
+      },
+      {
+        "name": "People make the decisions",
+        "text": "AI extracts, matches and explains. Underwriters decide whether to quote, and brokers decide what to recommend and bind."
+      },
+      {
+        "name": "Full activity history",
+        "text": "Every upload, correction, quote, bind request and status change is logged against the submission."
+      }
+    ]
+  },
+  "media": {
+    "title": "Product screens",
+    "intro": "A look at the Sakoon AI marketplace, where brokers, MGAs and carriers work the same submission.",
+    "items": [
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/blob-17e40fd.png",
+        "alt": "Sakoon AI marketplace",
+        "caption": "Sakoon AI"
+      }
+    ]
+  },
+  "rollout": {
+    "title": "Who buys Sakoon AI and how it goes live",
+    "intro": "Sakoon AI is usually sponsored by an MGA, a carrier's distribution or underwriting operations lead, or a broker network that wants one front door for submissions. The reason to start now is simple: document-reading AI can finally turn the PDFs brokers already send into usable data. INSAI works the same way it has since 2019: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map your products, appetite, submission documents and current broker workflow with the people who run them.",
+        "points": [
+          "Product and appetite inventory",
+          "Sample applications, declarations pages and loss runs",
+          "Quote and bind steps today"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "List one product and run AI extraction on your real submission documents so underwriters can judge the output.",
+        "points": [
+          "One product listed with appetite rules",
+          "Extraction tuned to your forms",
+          "Underwriter walkthrough"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Open the marketplace to a group of brokers for live submissions, quotes and binds, and connect your systems through the API.",
+        "points": [
+          "Invited broker group",
+          "Quote and bind on live risks",
+          "Policy and billing explanations for policyholders"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Add products, lines and broker channels, turn on renewals and extend policyholder service.",
+        "points": [
+          "More products and territories",
+          "Renewal queue and re-marketing",
+          "Ongoing support and tuning"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Who usually buys Sakoon AI?",
+      "a": "MGAs, carriers and broker networks that want a single place to publish appetite and receive structured submissions. Brokers then use it to place business with those markets."
+    },
+    {
+      "q": "Does the AI make underwriting decisions?",
+      "a": "No. Sakoon AI reads documents, checks a submission against listed appetite and explains policies in plain language. Underwriters decide whether and how to quote, and brokers advise their clients."
+    },
+    {
+      "q": "Which documents can it read?",
+      "a": "Applications and supplemental questionnaires, declarations pages from expiring policies and loss runs. Each extracted field links back to its source page for review."
+    },
+    {
+      "q": "Can policyholders use it directly?",
+      "a": "Yes. Policyholders can ask about their coverage, deductibles, premium changes and billing schedule, and get answers grounded in their own documents, with a handoff to their broker for advice."
+    },
+    {
+      "q": "Do we have to replace our policy administration or agency system?",
+      "a": "No. The API lets brokers push submissions from the systems they already use and lets markets pull structured submissions and bound policies into their own platforms."
+    }
+  ],
+  "related": [
+    "deacon-scoring",
+    "mpay-treat-now-paylater",
+    "norma-ai-legal-admin"
+  ],
+  "cta": {
+    "title": "Book a Sakoon AI demo with your own submissions",
+    "text": "Send us a sample application, declarations page and loss run with the names removed. In the demo you will see them extracted, matched to appetite and quoted in Sakoon AI."
+  }
+}

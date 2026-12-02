@@ -1,0 +1,379 @@
+{
+  "slug": "digital-health-platform",
+  "product": "CareHub",
+  "title": "CareHub: Digital Health Platform for Care Providers | INSAI inc.",
+  "meta_description": "CareHub brings patient engagement, clinical workflow automation, healthcare data analytics and security controls into one digital health platform for clinics.",
+  "tagline": "Integrated healthcare management platform for digital transformation.",
+  "eyebrow": "Digital health",
+  "h1": "CareHub Digital Health Platform",
+  "lead": "Integrated healthcare management platform for digital transformation. CareHub gives patients a digital front door and gives care teams one place to run intake, follow-ups and day-to-day clinical work.",
+  "highlights": [
+    "Patient engagement tools",
+    "Clinical workflow automation",
+    "Healthcare data analytics",
+    "Compliance and security features"
+  ],
+  "spec": [
+    [
+      "Category",
+      "Digital Health"
+    ],
+    [
+      "Built for",
+      "Clinics, private practices and multi-site care providers"
+    ],
+    [
+      "Core areas",
+      "Patient portal, intake, reminders, care team workflow, dashboards"
+    ],
+    [
+      "Pairs with",
+      "MPay, Agency/Clinic Referral, CareMatch, your EMR"
+    ]
+  ],
+  "problem": {
+    "title": "Patients expect digital care. Clinics are still on clipboards and phone tag.",
+    "intro": "Most care providers run on a mix of paper intake forms, phone reminders, sticky-note task lists and reports pulled by hand from the EMR. Patients wait on hold, staff repeat the same admin work every day, and managers cannot see what is happening across the practice.",
+    "before_label": "Without CareHub",
+    "before": [
+      "Patients fill in paper forms in the waiting room",
+      "Front-desk staff phone every patient to confirm appointments",
+      "Follow-ups and callbacks live on notes and in inboxes",
+      "Reports are assembled by hand from several systems",
+      "Everyone uses the same logins and sees the same screens"
+    ],
+    "after_label": "With CareHub",
+    "after": [
+      "Patients complete intake online before they arrive",
+      "Automated reminders go out by SMS and email",
+      "Care team tasks are created and assigned automatically",
+      "Dashboards show activity by location, provider and service",
+      "Role-based access gives each person only what they need"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your care team",
+    "intro": "CareHub takes routine administration off the front desk and gives clinicians and managers a clearer view of the practice.",
+    "items": [
+      {
+        "name": "Less time on the phone",
+        "text": "Automated reminders and online confirmations replace most outbound reminder calls."
+      },
+      {
+        "name": "Patients arrive ready",
+        "text": "Intake forms, consents and history are completed online before the visit, so appointments start on time with the information in hand."
+      },
+      {
+        "name": "Less re-keying",
+        "text": "Patient answers flow from the online intake into the record, instead of being typed in from paper."
+      },
+      {
+        "name": "Nothing falls through the cracks",
+        "text": "Follow-ups, callbacks and outstanding forms become tasks with an owner and a due date."
+      },
+      {
+        "name": "Decisions based on real activity",
+        "text": "Managers see bookings, no-shows, intake completion and workload across locations without building reports by hand."
+      },
+      {
+        "name": "Clearer accountability",
+        "text": "Role-based access and activity history show who viewed or changed what, and when."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "For care providers moving from paper to digital",
+    "intro": "CareHub is shaped for organizations that see patients regularly and want a modern patient experience without replacing their clinical system.",
+    "items": [
+      {
+        "tag": "Private practice",
+        "name": "Dental, physio, vision and wellness practices",
+        "text": "Give patients online intake and reminders, and give a small team a shared task list instead of sticky notes."
+      },
+      {
+        "tag": "Clinics",
+        "name": "Community and specialty clinics",
+        "text": "Standardize intake across services, automate follow-ups and see workload by provider and service."
+      },
+      {
+        "tag": "Multi-site",
+        "name": "Multi-location care providers",
+        "text": "Run the same patient experience and workflows at every site, with dashboards that compare locations."
+      },
+      {
+        "tag": "Digital teams",
+        "name": "Digital transformation leads",
+        "text": "Add a patient portal and workflow layer on top of existing systems, connected through the API, without a rip-and-replace project."
+      }
+    ]
+  },
+  "features": {
+    "title": "CareHub - Digital Health Solution",
+    "intro": "CareHub combines patient-facing tools with the staff workflow behind them. Each area below is part of one platform.",
+    "items": [
+      {
+        "name": "Patient engagement tools",
+        "text": "A branded patient portal where patients see upcoming appointments, complete forms, read messages from the clinic and upload documents.",
+        "points": [
+          "Branded patient portal",
+          "Secure messages from the care team",
+          "Document upload from phone or computer"
+        ]
+      },
+      {
+        "name": "Online intake and forms",
+        "text": "New-patient intake, health history, consent and service-specific questionnaires completed online before the visit.",
+        "points": [
+          "Multi-page intake forms",
+          "Forms per service or provider",
+          "Answers attached to the patient record"
+        ]
+      },
+      {
+        "name": "Appointment reminders and outreach",
+        "text": "Automated reminders and confirmations by SMS and email, plus outreach for recalls and missed appointments.",
+        "points": [
+          "SMS and email reminders",
+          "Online confirmation",
+          "Recall and follow-up campaigns"
+        ]
+      },
+      {
+        "name": "Clinical workflow automation",
+        "text": "Rules turn events into work: a completed intake, a flagged answer or a missed appointment creates the right task for the right team.",
+        "points": [
+          "Event-based task creation",
+          "Routing by team, provider or location",
+          "Due dates and escalation"
+        ]
+      },
+      {
+        "name": "Care team workspace",
+        "text": "Front desk, clinicians and managers share one view of the day: tasks, callbacks, outstanding forms and patient notes.",
+        "points": [
+          "Shared task lists by team",
+          "Callbacks and follow-ups",
+          "Internal notes on the patient"
+        ]
+      },
+      {
+        "name": "Healthcare data analytics",
+        "text": "Dashboards for bookings, no-shows, intake completion, task workload and patient engagement, filtered by location, provider and service.",
+        "points": [
+          "Operational dashboards",
+          "Comparison by location and provider",
+          "Data export through the API"
+        ]
+      },
+      {
+        "name": "Compliance and security features",
+        "text": "Controls that support your privacy obligations: role-based access, activity history and private storage for patient documents.",
+        "points": [
+          "Role-based access",
+          "Activity history",
+          "Private document storage"
+        ]
+      },
+      {
+        "name": "Role-based access",
+        "text": "Patients see their own information. Staff see the locations, services and patients they work with. Managers see dashboards.",
+        "points": [
+          "Patient, staff and manager roles",
+          "Access by location and service",
+          "Admin controls for adding and removing users"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "A patient visit in CareHub",
+    "intro": "How a typical visit moves through the platform, from booking to follow-up.",
+    "steps": [
+      {
+        "name": "Book",
+        "text": "The appointment is booked by the patient, the front desk or the clinical system, and the patient is invited to the portal."
+      },
+      {
+        "name": "Prepare",
+        "text": "The patient completes intake and consent forms online, and automated reminders confirm the visit."
+      },
+      {
+        "name": "Route",
+        "text": "Completed intake and any flagged answers create tasks for the right team before the patient arrives."
+      },
+      {
+        "name": "Care and follow up",
+        "text": "After the visit, follow-ups, recalls and callbacks are assigned and tracked to completion."
+      },
+      {
+        "name": "Measure",
+        "text": "Dashboards show bookings, no-shows, intake completion and workload so managers can adjust staffing and process."
+      }
+    ]
+  },
+  "api": {
+    "title": "Connect CareHub to your clinical systems",
+    "intro": "CareHub works alongside your EMR rather than replacing it. The API moves patients, appointments, intake answers and tasks between systems.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/patients",
+        "text": "Create a patient and send a portal invitation."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/intake-forms/{id}/invitations",
+        "text": "Send an intake or consent form to a patient by email or SMS."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/appointments",
+        "text": "Book an appointment with SMS or email reminders."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks?status=open&team={team}",
+        "text": "List open care team tasks by team, provider or location."
+      },
+      {
+        "method": "PATCH",
+        "path": "/v1/tasks/{id}",
+        "text": "Reassign, update or complete a task."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/analytics/metrics",
+        "text": "Read dashboard metrics grouped by location, provider or service."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "intake.completed",
+        "text": "Sent when a patient submits an intake form."
+      }
+    ],
+    "python": "import os\nfrom datetime import date, timedelta\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Register a new patient and invite them to the portal\npatient = session.post(f\"{API}/patients\", json={\n    \"first_name\": \"Marc\",\n    \"last_name\": \"Tremblay\",\n    \"email\": \"marc.tremblay@example.com\",\n    \"mobile\": \"+14375550126\",\n    \"preferred_language\": \"fr\",\n    \"location_id\": \"loc_main_clinic\",\n}).json()\n\n# 2. Send the new-patient intake form ahead of the first visit\nsession.post(f\"{API}/intake-forms/frm_new_patient/invitations\", json={\n    \"patient_id\": patient[\"id\"],\n    \"channel\": \"email\",\n    \"due_before\": \"2026-04-02T09:00:00-04:00\",\n}).raise_for_status()\n\n# 3. Book the appointment with reminders by SMS\nappointment = session.post(f\"{API}/appointments\", json={\n    \"patient_id\": patient[\"id\"],\n    \"provider_id\": \"prv_dr_lee\",\n    \"starts_at\": \"2026-04-02T09:30:00-04:00\",\n    \"type\": \"initial_assessment\",\n    \"reminders\": [{\"channel\": \"sms\", \"before\": \"P1D\"}, {\"channel\": \"sms\", \"before\": \"PT2H\"}],\n}).json()\n\n# 4. Pull this week's open care team tasks for the morning huddle\nmonday = date.today() - timedelta(days=date.today().weekday())\ntasks = session.get(f\"{API}/tasks\", params={\n    \"status\": \"open\",\n    \"team\": \"front_desk\",\n    \"due_from\": monday.isoformat(),\n    \"due_to\": (monday + timedelta(days=6)).isoformat(),\n}).json()\n\nfor task in tasks[\"data\"]:\n    print(task[\"due_at\"], task[\"title\"], task[\"patient_name\"])\n",
+    "curl": "curl -G https://api.insai.ca/v1/analytics/metrics \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  --data-urlencode \"metrics=appointments_booked,no_shows,intake_completed\" \\\n  --data-urlencode \"group_by=location\" \\\n  --data-urlencode \"from=2026-03-01\" \\\n  --data-urlencode \"to=2026-03-31\"\n",
+    "webhook": "{\n  \"type\": \"intake.completed\",\n  \"created_at\": \"2026-03-30T18:14:52Z\",\n  \"data\": {\n    \"intake_id\": \"int_5c07\",\n    \"form_id\": \"frm_new_patient\",\n    \"patient_id\": \"pat_88d2\",\n    \"appointment_id\": \"apt_1e49\",\n    \"location_id\": \"loc_main_clinic\",\n    \"flags\": [\"medication_list_attached\"],\n    \"assigned_task_id\": \"tsk_7a90\"\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Part of a connected care stack",
+    "intro": "CareHub connects to your clinical system and to other INSAI products, so patient engagement, payments and referrals share the same patient.",
+    "items": [
+      {
+        "name": "Your EMR or EHR",
+        "text": "Patients, appointments and intake answers move between CareHub and the clinical record through the API and webhooks."
+      },
+      {
+        "name": "MPay",
+        "text": "Treatment plans that need a payment plan hand off to MPay for eligibility, financing and scheduled payments."
+      },
+      {
+        "name": "Agency/Clinic Referral",
+        "text": "Patients referred in or out are tracked as referral journeys with partner agencies and clinics."
+      },
+      {
+        "name": "CareMatch",
+        "text": "Clients supported by community programs are linked to their CareMatch case for coordinated health and social care."
+      },
+      {
+        "name": "SMS and email",
+        "text": "Reminders, form invitations and portal notifications reach patients on the channel they prefer."
+      }
+    ]
+  },
+  "security": {
+    "title": "Patient data, handled with care",
+    "intro": "CareHub holds personal health information, so access is narrow by default and every action is attributable.",
+    "items": [
+      {
+        "name": "Role-based access",
+        "text": "Patients see their own record. Staff see the locations and services they work in. Managers see dashboards."
+      },
+      {
+        "name": "Private documents",
+        "text": "Documents uploaded by patients are kept in private storage and shown only to authorized users."
+      },
+      {
+        "name": "Activity history",
+        "text": "Views and changes to patient information are recorded, so you can answer who did what and when."
+      },
+      {
+        "name": "Your system of record",
+        "text": "Your EMR stays the clinical source of truth, with CareHub as the patient and workflow layer on top."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How care providers go live",
+    "intro": "INSAI works the same way it has since 2019: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map your patient journey, intake forms, reminder process and reporting needs with the people who run them.",
+        "points": [
+          "Patient journey and pain points",
+          "Current forms and reminders",
+          "EMR and reporting requirements"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Stand up the branded portal with your real intake forms and one or two automated workflows.",
+        "points": [
+          "Branded patient portal",
+          "Online intake forms",
+          "Staff walkthrough"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Go live at one location or service, connect your EMR and tune reminders and task rules.",
+        "points": [
+          "EMR connection",
+          "Reminder and task rules",
+          "Feedback from front desk and clinicians"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Roll out to every location and service, add dashboards and train new staff.",
+        "points": [
+          "All locations onboarded",
+          "Analytics dashboards",
+          "Ongoing support"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does CareHub replace our EMR?",
+      "a": "No. CareHub sits alongside your EMR as the patient engagement and workflow layer, and connects to it through the API."
+    },
+    {
+      "q": "What can patients do in the portal?",
+      "a": "See upcoming appointments, complete intake and consent forms, read messages from the clinic and upload documents."
+    },
+    {
+      "q": "How are workflows automated?",
+      "a": "You define rules that turn events, such as a completed intake, a flagged answer or a missed appointment, into tasks for the right team with a due date."
+    },
+    {
+      "q": "Can we see data across several locations?",
+      "a": "Yes. Dashboards can be filtered and compared by location, provider and service, and metrics are available through the API."
+    },
+    {
+      "q": "Does it connect to other INSAI products?",
+      "a": "Yes. CareHub works with MPay for patient payment plans, Agency/Clinic Referral for referrals between organizations, and CareMatch for community case management."
+    }
+  ],
+  "related": [
+    "mpay-treat-now-paylater",
+    "agency-clinic-referral",
+    "carematch"
+  ],
+  "cta": {
+    "title": "Book a CareHub demo with your own patient journey",
+    "text": "Bring your intake form and how you remind patients today. We will show it running in a branded CareHub portal, with the staff workflow behind it."
+  }
+}

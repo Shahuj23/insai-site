@@ -1,0 +1,379 @@
+{
+  "slug": "digital-service-platform",
+  "product": "Digital Service Platform",
+  "title": "Digital Service Platform for Service Providers | INSAI inc.",
+  "meta_description": "A digital platform for service providers: staff, customer and third-party portals, document package wizard, rule-based routing, e-signature and AI analysis.",
+  "tagline": "Staff, customer and third-party portals around one document workflow.",
+  "eyebrow": "Service providers",
+  "h1": "Digital Service Platform",
+  "lead": "One platform for the documents, signatures and tasks behind every client service. Staff build a document package in a guided wizard, customers and third parties complete their part in their own portals, and rules route the work to the right people.",
+  "highlights": [
+    "Staff, customer and third-party portals",
+    "Step-by-step document package wizard",
+    "E-signature with DocuSign and OneSpan",
+    "AI document analysis"
+  ],
+  "spec": [
+    [
+      "Category",
+      "Digital Platform - Service Providers"
+    ],
+    [
+      "Built for",
+      "Advisory, insurance, lending and other document-heavy service providers"
+    ],
+    [
+      "Portals",
+      "Staff/advisor admin, customer, third-party/external party"
+    ],
+    [
+      "Connects to",
+      "DocuSign, OneSpan Sign, email and SMS, CareMatch, Agency/Clinic Referral"
+    ]
+  ],
+  "problem": {
+    "title": "Every client service runs on documents, and most of them are chased by email.",
+    "intro": "Opening an account, renewing a policy or closing a file means forms to prepare, signatures to collect and documents to request from the customer and from other institutions. When that happens over email attachments and phone calls, staff spend their day chasing, and nobody can see what is holding a file up.",
+    "before_label": "Without the platform",
+    "before": [
+      "Staff assemble forms by hand for each client and product",
+      "Signatures are collected by printing, scanning and emailing",
+      "Customer documents arrive as email attachments, unverified",
+      "Third parties are chased by phone with no deadline tracking",
+      "Every document is opened and checked manually"
+    ],
+    "after_label": "With the platform",
+    "after": [
+      "A guided wizard builds the right document package from templates",
+      "E-signature through DocuSign or OneSpan, in order, with status",
+      "Document requests by email or SMS with identity verification",
+      "Third-party tasks with SLA tracking and follow-up",
+      "AI analysis verifies, extracts, classifies and scores each document"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your service teams",
+    "intro": "The platform turns document collection from a chase into a process, for staff, customers and the third parties you depend on.",
+    "items": [
+      {
+        "name": "Files close sooner",
+        "text": "Packages go out complete, signatures happen online and third-party tasks have deadlines, so fewer files stall waiting on paperwork."
+      },
+      {
+        "name": "Less manual assembly",
+        "text": "Templates and the package wizard pick the right documents for the client and product, instead of staff building each package by hand."
+      },
+      {
+        "name": "Less re-keying and checking",
+        "text": "AI document analysis extracts and verifies key details, so staff review exceptions rather than every page."
+      },
+      {
+        "name": "Third parties stay on track",
+        "text": "External parties work from their own portal with clear tasks, and SLA tracking shows who is late before it becomes a problem."
+      },
+      {
+        "name": "A clearer audit trail",
+        "text": "Every request, upload, signature and task is recorded against the package, so you can show what happened and when."
+      },
+      {
+        "name": "A better customer experience",
+        "text": "Customers upload documents and sign from their phone, after a quick identity check, instead of visiting an office or printing forms."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "Built for service providers that live on paperwork",
+    "intro": "The platform fits organizations where a client service depends on documents from the customer, the provider and outside parties.",
+    "items": [
+      {
+        "tag": "Advisory",
+        "name": "Wealth and advisory firms",
+        "text": "Advisors prepare account opening and transfer packages in the admin portal, clients sign online and transferring institutions complete their part as third parties."
+      },
+      {
+        "tag": "Insurance",
+        "name": "Insurance and benefits providers",
+        "text": "Collect applications, supporting documents and signatures, and track documents owed by brokers, employers or medical offices."
+      },
+      {
+        "tag": "Lending",
+        "name": "Lenders and credit providers",
+        "text": "Request income and identity documents from applicants, analyze them with AI and route exceptions to underwriting."
+      },
+      {
+        "tag": "Health and social services",
+        "name": "Agencies and clinics",
+        "text": "Send consent and intake packages to clients, and exchange documents with partner organizations alongside Agency/Clinic Referral and CareMatch."
+      }
+    ]
+  },
+  "features": {
+    "title": "Everything between a request and a completed file",
+    "intro": "The platform is organized around three portals and the document package that connects them.",
+    "items": [
+      {
+        "name": "Three portals, one record",
+        "text": "A staff/advisor admin portal, a customer portal and a third-party portal, each showing only the work that belongs to that user.",
+        "points": [
+          "Staff/advisor admin portal",
+          "Customer portal",
+          "Third-party and external party portal"
+        ]
+      },
+      {
+        "name": "Document package wizard",
+        "text": "A step-by-step wizard walks staff through building a package: choose the client, choose the product, pick the document package, add signers and notify external parties.",
+        "points": [
+          "Client and product selection",
+          "Package and signer setup",
+          "External party notifications"
+        ]
+      },
+      {
+        "name": "Templates",
+        "text": "Reusable templates define which documents, fields and signers each product needs, so packages are consistent across staff and offices.",
+        "points": [
+          "Templates per product",
+          "Pre-filled client details",
+          "Versioned template library"
+        ]
+      },
+      {
+        "name": "Rule-based routing",
+        "text": "Rules decide where documents and tasks go based on product, document type, region or risk, so work reaches the right team without manual triage.",
+        "points": [
+          "Routing by product and document type",
+          "Team and individual assignment",
+          "Escalation rules"
+        ]
+      },
+      {
+        "name": "Document requests with identity verification",
+        "text": "Request documents from customers and third parties by email or SMS. Recipients verify their identity before they can view the request or upload.",
+        "points": [
+          "Requests by email or SMS",
+          "Identity verification before upload",
+          "Reminders until complete"
+        ]
+      },
+      {
+        "name": "E-signature",
+        "text": "Documents are signed through DocuSign or OneSpan, with signing order, embedded or emailed signing, and status visible on the package.",
+        "points": [
+          "DocuSign and OneSpan",
+          "Signing order per package",
+          "Status tracked on the package"
+        ]
+      },
+      {
+        "name": "Third-party tasks and SLA tracking",
+        "text": "Work owed by other institutions or professionals becomes a task with a due date, visible in their portal and tracked against an SLA.",
+        "points": [
+          "Tasks for external parties",
+          "SLA due dates and status",
+          "At-risk and overdue views"
+        ]
+      },
+      {
+        "name": "AI document analysis",
+        "text": "Uploaded documents are analyzed for verification, data extraction, classification and risk, and the results are attached to the package.",
+        "points": [
+          "Verification against the client record",
+          "Extraction and classification",
+          "Risk scoring and review flags"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "How a document package moves",
+    "intro": "The same steps as the wizard, from the staff portal to a completed file.",
+    "steps": [
+      {
+        "name": "Client and product",
+        "text": "Staff select the client and the product, and the platform suggests the matching document package template."
+      },
+      {
+        "name": "Package and signers",
+        "text": "Staff confirm the documents, add signers in order and name any external parties who need to contribute."
+      },
+      {
+        "name": "Notify",
+        "text": "Customers and external parties are notified by email or SMS, verify their identity and open their portal."
+      },
+      {
+        "name": "Collect and sign",
+        "text": "Documents are uploaded and analyzed by AI, signatures are collected through DocuSign or OneSpan, and rules route exceptions to the right team."
+      },
+      {
+        "name": "Track and close",
+        "text": "Staff follow tasks and SLAs on one screen until every document is in and every signature is complete."
+      }
+    ]
+  },
+  "api": {
+    "title": "Drive document workflows from your own systems",
+    "intro": "Your CRM, core system or client portal can create packages, request documents and react to signatures and analysis results through the API.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/packages",
+        "text": "Create a document package with client, product, template, signers and external parties."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/packages/{id}/send",
+        "text": "Send the package: notify recipients, start signing and assign tasks by rule."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/packages/{id}",
+        "text": "Read package status, signatures, documents and tasks with SLA status."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/document-requests",
+        "text": "Request documents from a customer or third party by email or SMS with identity verification."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/routing-rules",
+        "text": "Create a rule that routes documents and tasks by product, type or risk."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks?assignee_type=third_party&sla_status=at_risk",
+        "text": "List third-party tasks that are at risk of missing their SLA."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "document.analyzed",
+        "text": "Sent when AI analysis finishes verification, extraction, classification and risk scoring."
+      }
+    ],
+    "python": "import hashlib\nimport hmac\nimport json\nimport os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Build a document package: client, product, template, signers, external parties\npackage = session.post(f\"{API}/packages\", json={\n    \"client_id\": \"cli_20f3\",\n    \"product\": \"investment_account_opening\",\n    \"template_id\": \"tpl_account_opening_v4\",\n    \"signers\": [\n        {\"role\": \"client\", \"client_id\": \"cli_20f3\", \"order\": 1},\n        {\"role\": \"advisor\", \"staff_id\": \"stf_0c51\", \"order\": 2},\n    ],\n    \"external_parties\": [\n        {\"role\": \"transferring_institution\", \"email\": \"transfers@example-bank.ca\",\n         \"documents\": [\"transfer_authorization\"], \"sla\": \"P5D\"},\n    ],\n    \"esign_provider\": \"onespan\",\n    \"notify\": {\"client\": \"sms\", \"external_parties\": \"email\"},\n}).json()\n\n# 2. Send it: routing rules assign tasks and documents go out for signature\nsession.post(f\"{API}/packages/{package['id']}/send\").raise_for_status()\n\n# 3. Check progress, including third-party tasks at risk of missing their SLA\nstatus = session.get(f\"{API}/packages/{package['id']}\").json()\nfor task in status[\"tasks\"]:\n    if task[\"sla_status\"] in (\"at_risk\", \"breached\"):\n        print(\"Follow up:\", task[\"assignee\"], task[\"title\"], task[\"due_at\"])\n\n\n# 4. Webhook receiver: verify the signature before trusting the event\ndef handle_webhook(raw_body: bytes, headers: dict) -> dict:\n    timestamp = headers[\"X-INSAI-Timestamp\"]\n    received = headers[\"X-INSAI-Signature\"]\n    if abs(time.time() - int(timestamp)) > 300:\n        raise ValueError(\"stale webhook\")\n    signed = timestamp.encode() + b\".\" + raw_body\n    secret = os.environ[\"INSAI_WEBHOOK_SECRET\"].encode()\n    expected = hmac.new(secret, signed, hashlib.sha256).hexdigest()\n    if not hmac.compare_digest(expected, received):\n        raise ValueError(\"bad signature\")\n\n    event = json.loads(raw_body)\n    if event[\"type\"] == \"document.analyzed\" and event[\"data\"][\"risk\"][\"level\"] == \"high\":\n        session.post(f\"{API}/tasks\", json={\n            \"package_id\": event[\"data\"][\"package_id\"],\n            \"team\": \"compliance_review\",\n            \"title\": f\"Review {event['data']['classification']} flagged by analysis\",\n        }).raise_for_status()\n    return event\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/document-requests \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"package_id\": \"pkg_51d8\",\n    \"recipient\": {\"type\": \"customer\", \"client_id\": \"cli_20f3\"},\n    \"channel\": \"sms\",\n    \"identity_verification\": \"one_time_code\",\n    \"documents\": [\"government_id\", \"void_cheque\", \"proof_of_address\"],\n    \"message\": \"Please upload these documents to complete your application.\"\n  }'\n",
+    "webhook": "{\n  \"type\": \"document.analyzed\",\n  \"created_at\": \"2026-05-06T16:20:13Z\",\n  \"data\": {\n    \"document_id\": \"doc_a3e7\",\n    \"package_id\": \"pkg_51d8\",\n    \"uploaded_by\": \"customer\",\n    \"classification\": \"proof_of_address\",\n    \"extracted\": {\n      \"name\": \"Sara Haddad\",\n      \"address\": \"120 Example Street, Mississauga, ON\",\n      \"issued_on\": \"2026-04-18\"\n    },\n    \"verification\": {\"name_matches_client\": true, \"document_current\": true},\n    \"risk\": {\"level\": \"low\", \"reasons\": []}\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Connected to the channels and products around it",
+    "intro": "The platform uses established providers for signing and messaging, and powers document workflows in other INSAI products.",
+    "items": [
+      {
+        "name": "DocuSign",
+        "text": "Documents in a package are sent for signature, and signing status and completed documents come back to the package."
+      },
+      {
+        "name": "OneSpan Sign",
+        "text": "An alternative e-signature provider, with the same package-level status and signing order."
+      },
+      {
+        "name": "Email and SMS",
+        "text": "Notifications, document requests and identity verification codes reach customers and third parties."
+      },
+      {
+        "name": "Agency/Clinic Referral",
+        "text": "Referrals that need forms, consents or documents use the platform's packages, requests and e-signature."
+      },
+      {
+        "name": "CareMatch",
+        "text": "Client documents and signed forms can be linked to a CareMatch client case."
+      }
+    ]
+  },
+  "security": {
+    "title": "Every party sees only their part",
+    "intro": "Packages hold personal and financial documents from several parties, so access is separated by portal and verified at each request.",
+    "items": [
+      {
+        "name": "Separate portals",
+        "text": "Staff, customers and third parties each sign in to their own portal and see only the packages and tasks assigned to them."
+      },
+      {
+        "name": "Identity verification on requests",
+        "text": "Customers and third parties verify their identity before they can open a document request or upload a file."
+      },
+      {
+        "name": "Recorded activity",
+        "text": "Requests, uploads, signatures and task changes are recorded against the package."
+      },
+      {
+        "name": "Signed webhooks",
+        "text": "Webhook events are signed with a shared secret and a timestamp, so your systems can reject forged or replayed calls."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How service providers go live",
+    "intro": "INSAI works the same way it has since 2019: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map the products you service, the documents each one needs and the third parties involved.",
+        "points": [
+          "Products and document packages",
+          "Signers and external parties",
+          "Current tools and pain points"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Configure templates and the package wizard for one product, with your real documents and signers.",
+        "points": [
+          "Templates for one product",
+          "Customer and third-party portals",
+          "Staff walkthrough"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run live packages with one team, connect e-signature and messaging, and tune routing rules and SLAs.",
+        "points": [
+          "DocuSign or OneSpan connection",
+          "Routing rules and SLAs",
+          "AI analysis on real documents"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Add products, teams and offices, connect your core systems through the API and train new staff.",
+        "points": [
+          "All products onboarded",
+          "API integration with core systems",
+          "Ongoing support"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Who uses each portal?",
+      "a": "Staff and advisors use the admin portal to build and track packages. Customers use the customer portal to verify, upload and sign. Third parties, such as other institutions or professionals, use their own portal to complete assigned tasks."
+    },
+    {
+      "q": "Which e-signature providers are supported?",
+      "a": "DocuSign and OneSpan. You choose the provider per package, and signing status is tracked on the package either way."
+    },
+    {
+      "q": "How do customers and third parties prove who they are?",
+      "a": "Document requests go out by email or SMS, and recipients complete identity verification before they can see the request or upload anything."
+    },
+    {
+      "q": "What does the AI document analysis do?",
+      "a": "It verifies documents against the client record, extracts key data, classifies the document type and assigns a risk level, so staff only review the ones that need attention."
+    },
+    {
+      "q": "Can it fit our existing products and forms?",
+      "a": "Yes. Templates and routing rules are configured per product, so each product gets its own documents, signers and workflow."
+    }
+  ],
+  "related": [
+    "agency-clinic-referral",
+    "carematch",
+    "digital-health-platform"
+  ],
+  "cta": {
+    "title": "Book a demo with one of your own document packages",
+    "text": "Bring the forms for one product and the parties who sign them. We will build the package in the wizard and walk it through all three portals live."
+  }
+}

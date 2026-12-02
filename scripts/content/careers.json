@@ -1,0 +1,178 @@
+{
+  "slug": "careers",
+  "kind": "careers",
+  "product": "INSAI careers",
+  "title": "Careers at INSAI inc. | We're Hiring",
+  "meta_description": "We're hiring at INSAI inc.: Business Analyst (Singapore), Implementation Specialist (Healthcare, Canada), QA Analyst (Remote) and Head of Sales (North America).",
+  "tagline": "Join the team building purpose built software.",
+  "eyebrow": "Careers",
+  "h1": "We're Hiring!",
+  "lead": "Join Our Team. We build purpose built software and AI enabled digital workers for community services, healthcare, financial services and industry.",
+  "highlights": [
+    "Singapore",
+    "Canada",
+    "Remote",
+    "North America"
+  ],
+  "spec": [
+    [
+      "Open roles",
+      "Business Analyst, Implementation Specialist, QA Analyst, Head of Sales"
+    ],
+    [
+      "Locations",
+      "Singapore, Canada, Remote, North America"
+    ],
+    [
+      "Offices",
+      "Mississauga, Ontario and Dubai"
+    ],
+    [
+      "How to apply",
+      "Email your resume to the team"
+    ]
+  ],
+  "roles": {
+    "title": "We're hiring",
+    "intro": "If you're interested in one of our open positions, start by applying here and attaching your resume.",
+    "items": [
+      {
+        "name": "Business Analyst",
+        "location": "Singapore",
+        "text": "Turn client conversations into clear requirements and process maps that our product and engineering teams can build from.",
+        "points": [
+          "Run discovery sessions with client teams",
+          "Map current and future processes",
+          "Write requirements and acceptance criteria",
+          "Work alongside Avon.AI, our AI business systems analyst"
+        ]
+      },
+      {
+        "name": "Implementation Specialist (Healthcare)",
+        "location": "Canada",
+        "text": "Take healthcare and community clients from signed agreement to live system, including configuration, data and training.",
+        "points": [
+          "Configure intake, referral and payment workflows",
+          "Coordinate integrations with EMRs and partner systems",
+          "Train client staff and support go-live",
+          "Feed client learnings back to product"
+        ]
+      },
+      {
+        "name": "QA Analyst",
+        "location": "Remote",
+        "text": "Own quality across our web platforms and AI digital workers, from test plans to release sign-off.",
+        "points": [
+          "Write and run test plans for new releases",
+          "Test web portals, APIs and integrations",
+          "Check AI outputs against agreed quality criteria",
+          "Track defects through to resolution"
+        ]
+      },
+      {
+        "name": "Head of Sales",
+        "location": "North America",
+        "text": "Build and lead the sales motion for INSAI products across North America.",
+        "points": [
+          "Own pipeline from first meeting to signed agreement",
+          "Lead demos and working sessions with buyers",
+          "Shape packaging with product and leadership",
+          "Build relationships with partners and channels"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "title": "What you would work on",
+    "intro": "Every role touches real client work across our product families.",
+    "items": [
+      {
+        "name": "Community and health platforms",
+        "text": "CareMatch, Agency/Clinic Referral and the CareHub Digital Health Platform connect clients, caseworkers, clinics and partner agencies.",
+        "points": [
+          "Multi-service intake and case management",
+          "Referrals between agencies and clinics",
+          "Patient engagement and clinical workflow"
+        ]
+      },
+      {
+        "name": "Payments and financial services",
+        "text": "MPay brings digital lending and scheduled payment to care providers, and Deacon adjudicates traditional and digital assets.",
+        "points": [
+          "Treat now, pay later financing",
+          "E-signature and identity verification",
+          "Asset adjudication (beta)"
+        ]
+      },
+      {
+        "name": "AI Enabled Digital Workers",
+        "text": "Norma, Avon, Elba, Mona and DaVi join your tools and meetings to handle legal, analysis, finance, project and product work.",
+        "points": [
+          "Norma.AI legal assistant (beta now live)",
+          "Business, finance, project and product analysts",
+          "Built to work inside Teams, Zoom, Outlook, Jira and Confluence"
+        ]
+      },
+      {
+        "name": "Industry platforms",
+        "text": "ACE serves lumberyards and minerals dealers, Sakoon AI serves insurance distribution, and the Digital Service Platform serves service providers.",
+        "points": [
+          "Inventory, trade and settlement",
+          "Insurance marketplace for brokers, MGAs and carriers",
+          "Portals for staff, customers and third parties"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "How hiring works",
+    "intro": "A short, direct process.",
+    "steps": [
+      {
+        "name": "Apply",
+        "text": "Email your resume using the button for the role you want."
+      },
+      {
+        "name": "Conversation",
+        "text": "Meet the team to talk about your experience and the role."
+      },
+      {
+        "name": "Working session",
+        "text": "Work through a realistic problem from the role with us."
+      },
+      {
+        "name": "Decision",
+        "text": "We follow up with a decision and next steps."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I apply?",
+      "a": "Use the Apply button on the role. It opens an email to our team. Please attach your resume."
+    },
+    {
+      "q": "Can I apply if my location is different?",
+      "a": "Each role lists its location. If you are elsewhere but a strong fit, apply and tell us where you are based."
+    },
+    {
+      "q": "Do you accept general applications?",
+      "a": "Yes. Use Apply by email at the top of the page and tell us what kind of role you are looking for."
+    },
+    {
+      "q": "Where are your offices?",
+      "a": "Mississauga, Ontario and Dubai, United Arab Emirates."
+    }
+  ],
+  "faq_title": "Applying to INSAI",
+  "related": [
+    "team",
+    "contact-us",
+    "carematch"
+  ],
+  "cta": {
+    "title": "Ready to apply?",
+    "text": "Send us your resume and tell us which role you are interested in."
+  },
+  "related_title": "Keep exploring"
+}

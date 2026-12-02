@@ -1,0 +1,398 @@
+{
+  "slug": "mpay-treat-now-paylater",
+  "product": "MPay",
+  "title": "MPay Treat Now PayLater: Patient Financing for Clinics | INSAI inc.",
+  "meta_description": "MPay lets clinics and private practices offer patient payment plans, with digital lending, eligibility checks, e-signed agreements and automated payments.",
+  "tagline": "Patient payment plans and digital lending at the point of care.",
+  "eyebrow": "Healthcare payments",
+  "h1": "MPay - Treat Now PayLater",
+  "lead": "Revolutionary healthcare payment platform that simplifies patient payments. Enabling digital lending and scheduled payment for care providers, clinics and private practice.",
+  "highlights": [
+    "Flexible patient payment plans",
+    "Integrated healthcare provider dashboard",
+    "Automated payment processing",
+    "Real-time eligibility verification"
+  ],
+  "spec": [
+    [
+      "Category",
+      "Patient financing and scheduled payments"
+    ],
+    [
+      "Built for",
+      "Clinics, private practices, multi-location care providers and lenders"
+    ],
+    [
+      "E-signature",
+      "DocuSign and OneSpan Sign, with embedded signing"
+    ],
+    [
+      "Connects to",
+      "Equifax, Telus PS, Alayacare, EMRs/EHRs, benefits providers, lenders"
+    ]
+  ],
+  "problem": {
+    "title": "Patients put off care when the whole bill is due today.",
+    "intro": "A patient needs a crown, a course of physio or new lenses, benefits cover only part of it, and the rest is due at the front desk. Clinics that want to offer a plan end up juggling paper finance forms, separate lender websites and manual payment follow-up, so many simply do not offer one.",
+    "before_label": "Without MPay",
+    "before": [
+      "Treatment is postponed because the full balance is due at the visit",
+      "Financing means a paper form or a separate lender website",
+      "Staff chase signatures on agreements by email and phone",
+      "Coverage is confirmed by calling benefits providers one by one",
+      "Instalments are tracked in spreadsheets and calendar reminders"
+    ],
+    "after_label": "With MPay",
+    "after": [
+      "Flexible patient payment plans offered at the point of care",
+      "Digital lending with risk adjudication and advanced decisioning built in",
+      "Treatment and financing agreements signed online in an embedded session",
+      "Real-time eligibility verification before the plan is quoted",
+      "Automated payment processing on the schedule the patient agreed to"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your practice",
+    "intro": "MPay is built to get more treatment plans accepted and fewer balances chased, without adding work at the front desk.",
+    "items": [
+      {
+        "name": "More patients say yes to treatment",
+        "text": "A payment plan offered at the point of care lets patients start the full treatment plan instead of postponing it until they can pay."
+      },
+      {
+        "name": "Fewer missed and late payments",
+        "text": "Automated payment processing collects each instalment on schedule, so staff stop tracking balances in spreadsheets."
+      },
+      {
+        "name": "No more paper finance forms",
+        "text": "Applications, identity checks and agreements happen online, with patient and treatment details pulled from your EMR/EHR instead of re-keyed."
+      },
+      {
+        "name": "Clear coverage before the conversation",
+        "text": "Real-time eligibility verification means the plan is built on what the patient actually owes, with fewer surprises later."
+      },
+      {
+        "name": "A complete signed record",
+        "text": "Every treatment and financing agreement is signed through DocuSign or OneSpan Sign, with signature status visible to staff."
+      },
+      {
+        "name": "Better files for lenders",
+        "text": "Lenders receive applications with authentication, income verification, fraud analysis and document analysis already done, so decisions come back on complete information."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "For the providers who quote treatment and the lenders who fund it",
+    "intro": "MPay sits between the care provider, the patient and the lender. Each side gets the part of the workflow it owns.",
+    "items": [
+      {
+        "tag": "Private practice",
+        "name": "Dental, physio, vision and cosmetic practices",
+        "text": "Offer a payment plan at the chair or the front desk, so patients can say yes to the treatment plan instead of splitting it across visits."
+      },
+      {
+        "tag": "Clinics",
+        "name": "Community and specialty clinics",
+        "text": "Check benefits coverage and offer financing on the remaining balance in one flow, with the treatment record pulled from your EMR/EHR."
+      },
+      {
+        "tag": "Multi-location",
+        "name": "Multi-location care providers",
+        "text": "Run the same plans, agreements and payment processing at every site, and see applications and payments for each location in one provider dashboard."
+      },
+      {
+        "tag": "Lenders",
+        "name": "Lenders and financing partners",
+        "text": "Receive applications from care providers with authentication, income verification, fraud analysis and document analysis already attached, then decide and disburse funds."
+      }
+    ]
+  },
+  "features": {
+    "title": "From treatment plan to final payment",
+    "intro": "MPay covers the full path from quoting treatment to collecting the last instalment. Additional features include authentication, fraud analysis, income verification, AI based document analysis and more.",
+    "items": [
+      {
+        "name": "Flexible patient payment plans",
+        "text": "Turn a treatment plan into a scheduled payment plan, so the patient can start care now and pay over time on a schedule they choose.",
+        "points": [
+          "Plans tied to a specific treatment plan",
+          "Payment schedule agreed with the patient",
+          "Plan status on the provider dashboard"
+        ]
+      },
+      {
+        "name": "Digital lending and decisioning",
+        "text": "Integrated with credit bureaus, EMRs/EHRs, benefits providers and lenders to provide risk adjudication, advanced decisioning and expanded funds disbursement.",
+        "points": [
+          "Credit bureau checks, including Equifax",
+          "Risk adjudication and advanced decisioning",
+          "Funds disbursement through integrated lenders"
+        ]
+      },
+      {
+        "name": "Real-time eligibility verification",
+        "text": "Confirm what benefits providers will cover before you quote, so the plan is built on the patient portion and not the full fee.",
+        "points": [
+          "Coverage checks with benefits providers",
+          "Patient portion shown before the plan is offered",
+          "Linked to the treatment record from the EMR/EHR"
+        ]
+      },
+      {
+        "name": "E-signed treatment and financing agreements",
+        "text": "Agreements are sent for e-signature through DocuSign or OneSpan Sign. Patients sign inside the MPay flow on a tablet, phone or laptop.",
+        "points": [
+          "Embedded signing sessions",
+          "Signature status checks for staff",
+          "Signing webhook activates the payment plan"
+        ]
+      },
+      {
+        "name": "Patient authentication",
+        "text": "Patients verify who they are before they apply or sign, using a one-time code by SMS or email, or a time-limited magic link.",
+        "points": [
+          "One-time codes by SMS or email",
+          "Time-limited magic links",
+          "Verification before application and signing"
+        ]
+      },
+      {
+        "name": "Fraud analysis and income verification",
+        "text": "Each application can be checked for fraud signals and verified income before it reaches the lender, so decisions are made on complete files.",
+        "points": [
+          "Fraud analysis on applications",
+          "Income verification",
+          "Results attached to the lender file"
+        ]
+      },
+      {
+        "name": "AI based document analysis",
+        "text": "Supporting documents uploaded by the patient or the clinic are analyzed by AI, so staff and lenders review flagged items instead of every page.",
+        "points": [
+          "Patient and staff document upload",
+          "AI analysis of supporting documents",
+          "Flags for documents that need a human review"
+        ]
+      },
+      {
+        "name": "Integrated healthcare provider dashboard",
+        "text": "Front-desk staff, practice managers and owners see applications, agreements, plans and payments in one place.",
+        "points": [
+          "Applications, decisions and agreements in one view",
+          "Automated payment processing status",
+          "Filters by location and provider"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "Treat now, pay later, in five steps",
+    "intro": "A typical patient journey with MPay, from the treatment plan to the payment schedule.",
+    "steps": [
+      {
+        "name": "Quote",
+        "text": "The provider creates the treatment plan in the EMR/EHR or the MPay dashboard and offers a payment plan to the patient."
+      },
+      {
+        "name": "Verify",
+        "text": "The patient confirms their identity with a one-time code or magic link, and eligibility is checked with the benefits provider in real time."
+      },
+      {
+        "name": "Decide",
+        "text": "The application goes through credit bureau checks, fraud analysis, income verification and risk adjudication, and the lender returns a decision."
+      },
+      {
+        "name": "Sign",
+        "text": "The patient and provider sign the treatment and financing agreement through DocuSign or OneSpan Sign in an embedded session."
+      },
+      {
+        "name": "Treat and pay",
+        "text": "Care goes ahead, funds are disbursed to the provider, and scheduled payments are processed automatically."
+      }
+    ]
+  },
+  "api": {
+    "title": "Add payment plans to your practice software",
+    "intro": "Practice management vendors, clinic groups and lenders can drive MPay from their own systems: register patients, check eligibility, submit applications and open signing sessions through the API.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/patients",
+        "text": "Create a patient and send a one-time code by SMS or email, or a magic link."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/eligibility-checks",
+        "text": "Run a real-time eligibility check with the patient's benefits provider."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/applications",
+        "text": "Submit a financing application for a treatment plan."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/applications/{id}",
+        "text": "Read the decision, adjudication results and plan offers."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/applications/{id}/agreements",
+        "text": "Create the agreement and an embedded signing session (docusign or onespan)."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/payment-plans?status=active&location_id={id}",
+        "text": "List active payment plans and upcoming scheduled payments."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "agreement.signed",
+        "text": "Sent when every signer has completed the agreement and the plan is active."
+      }
+    ],
+    "python": "import hashlib\nimport hmac\nimport os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Register the patient and send a one-time code by SMS\npatient = session.post(f\"{API}/patients\", json={\n    \"first_name\": \"Daniel\",\n    \"last_name\": \"Okafor\",\n    \"mobile\": \"+14165550142\",\n    \"email\": \"daniel.okafor@example.com\",\n    \"verify_via\": \"sms\",\n}).json()\n\n# 2. Check benefits coverage for the treatment plan before quoting\ncoverage = session.post(f\"{API}/eligibility-checks\", json={\n    \"patient_id\": patient[\"id\"],\n    \"treatment_plan_id\": \"tp_5521\",\n    \"location_id\": \"loc_mississauga_west\",\n}).json()\n\n# 3. Apply for financing on the portion benefits do not cover\napplication = session.post(f\"{API}/applications\", json={\n    \"patient_id\": patient[\"id\"],\n    \"treatment_plan_id\": \"tp_5521\",\n    \"amount\": coverage[\"patient_portion\"],\n    \"currency\": \"CAD\",\n    \"preferred_schedule\": \"biweekly\",\n}).json()\n\n# 4. Poll until risk adjudication returns a decision\nwhile application[\"status\"] in (\"submitted\", \"in_review\"):\n    time.sleep(5)\n    application = session.get(f\"{API}/applications/{application['id']}\").json()\n\n# 5. On approval, open an embedded signing session for the agreement\nif application[\"status\"] == \"approved\":\n    offer = application[\"offers\"][0]\n    agreement = session.post(f\"{API}/applications/{application['id']}/agreements\", json={\n        \"esign_provider\": \"docusign\",\n        \"offer_id\": offer[\"id\"],\n        \"embedded\": True,\n        \"return_url\": \"https://clinic.example.com/mpay/signed\",\n    }).json()\n    print(\"Embed this URL in the front-desk tablet:\", agreement[\"signing_url\"])\n\n\n# 6. Verify webhook signatures before acting on them\ndef verify_webhook(raw_body: bytes, signature_header: str) -> bool:\n    secret = os.environ[\"INSAI_WEBHOOK_SECRET\"].encode()\n    expected = hmac.new(secret, raw_body, hashlib.sha256).hexdigest()\n    return hmac.compare_digest(f\"sha256={expected}\", signature_header)\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/applications/app_7d41/agreements \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"esign_provider\": \"onespan\",\n    \"offer_id\": \"ofr_02b9\",\n    \"embedded\": true,\n    \"signers\": [\n      {\"role\": \"patient\", \"patient_id\": \"pat_31c8\"},\n      {\"role\": \"provider\", \"staff_id\": \"stf_0a77\"}\n    ],\n    \"return_url\": \"https://clinic.example.com/mpay/signed\"\n  }'\n",
+    "webhook": "{\n  \"type\": \"agreement.signed\",\n  \"created_at\": \"2026-03-14T15:42:09Z\",\n  \"data\": {\n    \"agreement_id\": \"agr_9e10\",\n    \"application_id\": \"app_7d41\",\n    \"patient_id\": \"pat_31c8\",\n    \"esign_provider\": \"onespan\",\n    \"status\": \"completed\",\n    \"payment_plan_id\": \"pln_4f22\",\n    \"first_payment_on\": \"2026-03-28\"\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Connected to the systems around the patient",
+    "intro": "Integrated with Equifax, Telus PS, Alayacare and multiple insurance/payment rails networks.",
+    "items": [
+      {
+        "name": "Equifax and credit bureaus",
+        "text": "Credit bureau data feeds risk adjudication and advanced decisioning on each application."
+      },
+      {
+        "name": "Telus PS, Alayacare and other EMRs/EHRs",
+        "text": "Treatment plans and patient details come from the clinical system, so staff do not re-key them."
+      },
+      {
+        "name": "Benefits providers",
+        "text": "Coverage is checked in real time so the plan covers only what the patient owes."
+      },
+      {
+        "name": "Lenders",
+        "text": "Applications go to integrated lenders for decisioning and expanded funds disbursement."
+      },
+      {
+        "name": "Insurance and payment rails networks",
+        "text": "Scheduled payments and claims run over multiple insurance/payment rails networks."
+      },
+      {
+        "name": "DocuSign and OneSpan Sign",
+        "text": "Treatment and financing agreements are signed in embedded sessions, with status checks and a signing webhook."
+      },
+      {
+        "name": "SMS and email verification",
+        "text": "One-time codes and time-limited magic links reach the patient by text message or email before they apply or sign."
+      }
+    ]
+  },
+  "security": {
+    "title": "Patient finances need careful handling",
+    "intro": "MPay handles identity, health and financial information in the same transaction, so verification happens at each step that matters.",
+    "items": [
+      {
+        "name": "Verified patients",
+        "text": "Patients confirm their identity with one-time codes by SMS or email, or a time-limited magic link, before they apply or sign."
+      },
+      {
+        "name": "Checked applications",
+        "text": "Fraud analysis, income verification and AI based document analysis run before a lender sees the file."
+      },
+      {
+        "name": "Established e-signature providers",
+        "text": "Agreements are signed through DocuSign or OneSpan Sign, and MPay checks signature status with the provider before activating a plan."
+      },
+      {
+        "name": "Signed webhooks",
+        "text": "Webhook events carry a signature your system verifies with a shared secret before acting on them."
+      }
+    ]
+  },
+  "media": {
+    "title": "Product screens",
+    "intro": "The provider view brings applications, agreements and payment plans together for front-desk staff and practice managers.",
+    "items": [
+      {
+        "url": "https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/Screenshot%202022-10-12%20232549.png",
+        "alt": "MPay provider dashboard",
+        "caption": "MPay provider view"
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How care providers and lenders go live",
+    "intro": "INSAI works the same way it has since 2019: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map how treatment is quoted and paid today, which benefits providers and lenders you work with, and which clinical system holds the treatment plan.",
+        "points": [
+          "Current payment and financing process",
+          "Lender and benefits provider partners",
+          "EMR/EHR and practice systems"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Configure your payment plans, agreement templates and patient verification, and walk staff through a test patient end to end.",
+        "points": [
+          "Payment plan options",
+          "Agreement templates in DocuSign or OneSpan Sign",
+          "Front-desk walkthrough"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Go live at one location with real patients, connect your EMR/EHR and lender, and tune the flow with front-desk feedback.",
+        "points": [
+          "One location live",
+          "EMR/EHR and lender connections",
+          "Decision and payment reporting"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Roll out to every location and provider, add lenders or benefits providers, and train new staff.",
+        "points": [
+          "All locations onboarded",
+          "Multi-location dashboard",
+          "Ongoing support"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Who funds the payment plans?",
+      "a": "MPay is the platform between the care provider, the patient and lenders. It is integrated with lenders for risk adjudication, advanced decisioning and expanded funds disbursement, so the clinic offers the plan without running the lending itself."
+    },
+    {
+      "q": "Which e-signature providers are supported?",
+      "a": "DocuSign and OneSpan Sign. Patients sign in an embedded session inside the MPay flow, staff can check signature status, and a signing webhook activates the plan when everyone has signed."
+    },
+    {
+      "q": "How do patients prove who they are?",
+      "a": "With a one-time code sent by SMS or email, or a time-limited magic link. Verification happens before the patient applies and before they sign."
+    },
+    {
+      "q": "Does MPay work with our clinical system?",
+      "a": "MPay is integrated with EMRs/EHRs, including Telus PS and Alayacare, so treatment plans and patient details flow in without re-keying. Other systems can connect through the API."
+    },
+    {
+      "q": "Which kinds of practices use it?",
+      "a": "Any care provider that quotes treatment patients pay for themselves, such as dental, physio, vision and cosmetic practices, plus multi-location care providers and the lenders that fund their patients."
+    }
+  ],
+  "related": [
+    "carematch",
+    "digital-health-platform",
+    "agency-clinic-referral"
+  ],
+  "cta": {
+    "title": "Book an MPay demo with your own treatment plans",
+    "text": "Bring a recent treatment quote and we will run it through eligibility, decisioning, signing and scheduled payments in MPay, live, with your team."
+  }
+}

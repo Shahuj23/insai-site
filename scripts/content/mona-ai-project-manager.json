@@ -1,0 +1,370 @@
+{
+  "slug": "mona-ai-project-manager",
+  "product": "Mona.AI",
+  "title": "Mona.ai: The AI Powered Project Manager | INSAI inc.",
+  "meta_description": "Mona.AI is an AI project manager that tracks milestones from Jira, attends project meetings, generates status reports, flags risks early and sends reminders.",
+  "tagline": "An AI project manager that tracks milestones, risks and status.",
+  "eyebrow": "Project delivery",
+  "h1": "Mona.AI Project Manager",
+  "lead": "AI project manager that ensures delivery excellence.",
+  "highlights": [
+    "Milestone and deadline tracking",
+    "Automated status reports",
+    "Risk analysis",
+    "Meeting attendance"
+  ],
+  "spec": [
+    [
+      "Category",
+      "AI employee for project delivery"
+    ],
+    [
+      "Built for",
+      "PMOs, delivery leads, program managers and engineering teams"
+    ],
+    [
+      "Works in",
+      "Microsoft Teams, Zoom, Outlook, Jira, Confluence"
+    ],
+    [
+      "Delivers",
+      "Status reports, risk logs, meeting notes, reminders"
+    ]
+  ],
+  "problem": {
+    "title": "Project managers spend more time chasing updates than managing delivery.",
+    "intro": "Status lives in Jira, decisions live in meeting notes and deadlines live in someone's calendar. Pulling it together for a status report is manual work every cycle, and by the time a risk shows up in the report it has often already landed.",
+    "before_label": "Without Mona.AI",
+    "before": [
+      "Status reports are assembled by hand from Jira, email and chat",
+      "Milestone slips are noticed after the date has passed",
+      "Risks raised in meetings never make it into the log",
+      "Action items depend on someone remembering to follow up",
+      "Stakeholders ask the PM for updates one message at a time"
+    ],
+    "after_label": "With Mona.AI",
+    "after": [
+      "Mona.AI generates project status reports and updates from live project data",
+      "Milestones and deadlines are tracked continuously, with early warnings when they drift",
+      "Risks heard in meetings are logged, scored and given an owner",
+      "Automated reminders reach task owners before deadlines",
+      "Stakeholders ask Mona.AI directly in chat and get the current status"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your delivery teams",
+    "intro": "The outcomes PMO and delivery leaders look for when they assign a project to Mona.AI.",
+    "items": [
+      {
+        "name": "Fewer missed deadlines",
+        "text": "Owners hear about a due date before it arrives, and slipping milestones are raised while there is still time to act."
+      },
+      {
+        "name": "Meeting follow-ups that actually happen",
+        "text": "Decisions and action items from every project meeting become tracked tasks with owners, not lines in someone's notebook."
+      },
+      {
+        "name": "Consistent status reports",
+        "text": "Every project reports in the same format, with the reasons behind each status stated, so the portfolio reads as one."
+      },
+      {
+        "name": "Risks on the log, not in the hallway",
+        "text": "Risks mentioned in passing are captured, scored and assigned, so nothing depends on someone remembering to write it down."
+      },
+      {
+        "name": "Project managers back on the work",
+        "text": "Chasing updates and compiling reports moves to Mona.AI, leaving PMs time for stakeholders, scope and decisions."
+      },
+      {
+        "name": "One view of the portfolio",
+        "text": "PMO leads see milestones, risks and status across projects without asking each PM for a separate update."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "Project Management & Coordination across the portfolio",
+    "intro": "Deploy autonomous AI agents trained on private LLMs for your enterprise. Our AI employees integrate seamlessly with your team, attend meetings, and deliver measurable business outcomes. Mona.AI is the AI employee for delivery teams. It is usually sponsored by the PMO lead or head of delivery and introduced on a single program first.",
+    "items": [
+      {
+        "tag": "PMO",
+        "name": "Project management offices",
+        "text": "PMO leads get consistent status reporting and risk logs across every project, without asking each PM to rebuild the same report."
+      },
+      {
+        "tag": "Delivery",
+        "name": "Delivery and program managers",
+        "text": "Program managers hand Mona.AI the tracking and follow-up so they can spend their time on stakeholders, scope and decisions."
+      },
+      {
+        "tag": "Engineering",
+        "name": "Engineering and IT teams",
+        "text": "Teams working in Jira keep working in Jira. Mona.AI reads the board, chases blockers and reports progress upward."
+      },
+      {
+        "tag": "Services",
+        "name": "Client delivery and professional services",
+        "text": "Teams running client projects keep milestones, change requests and meeting actions in one place, with reports ready for client review once approved."
+      }
+    ]
+  },
+  "features": {
+    "title": "What Mona.AI does on a project",
+    "intro": "AI project manager that ensures delivery excellence. Each capability below works inside the tools your team already uses, and the project manager stays in charge of decisions.",
+    "items": [
+      {
+        "name": "AI Chat",
+        "text": "Ask Mona.AI in Microsoft Teams what is late, who owns a task or what changed since the last report, and get an answer linked to the source ticket.",
+        "points": [
+          "Answers linked to Jira issues",
+          "Project and portfolio questions",
+          "Hand off to the human PM"
+        ]
+      },
+      {
+        "name": "Meeting Attendance",
+        "text": "Mona.AI joins stand-ups, steering committees and client calls on Teams or Zoom, records decisions and turns action items into tracked tasks.",
+        "points": [
+          "Joins Microsoft Teams and Zoom",
+          "Decisions and action items captured",
+          "Notes published to Confluence"
+        ]
+      },
+      {
+        "name": "Milestone Tracking",
+        "text": "Autonomously tracks project milestones and deadlines, comparing planned dates with progress in Jira and stepping in when a milestone is at risk.",
+        "points": [
+          "Milestones synced from Jira",
+          "Planned versus forecast dates",
+          "Escalation to the milestone owner"
+        ]
+      },
+      {
+        "name": "Risk Analysis",
+        "text": "Identifies and mitigates project risks: Mona.AI watches for blocked work, scope growth and dependency slips, scores each risk and proposes a mitigation.",
+        "points": [
+          "Risk log with owner and score",
+          "Dependency and blocker detection",
+          "Suggested mitigations for review"
+        ]
+      },
+      {
+        "name": "Status reports",
+        "text": "Generates project status reports and updates for each audience, from team detail to an executive summary, published to Confluence or sent through Outlook after approval.",
+        "points": [
+          "Executive and team views",
+          "RAG status with the reasons stated",
+          "Published to Confluence"
+        ]
+      },
+      {
+        "name": "Automated Reminders",
+        "text": "Mona.AI reminds owners of critical tasks and deadlines in Teams or Outlook, and follows up while the work is still open.",
+        "points": [
+          "Reminders before due dates",
+          "Follow-ups on overdue items",
+          "Quiet hours and escalation rules"
+        ]
+      },
+      {
+        "name": "Portfolio view",
+        "text": "PMO leads see milestones, risks and status across every project Mona.AI is assigned to, in one dashboard.",
+        "points": [
+          "Cross-project milestone calendar",
+          "Portfolio risk summary",
+          "Exportable reports"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "How Mona.AI runs alongside a project",
+    "intro": "From assignment to a closed action item.",
+    "steps": [
+      {
+        "name": "Connect",
+        "text": "Assign Mona.AI to a project and connect its Jira project, Confluence space, calendar and team channel."
+      },
+      {
+        "name": "Track",
+        "text": "Mona.AI syncs milestones and issues, and watches for slips, blockers and scope changes."
+      },
+      {
+        "name": "Attend",
+        "text": "It joins project meetings, records decisions and turns action items into tasks."
+      },
+      {
+        "name": "Report",
+        "text": "Mona.AI drafts the status report. The project manager reviews and approves it before it goes out."
+      },
+      {
+        "name": "Follow up",
+        "text": "Reminders and follow-ups keep owners on track until each item is closed."
+      }
+    ]
+  },
+  "api": {
+    "title": "Run Mona.AI from your delivery stack",
+    "intro": "Mona.AI is an agent you can assign projects to, attach to meetings and receive status reports and risk logs from.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/agents/mona/projects",
+        "text": "Assign Mona.AI to a project and connect its Jira project, Confluence space and team channel."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/agents/mona/tasks",
+        "text": "Assign a task: milestone_sync, status_report, risk_review or reminder_run."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/tasks/{id}",
+        "text": "Get task status and the work product."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/agents/mona/projects/{id}/risks",
+        "text": "List open risks with score, owner and suggested mitigation."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/meetings/{id}/attendees",
+        "text": "Attach Mona.AI to a Teams or Zoom meeting."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "task.completed",
+        "text": "Sent when a status report or other work product is ready."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "risk.raised",
+        "text": "Sent when Mona.AI logs a new risk or a milestone moves to at risk. Signed with HMAC SHA-256."
+      }
+    ],
+    "python": "import hashlib\nimport hmac\nimport json\nimport os\nimport time\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. Assign Mona.AI to the project and connect its Jira project\nproject = session.post(f\"{API}/agents/mona/projects\", json={\n    \"name\": \"Customer portal relaunch\",\n    \"jira\": {\"project_key\": \"PORTAL\", \"milestone_field\": \"fixVersion\"},\n    \"confluence\": {\"space_key\": \"PORTAL\"},\n    \"teams_channel\": \"portal-delivery\",\n    \"reminders\": {\"lead_days\": 3, \"quiet_hours\": [\"19:00\", \"08:00\"]},\n}).json()\n\n# 2. Sync milestones from Jira, then draft a steering committee report\ntask = session.post(f\"{API}/agents/mona/tasks\", json={\n    \"type\": \"milestone_sync\",\n    \"project_id\": project[\"id\"],\n    \"then\": \"status_report\",\n    \"audience\": \"steering_committee\",\n}).json()\n\nwhile (task := session.get(f\"{API}/tasks/{task['id']}\").json())[\"status\"] not in (\"completed\", \"failed\"):\n    time.sleep(10)\n\nfor m in task[\"output\"][\"milestones\"]:\n    print(f\"{m['name']}: planned {m['planned']}, forecast {m['forecast']} ({m['status']})\")\n\n\n# 3. Verify risk.raised and task.completed webhooks before acting on them\ndef handle_webhook(raw_body: bytes, signature_header: str) -> dict:\n    secret = os.environ[\"INSAI_WEBHOOK_SECRET\"].encode()\n    expected = \"sha256=\" + hmac.new(secret, raw_body, hashlib.sha256).hexdigest()\n    if not hmac.compare_digest(expected, signature_header):\n        raise PermissionError(\"invalid INSAI webhook signature\")\n    event = json.loads(raw_body)\n    if event[\"type\"] == \"risk.raised\":\n        print(f\"New risk on {event['data']['project']}: {event['data']['summary']}\")\n    return event\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/meetings/mtg_77e1/attendees \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"agent\": \"mona\",\n    \"platform\": \"zoom\",\n    \"join_url\": \"https://zoom.us/j/...\",\n    \"project_id\": \"prj_portal\",\n    \"deliverables\": [\"decisions\", \"action_items\", \"risks\"],\n    \"create_tasks_in\": \"jira\"\n  }'\n",
+    "webhook": "{\n  \"type\": \"risk.raised\",\n  \"created_at\": \"2026-04-14T13:02:57Z\",\n  \"data\": {\n    \"risk_id\": \"rsk_31a0\",\n    \"project\": \"Customer portal relaunch\",\n    \"summary\": \"Payment gateway sandbox access still pending; integration testing milestone at risk\",\n    \"milestone\": \"Integration testing complete\",\n    \"planned\": \"2026-05-01\",\n    \"forecast\": \"2026-05-12\",\n    \"score\": \"high\",\n    \"owner\": \"integration-lead@example.com\",\n    \"suggested_mitigation\": \"Escalate sandbox request and resequence UI testing ahead of payments\",\n    \"source\": {\n      \"type\": \"meeting\",\n      \"meeting_id\": \"mtg_77e1\"\n    }\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Mona.AI works in your delivery tools",
+    "intro": "Mona.AI reads from and writes to the tools your projects already run on. Each connection is granted by your administrator and scoped to the projects you assign.",
+    "items": [
+      {
+        "name": "Microsoft Teams",
+        "text": "Joins project meetings, answers status questions in chat and sends reminders to task owners."
+      },
+      {
+        "name": "Zoom",
+        "text": "Attends stand-ups, steering committees and client calls, and captures decisions and action items."
+      },
+      {
+        "name": "Outlook",
+        "text": "Sends approved status reports and reminders, and reads meeting invites for the projects it is assigned to."
+      },
+      {
+        "name": "Jira",
+        "text": "Syncs milestones and issues, detects blockers and creates tasks from meeting action items."
+      },
+      {
+        "name": "Confluence",
+        "text": "Publishes status reports, meeting notes and the risk log to the project space."
+      }
+    ]
+  },
+  "security": {
+    "title": "Designed to stay inside the project",
+    "intro": "Project data often includes client details, budgets and staffing, so Mona.AI is designed to see only what each assignment needs.",
+    "items": [
+      {
+        "name": "Data stays in your tenant",
+        "text": "Mona.AI is designed to keep documents, prompts and work products inside your organization's tenant, separate from other customers. Private model deployment can be discussed on request: INSAI's private LLM offerings are on the roadmap."
+      },
+      {
+        "name": "Scoped access to connected tools",
+        "text": "Mona.AI only sees the Jira projects, Confluence spaces, channels and meetings connected to the projects it is assigned to."
+      },
+      {
+        "name": "Human approval for outbound actions",
+        "text": "Status reports and messages sent outside your organization, such as to a client, wait for approval from the project manager."
+      },
+      {
+        "name": "Audit log of agent actions",
+        "text": "Meetings attended, tickets read or created, reports drafted and approvals given are recorded in an audit log your PMO and IT can review."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How delivery teams roll out Mona.AI",
+    "intro": "INSAI works the same way on every engagement: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Agree on the first program, its reporting format, meeting cadence and escalation rules with the PMO.",
+        "points": [
+          "First program and sponsor",
+          "Report templates and audiences",
+          "Reminder and escalation rules"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Connect Mona.AI to the program's Jira and Confluence and produce a first status report from real data.",
+        "points": [
+          "Jira and Confluence connected",
+          "First status report",
+          "PM feedback session"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run Mona.AI live on the program, attending meetings, tracking milestones and sending reminders.",
+        "points": [
+          "Meeting attendance",
+          "Milestone and risk tracking",
+          "Audit log review with IT"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Assign Mona.AI to more projects and turn on the portfolio view for the PMO.",
+        "points": [
+          "More projects and teams",
+          "Portfolio dashboard",
+          "Ongoing support and tuning"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does Mona.AI replace our project managers?",
+      "a": "No. Mona.AI takes on tracking, reporting and follow-up. Project managers keep ownership of scope, priorities, stakeholders and decisions, and approve what Mona.AI sends."
+    },
+    {
+      "q": "Which tools does it need?",
+      "a": "Mona.AI works with Microsoft Teams, Zoom, Outlook, Jira and Confluence. Most teams start by connecting one Jira project and its Confluence space."
+    },
+    {
+      "q": "How does it find risks?",
+      "a": "From the project data and meetings it is connected to: blocked issues, slipping milestones, scope growth, dependencies and risks raised in conversation. Each risk is logged with an owner and a suggested mitigation for review."
+    },
+    {
+      "q": "Can it send reports to clients?",
+      "a": "Yes, once approved. Anything leaving your organization waits for the project manager's sign-off."
+    },
+    {
+      "q": "Who usually owns the rollout?",
+      "a": "The PMO lead or head of delivery usually sponsors it, with IT setting up connections. Rollout starts on a single program before expanding across the portfolio."
+    }
+  ],
+  "related": [
+    "davi-ai-product-manager",
+    "avon-ai-biz-analyst",
+    "elba-ai-finance-analyst"
+  ],
+  "cta": {
+    "title": "Put Mona.AI on a live project",
+    "text": "Book a demo, then assign Mona.AI one real program in a pilot: connect its Jira project and let Mona.AI attend the next status meeting."
+  }
+}

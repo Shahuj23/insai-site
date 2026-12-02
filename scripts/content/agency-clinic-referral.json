@@ -1,0 +1,382 @@
+{
+  "slug": "agency-clinic-referral",
+  "product": "ReferSimple",
+  "title": "ReferSimple: Agency and Clinic Referral Platform | INSAI inc.",
+  "meta_description": "ReferSimple connects agencies and clinics with automated referrals, custom referral journeys, MFA partner access and shared documents on a single platform.",
+  "tagline": "Automated referrals between every agency and clinic.",
+  "eyebrow": "Referrals",
+  "h1": "Agency/Clinic Referral",
+  "lead": "Enable automated referrals and faster referral completion through API marketplace between all agencies and clinics.",
+  "highlights": [
+    "Access for all partners to collaborate on client journeys",
+    "Initiate MFA authentication for users at partner agencies and clinics",
+    "Build custom referral journeys between multiple agencies"
+  ],
+  "spec": [
+    [
+      "Category",
+      "Referral and collaboration platform"
+    ],
+    [
+      "Built for",
+      "Clinics, community agencies, hospitals and care networks"
+    ],
+    [
+      "Partner access",
+      "MFA with one-time codes by SMS or email"
+    ],
+    [
+      "Connects to",
+      "Digital Service Platform, Telus PS, Alayacare, other EMRs, CareMatch"
+    ]
+  ],
+  "problem": {
+    "title": "Referrals leave one organization and go quiet.",
+    "intro": "When a family practice refers a client to a mental health centre or a rehabilitation provider, the referral often travels by fax, email or phone. The sender cannot see whether it arrived, the receiver re-keys the details, missing documents hold everything up, and the client waits in between.",
+    "before_label": "Without ReferSimple",
+    "before": [
+      "Referrals sent by fax, email or phone with no confirmation",
+      "Receiving agencies re-enter client details by hand",
+      "Missing documents stall a referral until someone calls",
+      "Partner staff share logins or work outside any system",
+      "No shared view of where the client is in the journey"
+    ],
+    "after_label": "With ReferSimple",
+    "after": [
+      "Automated referrals that land in the partner's queue with a status",
+      "Client details and documents travel with the referral",
+      "Document requests go to external parties, protected by an identity code",
+      "Every partner user signs in with MFA through a one-time code",
+      "All partners on the case see the same client journey"
+    ]
+  },
+  "benefits": {
+    "title": "What changes for your referral network",
+    "intro": "ReferSimple takes the phone calls, faxes and re-keying out of referrals, so staff spend their time on the client.",
+    "items": [
+      {
+        "name": "Faster referral completion",
+        "text": "Referrals arrive complete, with documents attached or requested automatically, so the receiving team can accept and act without chasing."
+      },
+      {
+        "name": "Less re-keying",
+        "text": "Client details come from the sending organization's EMR or case system and flow straight into the partner's queue."
+      },
+      {
+        "name": "No more lost referrals",
+        "text": "Every referral has a status the sender and receiver can both see, from sent to accepted to completed."
+      },
+      {
+        "name": "One process across many partners",
+        "text": "Custom referral journeys give each referral type the same steps and required documents, whichever agency or clinic is involved."
+      },
+      {
+        "name": "Clear accountability",
+        "text": "Individual MFA-protected accounts for partner users mean every action on a referral is tied to a named person."
+      },
+      {
+        "name": "Better client experience",
+        "text": "Clients stop repeating their story at each organization, and handoffs happen with context intact."
+      }
+    ]
+  },
+  "audiences": {
+    "title": "For every organization in the referral network",
+    "intro": "ReferSimple is used on both sides of a referral: the organizations that send clients onward and the ones that receive them.",
+    "items": [
+      {
+        "tag": "Primary care",
+        "name": "Primary care clinics and family practices",
+        "text": "Send referrals to specialist, mental health and rehabilitation partners and see when each one is accepted and completed."
+      },
+      {
+        "tag": "Specialist care",
+        "name": "Specialist clinics and rehabilitation centres",
+        "text": "Receive complete referrals with documents attached, request anything missing from the sender or a third party, and report back on the outcome."
+      },
+      {
+        "tag": "Community agencies",
+        "name": "Community and social service agencies",
+        "text": "Link partner agencies to a client case and coordinate support across organizations, working alongside CareMatch case management."
+      },
+      {
+        "tag": "Hospitals",
+        "name": "Community hospitals and urgent care",
+        "text": "Refer patients onward to family practice, wellness and community services after a visit, with the receiving provider confirmed on the platform."
+      }
+    ]
+  },
+  "features": {
+    "title": "Agency/Clinic Collaboration Engine",
+    "intro": "Collaborate on client and patient needs on a single platform. Each feature below supports the referral from the moment it is created to the moment it is completed.",
+    "items": [
+      {
+        "name": "Automated referrals",
+        "text": "Create a referral once and route it automatically to the right partner, based on the referral type and the journey you configured.",
+        "points": [
+          "Routing by referral type and partner",
+          "Status from sent to completed",
+          "Notifications to the receiving team"
+        ]
+      },
+      {
+        "name": "Custom referral flows",
+        "text": "Build custom referral journeys between multiple agencies, with the steps, forms and required documents each partner needs.",
+        "points": [
+          "Multi-step journeys across several partners",
+          "Required documents per step",
+          "Different flows per referral type"
+        ]
+      },
+      {
+        "name": "Partner access with MFA",
+        "text": "Initiate MFA authentication for users at partner agencies and clinics. Every partner user gets their own account and confirms each sign-in with a one-time code.",
+        "points": [
+          "One-time codes by SMS or email",
+          "Individual accounts per partner user",
+          "Access to referrals shared with that partner"
+        ]
+      },
+      {
+        "name": "Shared client journeys",
+        "text": "Access for all partners to collaborate on client journeys. Partner agencies are linked to the client case, so everyone works from the same picture.",
+        "points": [
+          "Partner agencies linked to the case",
+          "Shared notes and status",
+          "Timeline of every handoff"
+        ]
+      },
+      {
+        "name": "Documents and document requests",
+        "text": "Collaborate on client needs, documents and other client journeys. Request documents from external parties, who verify with an identity code before they upload.",
+        "points": [
+          "Document requests to external parties",
+          "Identity code before upload",
+          "Documents attached to the referral"
+        ]
+      },
+      {
+        "name": "API marketplace",
+        "text": "Agencies and clinics connect their own systems through the API, so referrals and status updates move between organizations without re-keying.",
+        "points": [
+          "REST API for referrals and documents",
+          "Webhooks for status changes",
+          "Connections to EMRs and case systems"
+        ]
+      },
+      {
+        "name": "Unified platform",
+        "text": "Primary care, specialist, mental health, rehabilitation, urgent care, family practice and wellness partners work in one referral network instead of separate inboxes.",
+        "points": [
+          "One network for every partner type",
+          "Common referral statuses",
+          "Partner directory"
+        ]
+      },
+      {
+        "name": "EMR and platform integration",
+        "text": "Integrated with Digital service platform, Telus PS, Alayacare and other EMRs, so referrals start where the clinical or case record already lives.",
+        "points": [
+          "Referrals created from the EMR",
+          "Status written back to the source system",
+          "Document workflows through Digital Service Platform"
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "title": "From referral to completed handoff",
+    "intro": "A typical referral moving through ReferSimple.",
+    "steps": [
+      {
+        "name": "Refer",
+        "text": "The sending clinic or agency creates a referral from its EMR or in ReferSimple, and the journey routes it to the right partner."
+      },
+      {
+        "name": "Verify",
+        "text": "Partner users sign in with MFA, confirming each session with a one-time code by SMS or email."
+      },
+      {
+        "name": "Collect",
+        "text": "Missing documents are requested from the client, the sender or an external party, who verify with an identity code before uploading."
+      },
+      {
+        "name": "Collaborate",
+        "text": "Partners share notes and status on the client journey, and additional agencies are linked to the case as needed."
+      },
+      {
+        "name": "Complete",
+        "text": "The receiving partner accepts and completes the referral, and the status flows back to the sender's system."
+      }
+    ]
+  },
+  "api": {
+    "title": "Referrals through the API marketplace",
+    "intro": "Clinics, agencies and EMR vendors can create referrals, request documents and react to status changes from their own systems.",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/v1/referrals",
+        "text": "Create a referral from one organization to a partner, with client details and reason."
+      },
+      {
+        "method": "GET",
+        "path": "/v1/referrals?to_org_id={id}&status=pending",
+        "text": "List referrals waiting for a partner, filtered by status."
+      },
+      {
+        "method": "PATCH",
+        "path": "/v1/referrals/{id}",
+        "text": "Accept, decline, reassign or complete a referral."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/referrals/{id}/document-requests",
+        "text": "Request documents from an external party, protected by an identity code."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/journeys",
+        "text": "Define a custom referral journey across multiple agencies."
+      },
+      {
+        "method": "POST",
+        "path": "/v1/partners/{id}/users",
+        "text": "Invite a partner user with MFA by SMS or email one-time code."
+      },
+      {
+        "method": "WEBHOOK",
+        "path": "referral.status_changed",
+        "text": "Sent whenever a referral moves to a new status."
+      }
+    ],
+    "python": "import os\n\nimport requests\n\nAPI = \"https://api.insai.ca/v1\"\nsession = requests.Session()\nsession.headers[\"Authorization\"] = f\"Bearer {os.environ['INSAI_API_KEY']}\"\n\n# 1. A family practice refers a client to a partner mental health centre\nreferral = session.post(f\"{API}/referrals\", json={\n    \"journey_id\": \"jrn_mental_health_intake\",\n    \"from_org_id\": \"org_family_practice_east\",\n    \"to_org_id\": \"org_mental_health_centre\",\n    \"client\": {\n        \"first_name\": \"Priya\",\n        \"last_name\": \"Natarajan\",\n        \"date_of_birth\": \"1987-04-19\",\n        \"mobile\": \"+19055550173\",\n    },\n    \"reason\": \"Anxiety and sleep concerns, client consents to referral\",\n    \"priority\": \"routine\",\n    \"external_ref\": \"EMR-448190\",\n}).json()\n\n# 2. Ask the client's previous counsellor for records; they verify with an identity code\nsession.post(f\"{API}/referrals/{referral['id']}/document-requests\", json={\n    \"recipient\": {\"name\": \"Previous counsellor\", \"email\": \"records@example.org\"},\n    \"documents\": [\"assessment_summary\", \"treatment_notes\"],\n    \"identity_code_via\": \"sms\",\n    \"recipient_mobile\": \"+16475550118\",\n    \"message\": \"Please upload the most recent assessment for this referral.\",\n}).raise_for_status()\n\n# 3. On the receiving side: pull pending referrals and accept the complete ones\npending = session.get(f\"{API}/referrals\", params={\n    \"to_org_id\": \"org_mental_health_centre\",\n    \"status\": \"pending\",\n}).json()\n\nfor item in pending[\"data\"]:\n    if item[\"documents_outstanding\"] == 0:\n        session.patch(f\"{API}/referrals/{item['id']}\", json={\n            \"status\": \"accepted\",\n            \"assigned_to\": \"stf_intake_team\",\n            \"note\": \"Intake call booked with client\",\n        }).raise_for_status()\n",
+    "curl": "curl -X POST https://api.insai.ca/v1/partners/org_rehab_centre/users \\\n  -H \"Authorization: Bearer $INSAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"first_name\": \"Jordan\",\n    \"last_name\": \"Mensah\",\n    \"email\": \"jordan.mensah@example.org\",\n    \"mobile\": \"+12895550164\",\n    \"role\": \"referral_coordinator\",\n    \"mfa\": {\"method\": \"sms\"}\n  }'\n",
+    "webhook": "{\n  \"type\": \"referral.status_changed\",\n  \"created_at\": \"2026-02-10T13:05:47Z\",\n  \"data\": {\n    \"referral_id\": \"ref_6b2e\",\n    \"journey_id\": \"jrn_mental_health_intake\",\n    \"from_org_id\": \"org_family_practice_east\",\n    \"to_org_id\": \"org_mental_health_centre\",\n    \"previous_status\": \"pending\",\n    \"status\": \"accepted\",\n    \"changed_by\": \"usr_42f1\",\n    \"external_ref\": \"EMR-448190\"\n  }\n}\n"
+  },
+  "integrations": {
+    "title": "Works with the systems your partners already use",
+    "intro": "Integrated with Digital service platform, Telus PS, Alayacare and other EMRs.",
+    "items": [
+      {
+        "name": "Digital Service Platform",
+        "text": "Document packages, document requests and e-signature for referrals that need forms or consents signed."
+      },
+      {
+        "name": "Telus PS",
+        "text": "Referrals created from the clinical record, with status updates written back."
+      },
+      {
+        "name": "Alayacare",
+        "text": "Client details and referral status shared with home and community care teams."
+      },
+      {
+        "name": "Other EMRs",
+        "text": "Referrals and documents exchanged through the API marketplace and webhooks."
+      },
+      {
+        "name": "CareMatch",
+        "text": "Partner agencies linked to a CareMatch client case, with referrals extending the case into other organizations."
+      },
+      {
+        "name": "SMS and email",
+        "text": "One-time MFA codes for partner users and identity codes for external document requests."
+      }
+    ]
+  },
+  "security": {
+    "title": "Shared clients, controlled access",
+    "intro": "Referrals carry personal and health information between organizations, so access is granted per user and per referral.",
+    "items": [
+      {
+        "name": "MFA for partner users",
+        "text": "Users at partner agencies and clinics confirm each sign-in with a one-time code by SMS or email."
+      },
+      {
+        "name": "Identity codes on document requests",
+        "text": "External parties enter an identity code before they can view a request or upload documents."
+      },
+      {
+        "name": "Access by referral",
+        "text": "Partners see the referrals and client journeys shared with them, not the rest of the sender's caseload."
+      },
+      {
+        "name": "Named accounts",
+        "text": "Every partner user has an individual account, so actions on a referral are attributed to a person, not a shared login."
+      }
+    ]
+  },
+  "rollout": {
+    "title": "How referral networks go live",
+    "intro": "INSAI works the same way it has since 2019: discovery, fast prototyping and deployment of purpose built software.",
+    "phases": [
+      {
+        "name": "Discovery",
+        "text": "Map the referrals you send and receive today, the partners involved and the documents each one requires.",
+        "points": [
+          "Referral types and partners",
+          "Current forms and documents",
+          "EMRs and case systems in use"
+        ]
+      },
+      {
+        "name": "Prototype",
+        "text": "Configure your first referral journeys with real steps and required documents, and invite a partner to test.",
+        "points": [
+          "Custom referral journeys",
+          "Partner MFA setup",
+          "Walkthrough with sending and receiving staff"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "text": "Run live referrals between a small group of partners, connect your EMR and tune the journeys.",
+        "points": [
+          "EMR or Digital Service Platform connection",
+          "Document requests to external parties",
+          "Feedback from partner staff"
+        ]
+      },
+      {
+        "name": "Scale",
+        "text": "Onboard the rest of your network, add referral types and connect more partner systems through the API.",
+        "points": [
+          "All partners onboarded",
+          "Additional journeys",
+          "Ongoing support"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Do our partners need to buy ReferSimple too?",
+      "a": "Partner users are invited into your referral network and sign in with MFA. Partners that want to connect their own systems can do so through the API marketplace."
+    },
+    {
+      "q": "How do partner users sign in securely?",
+      "a": "Each partner user has an individual account and confirms every sign-in with a one-time code sent by SMS or email."
+    },
+    {
+      "q": "Can we request documents from someone outside the network?",
+      "a": "Yes. Document requests go to external parties by email or SMS, and the recipient verifies with an identity code before uploading."
+    },
+    {
+      "q": "Which systems does it integrate with?",
+      "a": "ReferSimple is integrated with Digital service platform, Telus PS, Alayacare and other EMRs, and works alongside CareMatch for community agency case management."
+    },
+    {
+      "q": "Can different referral types follow different steps?",
+      "a": "Yes. You build custom referral journeys between multiple agencies, each with its own steps, partners and required documents."
+    }
+  ],
+  "related": [
+    "carematch",
+    "digital-health-platform",
+    "mpay-treat-now-paylater"
+  ],
+  "cta": {
+    "title": "Book a ReferSimple demo with your own referral journey",
+    "text": "Bring one referral you send today and the partners involved. We will build it as a live journey and show both sides of the handoff."
+  }
+}
