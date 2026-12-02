@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaVi.AI - Autonomous AI Product Manager</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        body {
+            background: white;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #2d3748;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #4a5568;
+            margin-bottom: 20px;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: #6b7280;
+            margin-bottom: 40px;
+        }
+        
+        .integration-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .integration-icons img {
+            height: 30px;
+            width: auto;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+        
+        .integration-icons img:hover {
+            opacity: 1;
+        }
+
+        .features {
+            padding: 60px 0;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #2d3748;
+        }
+
+        .feature-card p {
+            color: #4a5568;
+        }
+
+        .feature-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .cta {
+            background: #4c51bf;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+        }
+
+        .cta:hover {
+            background: #434190;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+           
+        }
+
+        /* Stylized headings */
+        .gradient-text {
+            background: linear-gradient(120deg, #000000, #000000);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: inline-block;
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            letter-spacing: -2px;
+            line-height: 1.1;
+            margin-bottom: 30px;
+        }
+
+        .highlight {
+            position: relative;
+            display: inline-block;
+        }
+
+        .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 8px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: rgba(76, 81, 191, 0.2);
+            z-index: -1;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            padding: 80px 0;
+            background: linear-gradient(to bottom, #f7fafc, #fff);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .benefit-card {
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 12px;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #4c51bf;
+        }
+
+        /* Integrations Section */
+        .integrations {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .integration-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+            align-items: center;
+        }
+
+        .integration-item {
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .integration-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .integration-logo {
+            height: 50px;
+            width: auto;
+            margin-bottom: 10px;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+
+        .integration-logo:hover {
+            opacity: 1;
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 60px 0;
+            background: #f7fafc;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #4c51bf;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: #4a5568;
+            font-size: 1.1rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            text-align: center;
+            background: linear-gradient(120deg, #4c51bf, #667eea);
+            color: white;
+        }
+
+        .cta-section h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .cta-primary {
+            background: white;
+            color: #4c51bf;
+            padding: 15px 40px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-decoration: none;
+            border: 2px solid white;
+            transition: transform 0.3s ease;
+        }
+
+        .cta-primary:hover,
+        .cta-secondary:hover {
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .feature-grid,
+            .benefits-grid,
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            .integration-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .cta-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <section style="display: flex; align-items: center; justify-content: space-between; padding: 20px;">
+  <!-- Text content -->
+  <div style="flex: 1; padding-right: 20px;">
+    <h1 style="font-size: 2.5rem; margin: 0;">
+      DaVi<span style="color: #ff6600;">.AI</span>
+    </h1>
+    <p style="font-size: 2rem; font-weight: 600; margin: 10px 0;">
+      Your Autonomous AI Product Manager
+    </p>
+    <p style="margin: 10px 0;">
+      Seamlessly integrated with Microsoft Teams, Google Meet, Outlook, Gmail, Jira, and Confluence
+    </p>
+  </div>
+  <!-- Image -->
+  <img 
+    src="https://i.postimg.cc/nrd8Gcqv/Screenshot-2025-02-01-at-2-00-36-PM.png" 
+    alt="DaVi.AI Command Center" 
+    style="max-width: 40%; height: auto;"
+  >
+</section>
+
+        
+            <div class="feature-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <img src="https://i.postimg.cc/nck57znr/Screenshot-2025-02-01-at-5-50-37-PM.png" alt="Feature Requests" class="feature-image">
+                    <h3>Feature Requests & Sprint Planning</h3>
+                    <p>Transform your agile workflow with AI-powered feature prioritization and sprint planning. Seamlessly integrate with Jira for automated task management, story point estimation, and sprint velocity optimization. Get real-time analytics and smart recommendations to maximize team productivity.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://i.postimg.cc/SQcHSd5W/Screenshot-2025-02-01-at-5-50-27-PM.png" 
+alt="Product Roadmap" class="feature-image">
+                    <h3>Product Roadmap & Strategic Planning</h3>
+                    <p>Create dynamic product roadmaps that automatically sync with your Confluence workspace. Leverage AI insights to identify market opportunities, optimize release schedules, and align strategic initiatives. Collaborate seamlessly through Microsoft Teams and Google Meet integration for stakeholder reviews and planning sessions.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://i.postimg.cc/qR3SCx7H/Screenshot-2025-02-01-at-5-50-20-PM.png" alt="AI Chatbot" class="feature-image">
+                    <h3>Autonomous Product AI</h3>
+                    <p>Experience intelligent product management with our AI assistant that integrates directly into your workflow. Schedule meetings through Outlook and Gmail, get smart meeting summaries, and receive proactive recommendations based on real-time data analysis. Automate routine tasks and focus on strategic decision-making.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://i.postimg.cc/Mp3FPFM8/Screenshot-2025-02-01-at-5-50-42-PM.png" alt="OKR Progress" class="feature-image">
+                    <h3>OKR Tracking & Progress</h3>
+                    <p>Keep your team aligned with intelligent OKR tracking that integrates with your existing tools. Automatically sync progress updates from Jira, create dynamic reports in Confluence, and share updates through Teams and Meet. Get AI-powered insights to adjust strategies and achieve your objectives faster.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="integrations">
+            <div class="section-title">
+                <h2>Powerful Integrations</h2>
+                <p>Works seamlessly with your favorite tools</p>
+            </div>
+            <div class="integration-grid">
+                <div class="integration-item" data-aos="fade-up">
+                    <img src="/api/placeholder/150/50" alt="Microsoft Teams" class="integration-logo">
+                    <p>Microsoft Teams</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="/api/placeholder/150/50" alt="Google Meet" class="integration-logo">
+                    <p>Google Meet</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="/api/placeholder/150/50" alt="Jira" class="integration-logo">
+                    <p>Jira</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="/api/placeholder/150/50" alt="Confluence" class="integration-logo">
+                    <p>Confluence</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="/api/placeholder/150/50" alt="Outlook" class="integration-logo">
+                    <p>Outlook</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="/api/placeholder/150/50" alt="Gmail" class="integration-logo">
+                    <p>Gmail</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="stats">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-number">85%</div>
+                    <div class="stat-label">Time Saved on Routine Tasks</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number">3x</div>
+                    <div class="stat-label">Faster Decision Making</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">99.9%</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">AI Assistant Availability</div>
+                </div>
+            </div>
+        </section>
+
+        
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                once: true
+            });
+        });
+    </script>
+</body>
+</html>

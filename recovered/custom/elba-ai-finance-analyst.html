@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elba.AI - Your AI Financial Analyst</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        body {
+            background: white;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            padding: 80px 0;
+        }
+        
+        .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .hero-text {
+            flex: 1;
+        }
+        
+        .hero-image {
+            flex: 1;
+        }
+        
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .gradient-text {
+            color: #000000;
+            display: inline-block;
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            letter-spacing: -2px;
+            line-height: 1.1;
+            margin-bottom: 30px;
+        }
+
+        .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 8px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: rgba(79, 70, 229, 0.2);
+            z-index: -1;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            padding: 60px 0;
+            background: #f7fafc;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #4F46E5;
+            margin-bottom: 10px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: #6b7280;
+            margin-bottom: 40px;
+            max-width: 800px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #1e40af;
+        }
+
+        .feature-card p {
+            color: #4a5568;
+        }
+
+        .integrations {
+            padding: 80px 0;
+            background: #f8fafc;
+        }
+
+        .integration-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+            align-items: center;
+        }
+
+        .integration-item {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .integration-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .integration-logo {
+            height: 50px;
+            width: auto;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #000000;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #6b7280;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-text {
+                order: 1;
+            }
+            
+            .hero-image {
+                order: 2;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1 class="gradient-text">Elba<span class="highlight">.AI</span></h1>
+                    <p class="gradient-text" style="font-size: 2rem; font-weight: 600;">AI Financial Analytics Hub</p>
+                    <p class="hero-subtitle">Transform your financial forecasting and analytics with AI-powered insights, revenue modeling, and headcount planning</p>
+                </div>
+                <div class="hero-image">
+                    <img src="https://i.postimg.cc/rFm2FxLg/Screenshot-2025-02-01-at-2-00-49-PM.png" alt="Elba.AI Platform">
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card" data-aos="fade-up">
+                  <img 
+  src="https://i.postimg.cc/SxSBt9gc/Screenshot-2025-02-01-at-5-49-40-PM.png" 
+  width="200" 
+  alt="Screenshot">
+
+                    <h3>Advanced Financial Modeling</h3>
+                    <p>Generate sophisticated three-statement financial models with automated revenue forecasting, cost analysis, and margin predictions. Track key metrics like YoY growth and forecast accuracy with 91% precision.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://i.postimg.cc/ZK0XhmrM/Screenshot-2025-02-01-at-5-44-58-PM.png" alt="Division Analytics" class="feature-image">
+                    <h3>Division Performance Analytics</h3>
+                    <p>Monitor division performance with real-time metrics tracking revenue, headcount, and margins. Get detailed insights into department distribution, growth trends, and key performance indicators across all business units.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://i.postimg.cc/Fsq8r6ps/Screenshot-2025-02-01-at-5-45-25-PM.png" alt="Headcount Planning" class="feature-image">
+                    <h3>Strategic Headcount Planning</h3>
+                    <p>Optimize workforce planning with AI-driven headcount forecasting and analytics. Track attrition rates, plan department growth, and manage hiring targets with comprehensive distribution analysis.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-number">91%</div>
+                    <div class="stat-label">Forecast Accuracy</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number">24.5%</div>
+                    <div class="stat-label">Average Margin</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">+12%</div>
+                    <div class="stat-label">Revenue Growth</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">85%</div>
+                    <div class="stat-label">Target Achievement</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="integrations">
+            <div class="section-title">
+                <h2>Seamless Integrations</h2>
+                <p>Works with your existing tools</p>
+            </div>
+            <div class="integration-grid">
+                <div class="integration-item" data-aos="fade-up">
+                    <img src="/api/placeholder/150/50" alt="Microsoft Excel" class="integration-logo">
+                    <p>Microsoft Excel</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="/api/placeholder/150/50" alt="Tableau" class="integration-logo">
+                    <p>Tableau</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="/api/placeholder/150/50" alt="PowerBI" class="integration-logo">
+                    <p>PowerBI</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="/api/placeholder/150/50" alt="Salesforce" class="integration-logo">
+                    <p>Salesforce</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="/api/placeholder/150/50" alt="QuickBooks" class="integration-logo">
+                    <p>QuickBooks</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="/api/placeholder/150/50" alt="NetSuite" class="integration-logo">
+                    <p>NetSuite</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                once: true
+            });
+        });
+    </script>
+</body>
+</html>

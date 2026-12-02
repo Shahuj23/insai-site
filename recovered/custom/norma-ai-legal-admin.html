@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norma.AI - Your AI Legal Assistant</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <style>
+        /* Reusing the base styles from the previous landing page */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        body {
+            background: white;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            padding: 80px 0;
+        }
+        
+        .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .hero-text {
+            flex: 1;
+        }
+        
+        .hero-image {
+            flex: 1;
+        }
+        
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Black text for better readability */
+        .gradient-text {
+            color: #000000;
+            display: inline-block;
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            letter-spacing: -2px;
+            line-height: 1.1;
+            margin-bottom: 30px;
+        }
+
+        .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 8px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: rgba(37, 99, 235, 0.2);
+            z-index: -1;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            padding: 60px 0;
+            background: #f7fafc;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: #6b7280;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #1e40af;
+        }
+
+        .feature-card p {
+            color: #4a5568;
+        }
+
+        .integrations {
+            padding: 80px 0;
+            background: #f8fafc;
+        }
+
+        .integration-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+            align-items: center;
+        }
+
+        .integration-item {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .integration-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .integration-logo {
+            height: 50px;
+            width: auto;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #000000;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #6b7280;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-text {
+                order: 1;
+            }
+            
+            .hero-image {
+                order: 2;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1 class="gradient-text">Norma<span class="highlight">.AI</span></h1>
+                    <p class="gradient-text" style="font-size: 2rem; font-weight: 600;">Your AI Legal Assistant</p>
+                    <p class="hero-subtitle">Transform your legal operations with AI-powered contract review, compliance management, and real-time legal assistance</p>
+                </div>
+                <div class="hero-image">
+                    <img src="https://img1.wsimg.com/isteam/ip/1b139a94-645f-4079-879a-6e273a787188/31b06ed3-0dc0-4950-a732-feb2b8cc2e87%20(1).png/:/rs=w:776,cg:true,m" alt="Norma.AI Platform">
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <img src="https://i.postimg.cc/fW7gnLtC/Screenshot-2025-02-01-at-5-51-56-PM.png" alt="AI Assistant" class="feature-image">
+                    <h3>Intelligent Legal Assistant</h3>
+                    <p>Experience 24/7 legal support with Norma, your AI assistant. Get instant answers to legal questions, document analysis, and proactive compliance recommendations. Seamlessly integrate with your existing workflow for efficient legal operations.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://i.postimg.cc/1XSCVxTD/Screenshot-2025-02-01-at-5-51-59-PM.png" alt="Contract Review" class="feature-image">
+                    <h3>Automated Contract Review</h3>
+                    <p>Accelerate contract review processes with AI-powered analysis. Automatically identify risks, ensure compliance, and receive detailed recommendations. Track review status and manage multiple agreements efficiently through our intuitive dashboard.</p>
+                </div>
+
+                
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://i.postimg.cc/cJYSGWNS/Screenshot-2025-02-01-at-1-29-49-PM.png" alt="Compliance Management" class="feature-image">
+                    <h3>Compliance Management</h3>
+                    <p>Stay ahead of regulatory requirements with proactive compliance monitoring. Track deadlines, receive automated reminders, and get expert guidance on new regulations. Manage training schedules and maintain comprehensive compliance records.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="integrations">
+            <div class="section-title">
+                <h2>Seamless Integrations</h2>
+                <p>Works with your existing legal tech stack</p>
+            </div>
+            <div class="integration-grid">
+                <div class="integration-item" data-aos="fade-up">
+                    <img src="/api/placeholder/150/50" alt="Microsoft Teams" class="integration-logo">
+                    <p>Microsoft Teams</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="/api/placeholder/150/50" alt="Google Meet" class="integration-logo">
+                    <p>Google Meet</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="/api/placeholder/150/50" alt="Zoom" class="integration-logo">
+                    <p>Zoom</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="/api/placeholder/150/50" alt="Outlook" class="integration-logo">
+                    <p>Outlook</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="/api/placeholder/150/50" alt="Gmail" class="integration-logo">
+                    <p>Gmail</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="500">
+                    <img src="/api/placeholder/150/50" alt="Slack" class="integration-logo">
+                    <p>Slack</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-number">75%</div>
+                    <div class="stat-label">Faster Contract Review</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Accuracy Rate</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Legal Support</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">45%</div>
+                    <div class="stat-label">Cost Reduction</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                once: true
+            });
+        });
+    </script>
+</body>
+</html>

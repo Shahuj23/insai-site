@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mona.ai – Autonomous AI Project Manager</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <!-- Font Awesome for feature icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-tva7aDgO+O2S+ipIvJt6n2hbMK+cf3Bx9kI+6i4+1j5kX6Lq4P8hZvPLs3LStTq8VbMH1V74Ck3y5G1rM6V6xw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+
+    body {
+      background: white;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .hero {
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      color: #2d3748;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #4a5568;
+      margin-bottom: 20px;
+    }
+    
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: #6b7280;
+      margin-bottom: 40px;
+    }
+    
+    .integration-icons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    
+    .integration-icons img {
+      height: 30px;
+      width: auto;
+      opacity: 0.8;
+      transition: opacity 0.3s ease;
+    }
+    
+    .integration-icons img:hover {
+      opacity: 1;
+    }
+
+    .features {
+      padding: 60px 0;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .feature-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      text-align: center;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: #2d3748;
+    }
+
+    .feature-card p {
+      color: #4a5568;
+    }
+
+    /* Original style for images (now unused) */
+    .feature-image {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    
+    /* New style for feature icons */
+    .feature-icon {
+      font-size: 3rem;
+      color: #4c51bf;
+      margin-bottom: 20px;
+    }
+
+    .cta {
+      background: #4c51bf;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 20px;
+      transition: background 0.3s ease;
+    }
+
+    .cta:hover {
+      background: #434190;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 2.5rem;
+    }
+
+    /* Stylized headings */
+    .gradient-text {
+      background: linear-gradient(120deg, #000000, #000000);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: inline-block;
+    }
+
+    .hero h1 {
+      font-size: 4.5rem;
+      font-weight: 800;
+      letter-spacing: -2px;
+      line-height: 1.1;
+      margin-bottom: 30px;
+    }
+
+    .highlight {
+      position: relative;
+      display: inline-block;
+    }
+
+    .highlight::after {
+      content: '';
+      position: absolute;
+      bottom: 8px;
+      left: 0;
+      width: 100%;
+      height: 8px;
+      background: rgba(76, 81, 191, 0.2);
+      z-index: -1;
+    }
+
+    /* Benefits Section */
+    .benefits {
+      padding: 80px 0;
+      background: linear-gradient(to bottom, #f7fafc, #fff);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .benefit-card {
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .benefit-icon {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #4c51bf;
+    }
+
+    /* Integrations Section */
+    .integrations {
+      padding: 80px 0;
+      background: white;
+    }
+
+    .integration-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 40px;
+      margin-top: 40px;
+      align-items: center;
+    }
+
+    .integration-item {
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .integration-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .integration-logo {
+      height: 50px;
+      width: auto;
+      margin-bottom: 10px;
+      opacity: 0.8;
+      transition: opacity 0.3s ease;
+    }
+
+    .integration-logo:hover {
+      opacity: 1;
+    }
+
+    /* Stats Section */
+    .stats {
+      padding: 60px 0;
+      background: #f7fafc;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+
+    .stat-item {
+      padding: 20px;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #4c51bf;
+      margin-bottom: 10px;
+    }
+
+    .stat-label {
+      color: #4a5568;
+      font-size: 1.1rem;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      padding: 100px 0;
+      text-align: center;
+      background: linear-gradient(120deg, #4c51bf, #667eea);
+      color: white;
+    }
+
+    .cta-section h2 {
+      font-size: 3rem;
+      margin-bottom: 30px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 40px;
+    }
+
+    .cta-primary {
+      background: white;
+      color: #4c51bf;
+      padding: 15px 40px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.3s ease;
+    }
+
+    .cta-secondary {
+      background: transparent;
+      color: white;
+      padding: 15px 40px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      border: 2px solid white;
+      transition: transform 0.3s ease;
+    }
+
+    .cta-primary:hover,
+    .cta-secondary:hover {
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+      .feature-grid,
+      .benefits-grid,
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+      .integration-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .cta-buttons {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero Section -->
+    <section style="display: flex; align-items: center; justify-content: space-between; padding: 20px;">
+      <!-- Text content -->
+      <div style="flex: 1; padding-right: 20px;">
+        <h1 style="font-size: 2.5rem; margin: 0;">
+          Mona<span style="color: #ff6600;">.ai</span>
+        </h1>
+        <p style="font-size: 2rem; font-weight: 600; margin: 10px 0;">
+          Your Autonomous AI Project Manager
+        </p>
+        <p style="margin: 10px 0;">
+          Streamline your projects with intelligent automation and real-time insights.
+        </p>
+      </div>
+      <!-- Main Image -->
+      <img 
+        src="https://i.postimg.cc/DyMkW0vh/Screenshot-2025-02-01-at-2-01-00-PM.png" 
+        alt="Mona.ai Command Center" 
+        style="max-width: 40%; height: auto; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"
+      >
+    </section>
+<!-- System Screenshot Section -->
+    <section class="system-screenshot" style="padding: 60px 0; text-align: center;">
+      <div class="section-title">
+        <h2>Dashboard Preview</h2>
+      </div>
+      <div data-aos="fade-up">
+        <img 
+          src="https://i.postimg.cc/rp5vY9Sy/Screenshot-2025-02-01-at-5-23-12-PM.png" 
+          alt="Mona.ai Dashboard Screenshot" 
+          style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"
+        >
+      </div>
+    </section>
+    <!-- Features Section -->
+    <section class="features">
+      <div class="section-title">
+        <h2>Key Features</h2>
+      </div>
+      <div class="feature-grid">
+        <!-- AI Chat -->
+        <div class="feature-card" data-aos="fade-up">
+          <i class="fas fa-comments feature-icon"></i>
+          <h3>AI Chat</h3>
+          <p>Interact with a smart assistant to manage your projects effortlessly.</p>
+        </div>
+        <!-- Meeting Attendance -->
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-video feature-icon"></i>
+          <h3>Meeting Attendance</h3>
+          <p>Automatically join and monitor meetings for timely updates.</p>
+        </div>
+        <!-- Autonomous Project Risk Analysis -->
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <i class="fas fa-exclamation-triangle feature-icon"></i>
+          <h3>Risk Analysis</h3>
+          <p>Identify potential project risks before they escalate.</p>
+        </div>
+        <!-- Autonomous Milestone Tracking and Mitigation Intervention -->
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <i class="fas fa-flag-checkered feature-icon"></i>
+          <h3>Milestone Tracking</h3>
+          <p>Monitor project milestones and intervene when necessary.</p>
+        </div>
+        <!-- Automated Reminders for Action Items and Critical Milestones -->
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+          <i class="fas fa-bell feature-icon"></i>
+          <h3>Automated Reminders</h3>
+          <p>Get notified of critical tasks and deadlines automatically.</p>
+        </div>
+      </div>
+    </section>
+
+    
+
+    
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      AOS.init({
+        duration: 800,
+        once: true
+      });
+    });
+  </script>
+</body>
+</html>

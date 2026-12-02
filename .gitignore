@@ -1,0 +1,5 @@
+.env
+recovered/raw/
+__pycache__/
+.DS_Store
+recovered/recover.log
