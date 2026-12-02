@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norma.AI - Legal Admin | INSAI inc.</title>
+<meta name="description" content="Norma.AI, your AI legal assistant: AI-powered contract review, compliance management, and real-time legal assistance.">
+<link rel="canonical" href="https://insai.ca/norma-ai-legal-admin/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSAI inc.">
+<meta property="og:title" content="Norma.AI - Legal Admin | INSAI inc.">
+<meta property="og:description" content="Norma.AI, your AI legal assistant: AI-powered contract review, compliance management, and real-time legal assistance.">
+<meta property="og:url" content="https://insai.ca/norma-ai-legal-admin/">
+<meta property="og:image" content="https://insai.ca/assets/img/untitled-1.jpeg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+.cb, .cb * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+.cb {
+            background: white;
+            color: #333;
+            line-height: 1.6;
+}
+.cb .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+}
+.cb .hero {
+            padding: 80px 0;
+}
+.cb .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 60px;
+}
+.cb .hero-text {
+            flex: 1;
+}
+.cb .hero-image {
+            flex: 1;
+}
+.cb .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.cb .gradient-text {
+            color: #000000;
+            display: inline-block;
+}
+.cb .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            letter-spacing: -2px;
+            line-height: 1.1;
+            margin-bottom: 30px;
+}
+.cb .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 8px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: rgba(37, 99, 235, 0.2);
+            z-index: -1;
+}
+.cb .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+}
+.cb .feature-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+}
+.cb .feature-card:hover {
+            transform: translateY(-5px);
+}
+.cb .feature-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 20px;
+}
+.cb .stats {
+            padding: 60px 0;
+            background: #f7fafc;
+}
+.cb .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+}
+.cb .stat-item {
+            padding: 20px;
+}
+.cb .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2563eb;
+            margin-bottom: 10px;
+}
+.cb .hero-subtitle {
+            font-size: 1.1rem;
+            color: #6b7280;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+}
+.cb .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #1e40af;
+}
+.cb .feature-card p {
+            color: #4a5568;
+}
+.cb .integrations {
+            padding: 80px 0;
+            background: #f8fafc;
+}
+.cb .integration-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+            align-items: center;
+}
+.cb .integration-item {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+}
+.cb .integration-item:hover {
+            transform: translateY(-5px);
+}
+.cb .integration-logo {
+            height: 50px;
+            width: auto;
+            margin-bottom: 10px;
+}
+.cb .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+}
+.cb .section-title h2 {
+            font-size: 2.5rem;
+            color: #000000;
+            margin-bottom: 10px;
+}
+.cb .section-title p {
+            color: #6b7280;
+            font-size: 1.1rem;
+}
+@media (max-width: 768px) {
+.cb .hero-container {
+                flex-direction: column;
+                text-align: center;
+}
+.cb .hero-text {
+                order: 1;
+}
+.cb .hero-image {
+                order: 2;
+}
+.cb .hero h1 {
+                font-size: 2.5rem;
+}
+.cb .feature-grid {
+                grid-template-columns: 1fr;
+}
+.cb .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+}
+}
+</style>
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-banner"><a href="/norma-ai-legal-admin/">Norma.AI (Beta Now Live)</a></div>
+<header class="site-header">
+  <div class="site-wrap site-header-inner">
+    <a class="site-logo" href="/" aria-label="INSAI inc. home"><img src="/assets/img/untitled-1.jpeg" alt="" width="57" height="48"><span>INSAI inc.</span></a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+    <ul class="site-nav-list">
+      <li><a href="/">Home</a></li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-products">Products</button>
+        <ul class="site-sub" id="sub-products">
+          <li><a href="/digital-service-platform/">Digital Service Platform</a></li>
+          <li><a href="/ace-lumber-minerals/">ACE Lumber/Minerals</a></li>
+          <li><a href="/carematch/">CareMatch</a></li>
+          <li><a href="/mpay-treat-now-paylater/">MPay - Treat Now PayLater</a></li>
+          <li><a href="/deacon-scoring/">Deacon Scoring</a></li>
+          <li><a href="/digital-health-platform/">Digital Health Platform</a></li>
+          <li><a href="/agency-clinic-referral/">Agency/Clinic Referral</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="site-sub-toggle is-current" type="button" aria-expanded="false" aria-controls="sub-workers">AI Enabled Digital Worker</button>
+        <ul class="site-sub" id="sub-workers">
+          <li><a href="/norma-ai-legal-admin/" aria-current="page">Norma.AI - Legal Admin</a></li>
+          <li><a href="/avon-ai-biz-analyst/">Avon.AI - Biz Analyst</a></li>
+          <li><a href="/elba-ai-finance-analyst/">Elba.AI - Finance Analyst</a></li>
+          <li><a href="/mona-ai-project-manager/">Mona.AI - Project Manager</a></li>
+          <li><a href="/davi-ai-product-manager/">DaVi.AI - Product Manager</a></li>
+          <li><a href="/sakoon-ai-digiinsurance/">Sakoon AI - DigiInsurance</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="site-sub-toggle" type="button" aria-expanded="false" aria-controls="sub-about">About Us</button>
+        <ul class="site-sub" id="sub-about">
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/team/">Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="cb">
+<div class="container">
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1 class="gradient-text">Norma<span class="highlight">.AI</span></h1>
+                    <p class="gradient-text" style="font-size: 2rem; font-weight: 600;">Your AI Legal Assistant</p>
+                    <p class="hero-subtitle">Transform your legal operations with AI-powered contract review, compliance management, and real-time legal assistance</p>
+                </div>
+                <div class="hero-image">
+                    <img src="/assets/img/placeholder.svg" alt="Norma.AI Platform"> <!-- TODO: missing image -->
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <img loading="lazy" decoding="async" src="/assets/img/screenshot-2025-02-01-at-5-51-56-pm.png" alt="AI Assistant" class="feature-image">
+                    <h3>Intelligent Legal Assistant</h3>
+                    <p>Experience 24/7 legal support with Norma, your AI assistant. Get instant answers to legal questions, document analysis, and proactive compliance recommendations. Seamlessly integrate with your existing workflow for efficient legal operations.</p>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <img loading="lazy" decoding="async" src="/assets/img/screenshot-2025-02-01-at-5-51-59-pm.png" alt="Contract Review" class="feature-image">
+                    <h3>Automated Contract Review</h3>
+                    <p>Accelerate contract review processes with AI-powered analysis. Automatically identify risks, ensure compliance, and receive detailed recommendations. Track review status and manage multiple agreements efficiently through our intuitive dashboard.</p>
+                </div>
+
+                
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <img loading="lazy" decoding="async" src="/assets/img/screenshot-2025-02-01-at-1-29-49-pm.png" alt="Compliance Management" class="feature-image">
+                    <h3>Compliance Management</h3>
+                    <p>Stay ahead of regulatory requirements with proactive compliance monitoring. Track deadlines, receive automated reminders, and get expert guidance on new regulations. Manage training schedules and maintain comprehensive compliance records.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="integrations">
+            <div class="section-title">
+                <h2>Seamless Integrations</h2>
+                <p>Works with your existing legal tech stack</p>
+            </div>
+            <div class="integration-grid">
+                <div class="integration-item" data-aos="fade-up">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Microsoft Teams" class="integration-logo"> <!-- TODO: missing image -->
+                    <p>Microsoft Teams</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="100">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Google Meet" class="integration-logo"> <!-- TODO: missing image -->
+                    <p>Google Meet</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="200">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Zoom" class="integration-logo"> <!-- TODO: missing image -->
+                    <p>Zoom</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="300">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Outlook" class="integration-logo"> <!-- TODO: missing image -->
+                    <p>Outlook</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="400">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Gmail" class="integration-logo"> <!-- TODO: missing image -->
+                    <p>Gmail</p>
+                </div>
+                <div class="integration-item" data-aos="fade-up" data-aos-delay="500">
+                    <img loading="lazy" decoding="async" src="/assets/img/placeholder.svg" alt="Slack" class="integration-logo"> <!-- TODO: missing image -->
+                    <p>Slack</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-number">75%</div>
+                    <div class="stat-label">Faster Contract Review</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Accuracy Rate</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Legal Support</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">45%</div>
+                    <div class="stat-label">Cost Reduction</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.AOS) AOS.init({
+                duration: 800,
+                once: true
+            });
+        });
+    </script>
+</div>
+<div class="pg">
+  <section class="pg-cta pg-section" aria-labelledby="cta-h">
+    <h2 id="cta-h">Request A Demo</h2>
+    <p>Contact us today to schedule a Demo</p>
+    <div class="btn-row"><a class="btn" href="mailto:byou@insai.ca?subject=Demo%20request%3A%20Norma.AI&amp;body=Name%3A%0AOrganization%20Name%3A%0A">Request A Demo</a></div>
+    <p class="pg-note">Opens your email app.</p>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="site-wrap">
+    <div class="site-footer-grid">
+      <div>
+        <h2>INSAI inc.</h2>
+        <address>
+          <ul class="office-list">
+          <li>4310 Sherwoodtowne Boulevard, Mississauga, Ontario L4Z 4C4, Canada</li>
+          <li>Level 23, Boulevard Plaza Tower - 2 Sheikh Mohammed bin Rashid Blvd - Dubai - United Arab Emirates</li>
+          </ul>
+          Phone: <a href="tel:+16479198539">647 919 8539</a><br>
+          Email: <a href="mailto:byou@insai.ca">byou@insai.ca</a>
+        </address>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul class="site-footer-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/norma-ai-legal-admin/">Norma.AI - Legal Admin</a></li>
+          <li><a href="/avon-ai-biz-analyst/">Avon.AI - Biz Analyst</a></li>
+          <li><a href="/elba-ai-finance-analyst/">Elba.AI - Finance Analyst</a></li>
+          <li><a href="/mona-ai-project-manager/">Mona.AI - Project Manager</a></li>
+          <li><a href="/davi-ai-product-manager/">DaVi.AI - Product Manager</a></li>
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/team/">Team</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul class="site-footer-links">
+          <li><a href="/digital-service-platform/">Digital Service Platform</a></li>
+          <li><a href="/ace-lumber-minerals/">ACE Lumber/Minerals</a></li>
+          <li><a href="/carematch/">CareMatch</a></li>
+          <li><a href="/mpay-treat-now-paylater/">MPay - Treat Now PayLater</a></li>
+          <li><a href="/deacon-scoring/">Deacon Scoring</a></li>
+          <li><a href="/digital-health-platform/">Digital Health Platform</a></li>
+          <li><a href="/agency-clinic-referral/">Agency/Clinic Referral</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-copy">Copyright &copy; 2024 INSAI INC. - All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
